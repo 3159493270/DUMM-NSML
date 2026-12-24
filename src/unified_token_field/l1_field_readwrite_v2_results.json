@@ -1,0 +1,67 @@
+{
+ "prereg": "l1_field_readwrite_v2_preregistration.md",
+ "seeds": [
+  20263001,
+  20263002,
+  20263003
+ ],
+ "key_pool_atoms": [
+  "math.symbol.0",
+  "math.symbol.1",
+  "math.symbol.2",
+  "math.symbol.3",
+  "math.symbol.4",
+  "math.symbol.5",
+  "math.symbol.6",
+  "math.symbol.7",
+  "math.symbol.8",
+  "math.symbol.9"
+ ],
+ "key_pool_size": 9,
+ "value_pool_size": 6,
+ "criterion": "read mean>=.80 & each>=.70; write mean>=.80 & each>=.70; no NaN; reload exact",
+ "scope": "toy L4-like field read/write on L1 tokens; v10 frozen operator(1); NOT L1 learning, NOT unified-field backbone, NOT paper evidence",
+ "runs": [
+  {
+   "seed": 20263001,
+   "params": 370944,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "mean_write_conf": 0.99978,
+   "fast_norm": 0.469341,
+   "slow_norm": 0.054291,
+   "nan": false
+  },
+  {
+   "seed": 20263002,
+   "params": 370944,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "mean_write_conf": 0.99958,
+   "fast_norm": 0.469694,
+   "slow_norm": 0.050376,
+   "nan": false
+  },
+  {
+   "seed": 20263003,
+   "params": 370944,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "mean_write_conf": 0.9998,
+   "fast_norm": 0.474529,
+   "slow_norm": 0.052521,
+   "nan": false
+  }
+ ],
+ "passed": true,
+ "mean_read": 1.0,
+ "mean_write": 1.0,
+ "writeback": {
+  "written": 1,
+  "reload_field_exact": true,
+  "field": "l1_field_readwrite_v2_field.json"
+ },
+ "reload_exact": true,
+ "elapsed_s": 19.2,
+ "note": "v2 1200 steps, toy field read/write on L1 atom tokens; v10 frozen; 4 pairs; fast/slow; writeback+state; NOT L1 full, NOT end-to-end training, NOT paper evidence; no release."
+}

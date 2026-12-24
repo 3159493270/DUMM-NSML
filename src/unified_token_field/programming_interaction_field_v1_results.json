@@ -1,0 +1,108 @@
+{
+ "note": "programming interaction field v1: raw source text + raw state observation, tiny deterministic interpreter, actions (set_variable/change_operator/branch/step/reset), world feedback from real execution/source state, snapshot/restore, counterfactual replay; FIELD ONLY, not trained/相元",
+ "program_source": "a = 3\nc = 100\nb = a + 2\nif b > 4\nc = b * 2\nd = c - 3",
+ "actions": [
+  "set_variable",
+  "change_operator",
+  "branch",
+  "step",
+  "reset"
+ ],
+ "observable": true,
+ "action_feedback": true,
+ "counterfactual_differs": true,
+ "snapshot_restore_exact": true,
+ "checks": {
+  "assignment": true,
+  "arithmetic": true,
+  "branch": true,
+  "sequence": true
+ },
+ "evidence": {
+  "default_trace_events": [
+   "assigned:a=3",
+   "assigned:c=100",
+   "assigned:b=5",
+   "branch_true",
+   "assigned:c=10",
+   "assigned:d=7",
+   "halted"
+  ],
+  "default_final_vars": {
+   "a": 3,
+   "c": 10,
+   "b": 5,
+   "d": 7
+  },
+  "assignment_set_a5_result": {
+   "event": "assigned:a=5",
+   "a": 5
+  },
+  "arithmetic_b": {
+   "+": 5,
+   "*": 6,
+   "-": 1
+  },
+  "branch_false_via_a0": {
+   "events": [
+    "assigned:a=0",
+    "assigned:c=100",
+    "assigned:b=2",
+    "branch_false",
+    "assigned:d=97",
+    "halted"
+   ],
+   "vars": {
+    "a": 0,
+    "c": 100,
+    "b": 2,
+    "d": 97
+   }
+  },
+  "branch_flipped_if_lt": {
+   "events": [
+    "assigned:a=3",
+    "assigned:c=100",
+    "assigned:b=5",
+    "branch_false",
+    "assigned:d=97",
+    "halted"
+   ],
+   "vars": {
+    "a": 3,
+    "c": 100,
+    "b": 5,
+    "d": 97
+   }
+  },
+  "branch_forced_taken_vars": {
+   "a": 3,
+   "c": 10,
+   "b": 5,
+   "d": 7
+  },
+  "branch_forced_skipped_vars": {
+   "a": 3,
+   "c": 100,
+   "b": 5,
+   "d": 97
+  },
+  "counterfactual_step_vs_branch": {
+   "a": {
+    "event": "branch_true",
+    "pc": 4
+   },
+   "b": {
+    "event": "branch_forced_skipped",
+    "pc": 5
+   },
+   "obs_differ": true
+  },
+  "counterfactual_op_mul_vs_sub": {
+   "b_mul": 6,
+   "b_sub": 1
+  },
+  "snapshot_restore": true
+ },
+ "all_checks": true
+}

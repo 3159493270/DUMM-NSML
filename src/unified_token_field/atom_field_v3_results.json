@@ -1,0 +1,28 @@
+{
+ "prototype": "unified_token_field_v0 + atom table v3 (incl. phonology candidates)",
+ "status": "protocol/field smoke only; NOT trained; NOT capability; phonology candidates needs_review",
+ "single_field": true,
+ "page_table": false,
+ "nsml_pages": false,
+ "vocab_size": 1792,
+ "native_tokens": 83,
+ "atom_tokens": 184,
+ "total_tokens": 267,
+ "atom_domains": {
+  "math": 68,
+  "language": 96,
+  "multimodal": 20
+ },
+ "atom_offset": 1536,
+ "atom_ids_ok": true,
+ "reload_exact": true,
+ "caption_tokens": 0,
+ "model": {
+  "params": 188272,
+  "d": 48,
+  "forward_ok": true,
+  "random_loss": 7.52366,
+  "grads_finite": true
+ },
+ "note": "118 validated-seed atoms + 66 pinyin phonology candidates in one field; phonology candidates needs_review; no page table; no training; no release."
+}

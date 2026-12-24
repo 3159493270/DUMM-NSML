@@ -1,0 +1,5609 @@
+{
+ "note": "20M T3UQVec base run scaffold on existing v12 multimodal episodes; not per-modality rule-field training; not factory",
+ "steps": 800,
+ "out": "runs\\base_run_1000.pt",
+ "history": [
+  {
+   "step": 0,
+   "loss": 0.0012,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 201
+  },
+  {
+   "step": 1,
+   "loss": 0.0008,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 202
+  },
+  {
+   "step": 2,
+   "loss": 0.0012,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 203
+  },
+  {
+   "step": 3,
+   "loss": 0.0012,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 204
+  },
+  {
+   "step": 4,
+   "loss": 0.0007,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 205
+  },
+  {
+   "step": 5,
+   "loss": 0.0008,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 206
+  },
+  {
+   "step": 6,
+   "loss": 0.0013,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 207
+  },
+  {
+   "step": 7,
+   "loss": 0.0009,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 208
+  },
+  {
+   "step": 8,
+   "loss": 0.0012,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 209
+  },
+  {
+   "step": 9,
+   "loss": 0.0013,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 210
+  },
+  {
+   "step": 10,
+   "loss": 0.0016,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 211
+  },
+  {
+   "step": 11,
+   "loss": 0.0018,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 212
+  },
+  {
+   "step": 12,
+   "loss": 0.001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 213
+  },
+  {
+   "step": 13,
+   "loss": 0.0011,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 214
+  },
+  {
+   "step": 14,
+   "loss": 0.0058,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 215
+  },
+  {
+   "step": 15,
+   "loss": 0.0033,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 216
+  },
+  {
+   "step": 16,
+   "loss": 0.0019,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 217
+  },
+  {
+   "step": 17,
+   "loss": 0.0009,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 218
+  },
+  {
+   "step": 18,
+   "loss": 0.0004,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 219
+  },
+  {
+   "step": 19,
+   "loss": 0.0025,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 220
+  },
+  {
+   "step": 20,
+   "loss": 0.0014,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 221
+  },
+  {
+   "step": 21,
+   "loss": 0.0012,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 222
+  },
+  {
+   "step": 22,
+   "loss": 0.0007,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 223
+  },
+  {
+   "step": 23,
+   "loss": 0.0024,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 224
+  },
+  {
+   "step": 24,
+   "loss": 1.7556,
+   "class": 1.0,
+   "mem": 0.0,
+   "nsml_count": 225
+  },
+  {
+   "step": 25,
+   "loss": 0.0009,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 226
+  },
+  {
+   "step": 26,
+   "loss": 0.0012,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 227
+  },
+  {
+   "step": 27,
+   "loss": 0.0023,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 228
+  },
+  {
+   "step": 28,
+   "loss": 0.0064,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 229
+  },
+  {
+   "step": 29,
+   "loss": 0.002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 230
+  },
+  {
+   "step": 30,
+   "loss": 0.0013,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 231
+  },
+  {
+   "step": 31,
+   "loss": 0.001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 232
+  },
+  {
+   "step": 32,
+   "loss": 0.0026,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 233
+  },
+  {
+   "step": 33,
+   "loss": 0.0021,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 234
+  },
+  {
+   "step": 34,
+   "loss": 0.0028,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 235
+  },
+  {
+   "step": 35,
+   "loss": 0.0018,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 236
+  },
+  {
+   "step": 36,
+   "loss": 0.0013,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 237
+  },
+  {
+   "step": 37,
+   "loss": 0.0005,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 238
+  },
+  {
+   "step": 38,
+   "loss": 0.0058,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 239
+  },
+  {
+   "step": 39,
+   "loss": 0.0011,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 240
+  },
+  {
+   "step": 40,
+   "loss": 0.0013,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 241
+  },
+  {
+   "step": 41,
+   "loss": 0.0007,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 242
+  },
+  {
+   "step": 42,
+   "loss": 0.0005,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 243
+  },
+  {
+   "step": 43,
+   "loss": 0.0035,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 244
+  },
+  {
+   "step": 44,
+   "loss": 0.0021,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 245
+  },
+  {
+   "step": 45,
+   "loss": 0.0006,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 246
+  },
+  {
+   "step": 46,
+   "loss": 0.0032,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 247
+  },
+  {
+   "step": 47,
+   "loss": 0.0013,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 248
+  },
+  {
+   "step": 48,
+   "loss": 0.0005,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 249
+  },
+  {
+   "step": 49,
+   "loss": 0.001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 250
+  },
+  {
+   "step": 50,
+   "loss": 0.0021,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 251
+  },
+  {
+   "step": 51,
+   "loss": 0.0005,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 252
+  },
+  {
+   "step": 52,
+   "loss": 0.0034,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 253
+  },
+  {
+   "step": 53,
+   "loss": 0.004,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 254
+  },
+  {
+   "step": 54,
+   "loss": 0.0093,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 255
+  },
+  {
+   "step": 55,
+   "loss": 0.0014,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 256
+  },
+  {
+   "step": 56,
+   "loss": 0.0031,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 257
+  },
+  {
+   "step": 57,
+   "loss": 0.0011,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 258
+  },
+  {
+   "step": 58,
+   "loss": 0.0016,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 259
+  },
+  {
+   "step": 59,
+   "loss": 0.0011,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 260
+  },
+  {
+   "step": 60,
+   "loss": 0.0029,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 261
+  },
+  {
+   "step": 61,
+   "loss": 0.0015,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 262
+  },
+  {
+   "step": 62,
+   "loss": 0.0007,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 263
+  },
+  {
+   "step": 63,
+   "loss": 0.0137,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 264
+  },
+  {
+   "step": 64,
+   "loss": 0.0009,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 265
+  },
+  {
+   "step": 65,
+   "loss": 0.0009,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 266
+  },
+  {
+   "step": 66,
+   "loss": 0.0028,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 267
+  },
+  {
+   "step": 67,
+   "loss": 0.0006,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 268
+  },
+  {
+   "step": 68,
+   "loss": 0.0005,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 269
+  },
+  {
+   "step": 69,
+   "loss": 0.0009,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 270
+  },
+  {
+   "step": 70,
+   "loss": 0.0015,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 271
+  },
+  {
+   "step": 71,
+   "loss": 0.0016,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 272
+  },
+  {
+   "step": 72,
+   "loss": 0.0018,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 273
+  },
+  {
+   "step": 73,
+   "loss": 0.0024,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 274
+  },
+  {
+   "step": 74,
+   "loss": 0.0016,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 275
+  },
+  {
+   "step": 75,
+   "loss": 0.0027,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 276
+  },
+  {
+   "step": 76,
+   "loss": 0.0025,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 277
+  },
+  {
+   "step": 77,
+   "loss": 0.0005,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 278
+  },
+  {
+   "step": 78,
+   "loss": 0.0011,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 279
+  },
+  {
+   "step": 79,
+   "loss": 0.0026,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 280
+  },
+  {
+   "step": 80,
+   "loss": 0.0009,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 281
+  },
+  {
+   "step": 81,
+   "loss": 0.0009,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 282
+  },
+  {
+   "step": 82,
+   "loss": 0.0009,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 283
+  },
+  {
+   "step": 83,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 284
+  },
+  {
+   "step": 84,
+   "loss": 0.0006,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 285
+  },
+  {
+   "step": 85,
+   "loss": 0.0015,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 286
+  },
+  {
+   "step": 86,
+   "loss": 0.0032,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 287
+  },
+  {
+   "step": 87,
+   "loss": 0.0017,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 288
+  },
+  {
+   "step": 88,
+   "loss": 0.0009,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 289
+  },
+  {
+   "step": 89,
+   "loss": 0.0004,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 290
+  },
+  {
+   "step": 90,
+   "loss": 0.0106,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 291
+  },
+  {
+   "step": 91,
+   "loss": 0.0004,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 292
+  },
+  {
+   "step": 92,
+   "loss": 0.0005,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 293
+  },
+  {
+   "step": 93,
+   "loss": 0.0011,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 294
+  },
+  {
+   "step": 94,
+   "loss": 0.0011,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 295
+  },
+  {
+   "step": 95,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 296
+  },
+  {
+   "step": 96,
+   "loss": 0.001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 297
+  },
+  {
+   "step": 97,
+   "loss": 0.0016,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 298
+  },
+  {
+   "step": 98,
+   "loss": 0.0006,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 299
+  },
+  {
+   "step": 99,
+   "loss": 0.0008,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 300
+  },
+  {
+   "step": 100,
+   "loss": 0.0052,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 301
+  },
+  {
+   "step": 101,
+   "loss": 0.0007,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 302
+  },
+  {
+   "step": 102,
+   "loss": 0.0008,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 303
+  },
+  {
+   "step": 103,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 304
+  },
+  {
+   "step": 104,
+   "loss": 0.0004,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 305
+  },
+  {
+   "step": 105,
+   "loss": 0.0005,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 306
+  },
+  {
+   "step": 106,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 307
+  },
+  {
+   "step": 107,
+   "loss": 0.0006,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 308
+  },
+  {
+   "step": 108,
+   "loss": 0.0006,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 309
+  },
+  {
+   "step": 109,
+   "loss": 0.1134,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 310
+  },
+  {
+   "step": 110,
+   "loss": 0.0007,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 311
+  },
+  {
+   "step": 111,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 312
+  },
+  {
+   "step": 112,
+   "loss": 0.0009,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 313
+  },
+  {
+   "step": 113,
+   "loss": 0.0006,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 314
+  },
+  {
+   "step": 114,
+   "loss": 0.0033,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 315
+  },
+  {
+   "step": 115,
+   "loss": 0.0025,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 316
+  },
+  {
+   "step": 116,
+   "loss": 0.0009,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 317
+  },
+  {
+   "step": 117,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 318
+  },
+  {
+   "step": 118,
+   "loss": 0.0009,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 319
+  },
+  {
+   "step": 119,
+   "loss": 0.0005,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 320
+  },
+  {
+   "step": 120,
+   "loss": 1.5026,
+   "class": 1.0,
+   "mem": 0.0,
+   "nsml_count": 321
+  },
+  {
+   "step": 121,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 322
+  },
+  {
+   "step": 122,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 323
+  },
+  {
+   "step": 123,
+   "loss": 7.538,
+   "class": 1.0,
+   "mem": 0.0,
+   "nsml_count": 324
+  },
+  {
+   "step": 124,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 325
+  },
+  {
+   "step": 125,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 326
+  },
+  {
+   "step": 126,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 327
+  },
+  {
+   "step": 127,
+   "loss": 0.0019,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 328
+  },
+  {
+   "step": 128,
+   "loss": 0.0019,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 329
+  },
+  {
+   "step": 129,
+   "loss": 0.0004,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 330
+  },
+  {
+   "step": 130,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 331
+  },
+  {
+   "step": 131,
+   "loss": 0.0016,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 332
+  },
+  {
+   "step": 132,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 333
+  },
+  {
+   "step": 133,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 334
+  },
+  {
+   "step": 134,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 335
+  },
+  {
+   "step": 135,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 336
+  },
+  {
+   "step": 136,
+   "loss": 0.0004,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 337
+  },
+  {
+   "step": 137,
+   "loss": 0.0004,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 338
+  },
+  {
+   "step": 138,
+   "loss": 0.0005,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 339
+  },
+  {
+   "step": 139,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 340
+  },
+  {
+   "step": 140,
+   "loss": 0.0005,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 341
+  },
+  {
+   "step": 141,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 342
+  },
+  {
+   "step": 142,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 343
+  },
+  {
+   "step": 143,
+   "loss": 0.0004,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 344
+  },
+  {
+   "step": 144,
+   "loss": 8.5176,
+   "class": 1.0,
+   "mem": 0.0,
+   "nsml_count": 345
+  },
+  {
+   "step": 145,
+   "loss": 0.0004,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 346
+  },
+  {
+   "step": 146,
+   "loss": 0.0004,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 347
+  },
+  {
+   "step": 147,
+   "loss": 0.0004,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 348
+  },
+  {
+   "step": 148,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 349
+  },
+  {
+   "step": 149,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 350
+  },
+  {
+   "step": 150,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 351
+  },
+  {
+   "step": 151,
+   "loss": 0.0004,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 352
+  },
+  {
+   "step": 152,
+   "loss": 0.0014,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 353
+  },
+  {
+   "step": 153,
+   "loss": 0.2716,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 354
+  },
+  {
+   "step": 154,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 355
+  },
+  {
+   "step": 155,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 356
+  },
+  {
+   "step": 156,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 357
+  },
+  {
+   "step": 157,
+   "loss": 0.0016,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 358
+  },
+  {
+   "step": 158,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 359
+  },
+  {
+   "step": 159,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 360
+  },
+  {
+   "step": 160,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 361
+  },
+  {
+   "step": 161,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 362
+  },
+  {
+   "step": 162,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 363
+  },
+  {
+   "step": 163,
+   "loss": 0.0004,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 364
+  },
+  {
+   "step": 164,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 365
+  },
+  {
+   "step": 165,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 366
+  },
+  {
+   "step": 166,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 367
+  },
+  {
+   "step": 167,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 368
+  },
+  {
+   "step": 168,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 369
+  },
+  {
+   "step": 169,
+   "loss": 0.0007,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 370
+  },
+  {
+   "step": 170,
+   "loss": 0.0039,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 371
+  },
+  {
+   "step": 171,
+   "loss": 0.0008,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 372
+  },
+  {
+   "step": 172,
+   "loss": 0.0045,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 373
+  },
+  {
+   "step": 173,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 374
+  },
+  {
+   "step": 174,
+   "loss": 0.157,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 375
+  },
+  {
+   "step": 175,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 376
+  },
+  {
+   "step": 176,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 377
+  },
+  {
+   "step": 177,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 378
+  },
+  {
+   "step": 178,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 379
+  },
+  {
+   "step": 179,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 380
+  },
+  {
+   "step": 180,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 381
+  },
+  {
+   "step": 181,
+   "loss": 0.0044,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 382
+  },
+  {
+   "step": 182,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 383
+  },
+  {
+   "step": 183,
+   "loss": 0.0004,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 384
+  },
+  {
+   "step": 184,
+   "loss": 0.0007,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 385
+  },
+  {
+   "step": 185,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 386
+  },
+  {
+   "step": 186,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 387
+  },
+  {
+   "step": 187,
+   "loss": 0.0004,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 388
+  },
+  {
+   "step": 188,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 389
+  },
+  {
+   "step": 189,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 390
+  },
+  {
+   "step": 190,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 391
+  },
+  {
+   "step": 191,
+   "loss": 0.0004,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 392
+  },
+  {
+   "step": 192,
+   "loss": 0.0005,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 393
+  },
+  {
+   "step": 193,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 394
+  },
+  {
+   "step": 194,
+   "loss": 0.0005,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 395
+  },
+  {
+   "step": 195,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 396
+  },
+  {
+   "step": 196,
+   "loss": 0.0004,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 397
+  },
+  {
+   "step": 197,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 398
+  },
+  {
+   "step": 198,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 399
+  },
+  {
+   "step": 199,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 400
+  },
+  {
+   "step": 200,
+   "loss": 0.0005,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 401
+  },
+  {
+   "step": 201,
+   "loss": 0.0004,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 402
+  },
+  {
+   "step": 202,
+   "loss": 0.0004,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 403
+  },
+  {
+   "step": 203,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 404
+  },
+  {
+   "step": 204,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 405
+  },
+  {
+   "step": 205,
+   "loss": 0.0004,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 406
+  },
+  {
+   "step": 206,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 407
+  },
+  {
+   "step": 207,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 408
+  },
+  {
+   "step": 208,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 409
+  },
+  {
+   "step": 209,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 410
+  },
+  {
+   "step": 210,
+   "loss": 0.0006,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 411
+  },
+  {
+   "step": 211,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 412
+  },
+  {
+   "step": 212,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 413
+  },
+  {
+   "step": 213,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 414
+  },
+  {
+   "step": 214,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 415
+  },
+  {
+   "step": 215,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 416
+  },
+  {
+   "step": 216,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 417
+  },
+  {
+   "step": 217,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 418
+  },
+  {
+   "step": 218,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 419
+  },
+  {
+   "step": 219,
+   "loss": 0.0017,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 420
+  },
+  {
+   "step": 220,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 421
+  },
+  {
+   "step": 221,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 422
+  },
+  {
+   "step": 222,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 423
+  },
+  {
+   "step": 223,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 424
+  },
+  {
+   "step": 224,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 425
+  },
+  {
+   "step": 225,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 426
+  },
+  {
+   "step": 226,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 427
+  },
+  {
+   "step": 227,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 428
+  },
+  {
+   "step": 228,
+   "loss": 0.0004,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 429
+  },
+  {
+   "step": 229,
+   "loss": 0.0007,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 430
+  },
+  {
+   "step": 230,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 431
+  },
+  {
+   "step": 231,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 432
+  },
+  {
+   "step": 232,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 433
+  },
+  {
+   "step": 233,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 434
+  },
+  {
+   "step": 234,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 435
+  },
+  {
+   "step": 235,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 436
+  },
+  {
+   "step": 236,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 437
+  },
+  {
+   "step": 237,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 438
+  },
+  {
+   "step": 238,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 439
+  },
+  {
+   "step": 239,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 440
+  },
+  {
+   "step": 240,
+   "loss": 0.0011,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 441
+  },
+  {
+   "step": 241,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 442
+  },
+  {
+   "step": 242,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 443
+  },
+  {
+   "step": 243,
+   "loss": 4.9588,
+   "class": 1.0,
+   "mem": 0.0,
+   "nsml_count": 444
+  },
+  {
+   "step": 244,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 445
+  },
+  {
+   "step": 245,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 446
+  },
+  {
+   "step": 246,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 447
+  },
+  {
+   "step": 247,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 448
+  },
+  {
+   "step": 248,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 449
+  },
+  {
+   "step": 249,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 450
+  },
+  {
+   "step": 250,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 451
+  },
+  {
+   "step": 251,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 452
+  },
+  {
+   "step": 252,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 453
+  },
+  {
+   "step": 253,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 454
+  },
+  {
+   "step": 254,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 455
+  },
+  {
+   "step": 255,
+   "loss": 0.0004,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 456
+  },
+  {
+   "step": 256,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 457
+  },
+  {
+   "step": 257,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 458
+  },
+  {
+   "step": 258,
+   "loss": 0.4691,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 459
+  },
+  {
+   "step": 259,
+   "loss": 0.0008,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 460
+  },
+  {
+   "step": 260,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 461
+  },
+  {
+   "step": 261,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 462
+  },
+  {
+   "step": 262,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 463
+  },
+  {
+   "step": 263,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 464
+  },
+  {
+   "step": 264,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 465
+  },
+  {
+   "step": 265,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 466
+  },
+  {
+   "step": 266,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 467
+  },
+  {
+   "step": 267,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 468
+  },
+  {
+   "step": 268,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 469
+  },
+  {
+   "step": 269,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 470
+  },
+  {
+   "step": 270,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 471
+  },
+  {
+   "step": 271,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 472
+  },
+  {
+   "step": 272,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 473
+  },
+  {
+   "step": 273,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 474
+  },
+  {
+   "step": 274,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 475
+  },
+  {
+   "step": 275,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 476
+  },
+  {
+   "step": 276,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 477
+  },
+  {
+   "step": 277,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 478
+  },
+  {
+   "step": 278,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 479
+  },
+  {
+   "step": 279,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 480
+  },
+  {
+   "step": 280,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 481
+  },
+  {
+   "step": 281,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 482
+  },
+  {
+   "step": 282,
+   "loss": 0.7604,
+   "class": 1.0,
+   "mem": 0.0,
+   "nsml_count": 483
+  },
+  {
+   "step": 283,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 484
+  },
+  {
+   "step": 284,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 485
+  },
+  {
+   "step": 285,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 486
+  },
+  {
+   "step": 286,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 487
+  },
+  {
+   "step": 287,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 488
+  },
+  {
+   "step": 288,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 489
+  },
+  {
+   "step": 289,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 490
+  },
+  {
+   "step": 290,
+   "loss": 0.2839,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 491
+  },
+  {
+   "step": 291,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 492
+  },
+  {
+   "step": 292,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 493
+  },
+  {
+   "step": 293,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 494
+  },
+  {
+   "step": 294,
+   "loss": 0.001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 495
+  },
+  {
+   "step": 295,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 496
+  },
+  {
+   "step": 296,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 497
+  },
+  {
+   "step": 297,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 498
+  },
+  {
+   "step": 298,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 499
+  },
+  {
+   "step": 299,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 500
+  },
+  {
+   "step": 300,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 501
+  },
+  {
+   "step": 301,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 502
+  },
+  {
+   "step": 302,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 503
+  },
+  {
+   "step": 303,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 504
+  },
+  {
+   "step": 304,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 505
+  },
+  {
+   "step": 305,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 506
+  },
+  {
+   "step": 306,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 507
+  },
+  {
+   "step": 307,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 508
+  },
+  {
+   "step": 308,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 509
+  },
+  {
+   "step": 309,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 510
+  },
+  {
+   "step": 310,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 511
+  },
+  {
+   "step": 311,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 512
+  },
+  {
+   "step": 312,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 513
+  },
+  {
+   "step": 313,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 514
+  },
+  {
+   "step": 314,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 515
+  },
+  {
+   "step": 315,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 516
+  },
+  {
+   "step": 316,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 517
+  },
+  {
+   "step": 317,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 518
+  },
+  {
+   "step": 318,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 519
+  },
+  {
+   "step": 319,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 520
+  },
+  {
+   "step": 320,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 521
+  },
+  {
+   "step": 321,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 522
+  },
+  {
+   "step": 322,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 523
+  },
+  {
+   "step": 323,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 524
+  },
+  {
+   "step": 324,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 525
+  },
+  {
+   "step": 325,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 526
+  },
+  {
+   "step": 326,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 527
+  },
+  {
+   "step": 327,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 528
+  },
+  {
+   "step": 328,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 529
+  },
+  {
+   "step": 329,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 530
+  },
+  {
+   "step": 330,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 531
+  },
+  {
+   "step": 331,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 532
+  },
+  {
+   "step": 332,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 533
+  },
+  {
+   "step": 333,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 534
+  },
+  {
+   "step": 334,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 535
+  },
+  {
+   "step": 335,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 536
+  },
+  {
+   "step": 336,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 537
+  },
+  {
+   "step": 337,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 538
+  },
+  {
+   "step": 338,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 539
+  },
+  {
+   "step": 339,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 540
+  },
+  {
+   "step": 340,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 541
+  },
+  {
+   "step": 341,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 542
+  },
+  {
+   "step": 342,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 543
+  },
+  {
+   "step": 343,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 544
+  },
+  {
+   "step": 344,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 545
+  },
+  {
+   "step": 345,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 546
+  },
+  {
+   "step": 346,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 547
+  },
+  {
+   "step": 347,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 548
+  },
+  {
+   "step": 348,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 549
+  },
+  {
+   "step": 349,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 550
+  },
+  {
+   "step": 350,
+   "loss": 0.0027,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 551
+  },
+  {
+   "step": 351,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 552
+  },
+  {
+   "step": 352,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 553
+  },
+  {
+   "step": 353,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 554
+  },
+  {
+   "step": 354,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 555
+  },
+  {
+   "step": 355,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 556
+  },
+  {
+   "step": 356,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 557
+  },
+  {
+   "step": 357,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 558
+  },
+  {
+   "step": 358,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 559
+  },
+  {
+   "step": 359,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 560
+  },
+  {
+   "step": 360,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 561
+  },
+  {
+   "step": 361,
+   "loss": 0.0009,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 562
+  },
+  {
+   "step": 362,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 563
+  },
+  {
+   "step": 363,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 564
+  },
+  {
+   "step": 364,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 565
+  },
+  {
+   "step": 365,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 566
+  },
+  {
+   "step": 366,
+   "loss": 16.9708,
+   "class": 1.0,
+   "mem": 0.0,
+   "nsml_count": 567
+  },
+  {
+   "step": 367,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 568
+  },
+  {
+   "step": 368,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 569
+  },
+  {
+   "step": 369,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 570
+  },
+  {
+   "step": 370,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 571
+  },
+  {
+   "step": 371,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 572
+  },
+  {
+   "step": 372,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 573
+  },
+  {
+   "step": 373,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 574
+  },
+  {
+   "step": 374,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 575
+  },
+  {
+   "step": 375,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 576
+  },
+  {
+   "step": 376,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 577
+  },
+  {
+   "step": 377,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 578
+  },
+  {
+   "step": 378,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 579
+  },
+  {
+   "step": 379,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 580
+  },
+  {
+   "step": 380,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 581
+  },
+  {
+   "step": 381,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 582
+  },
+  {
+   "step": 382,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 583
+  },
+  {
+   "step": 383,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 584
+  },
+  {
+   "step": 384,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 585
+  },
+  {
+   "step": 385,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 586
+  },
+  {
+   "step": 386,
+   "loss": 0.0012,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 587
+  },
+  {
+   "step": 387,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 588
+  },
+  {
+   "step": 388,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 589
+  },
+  {
+   "step": 389,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 590
+  },
+  {
+   "step": 390,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 591
+  },
+  {
+   "step": 391,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 592
+  },
+  {
+   "step": 392,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 593
+  },
+  {
+   "step": 393,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 594
+  },
+  {
+   "step": 394,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 595
+  },
+  {
+   "step": 395,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 596
+  },
+  {
+   "step": 396,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 597
+  },
+  {
+   "step": 397,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 598
+  },
+  {
+   "step": 398,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 599
+  },
+  {
+   "step": 399,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 600
+  },
+  {
+   "step": 400,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 601
+  },
+  {
+   "step": 401,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 602
+  },
+  {
+   "step": 402,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 603
+  },
+  {
+   "step": 403,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 604
+  },
+  {
+   "step": 404,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 605
+  },
+  {
+   "step": 405,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 606
+  },
+  {
+   "step": 406,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 607
+  },
+  {
+   "step": 407,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 608
+  },
+  {
+   "step": 408,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 609
+  },
+  {
+   "step": 409,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 610
+  },
+  {
+   "step": 410,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 611
+  },
+  {
+   "step": 411,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 612
+  },
+  {
+   "step": 412,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 613
+  },
+  {
+   "step": 413,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 614
+  },
+  {
+   "step": 414,
+   "loss": 0.0084,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 615
+  },
+  {
+   "step": 415,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 616
+  },
+  {
+   "step": 416,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 617
+  },
+  {
+   "step": 417,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 618
+  },
+  {
+   "step": 418,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 619
+  },
+  {
+   "step": 419,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 620
+  },
+  {
+   "step": 420,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 621
+  },
+  {
+   "step": 421,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 622
+  },
+  {
+   "step": 422,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 623
+  },
+  {
+   "step": 423,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 624
+  },
+  {
+   "step": 424,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 625
+  },
+  {
+   "step": 425,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 626
+  },
+  {
+   "step": 426,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 627
+  },
+  {
+   "step": 427,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 628
+  },
+  {
+   "step": 428,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 629
+  },
+  {
+   "step": 429,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 630
+  },
+  {
+   "step": 430,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 631
+  },
+  {
+   "step": 431,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 632
+  },
+  {
+   "step": 432,
+   "loss": 0.0005,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 633
+  },
+  {
+   "step": 433,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 634
+  },
+  {
+   "step": 434,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 635
+  },
+  {
+   "step": 435,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 636
+  },
+  {
+   "step": 436,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 637
+  },
+  {
+   "step": 437,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 638
+  },
+  {
+   "step": 438,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 639
+  },
+  {
+   "step": 439,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 640
+  },
+  {
+   "step": 440,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 641
+  },
+  {
+   "step": 441,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 642
+  },
+  {
+   "step": 442,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 643
+  },
+  {
+   "step": 443,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 644
+  },
+  {
+   "step": 444,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 645
+  },
+  {
+   "step": 445,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 646
+  },
+  {
+   "step": 446,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 647
+  },
+  {
+   "step": 447,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 648
+  },
+  {
+   "step": 448,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 649
+  },
+  {
+   "step": 449,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 650
+  },
+  {
+   "step": 450,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 651
+  },
+  {
+   "step": 451,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 652
+  },
+  {
+   "step": 452,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 653
+  },
+  {
+   "step": 453,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 654
+  },
+  {
+   "step": 454,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 655
+  },
+  {
+   "step": 455,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 656
+  },
+  {
+   "step": 456,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 657
+  },
+  {
+   "step": 457,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 658
+  },
+  {
+   "step": 458,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 659
+  },
+  {
+   "step": 459,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 660
+  },
+  {
+   "step": 460,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 661
+  },
+  {
+   "step": 461,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 662
+  },
+  {
+   "step": 462,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 663
+  },
+  {
+   "step": 463,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 664
+  },
+  {
+   "step": 464,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 665
+  },
+  {
+   "step": 465,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 666
+  },
+  {
+   "step": 466,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 667
+  },
+  {
+   "step": 467,
+   "loss": 0.0005,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 668
+  },
+  {
+   "step": 468,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 669
+  },
+  {
+   "step": 469,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 670
+  },
+  {
+   "step": 470,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 671
+  },
+  {
+   "step": 471,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 672
+  },
+  {
+   "step": 472,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 673
+  },
+  {
+   "step": 473,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 674
+  },
+  {
+   "step": 474,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 675
+  },
+  {
+   "step": 475,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 676
+  },
+  {
+   "step": 476,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 677
+  },
+  {
+   "step": 477,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 678
+  },
+  {
+   "step": 478,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 679
+  },
+  {
+   "step": 479,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 680
+  },
+  {
+   "step": 480,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 681
+  },
+  {
+   "step": 481,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 682
+  },
+  {
+   "step": 482,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 683
+  },
+  {
+   "step": 483,
+   "loss": 0.0569,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 684
+  },
+  {
+   "step": 484,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 685
+  },
+  {
+   "step": 485,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 686
+  },
+  {
+   "step": 486,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 687
+  },
+  {
+   "step": 487,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 688
+  },
+  {
+   "step": 488,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 689
+  },
+  {
+   "step": 489,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 690
+  },
+  {
+   "step": 490,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 691
+  },
+  {
+   "step": 491,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 692
+  },
+  {
+   "step": 492,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 693
+  },
+  {
+   "step": 493,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 694
+  },
+  {
+   "step": 494,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 695
+  },
+  {
+   "step": 495,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 696
+  },
+  {
+   "step": 496,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 697
+  },
+  {
+   "step": 497,
+   "loss": 0.0008,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 698
+  },
+  {
+   "step": 498,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 699
+  },
+  {
+   "step": 499,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 700
+  },
+  {
+   "step": 500,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 701
+  },
+  {
+   "step": 501,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 702
+  },
+  {
+   "step": 502,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 703
+  },
+  {
+   "step": 503,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 704
+  },
+  {
+   "step": 504,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 705
+  },
+  {
+   "step": 505,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 706
+  },
+  {
+   "step": 506,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 707
+  },
+  {
+   "step": 507,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 708
+  },
+  {
+   "step": 508,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 709
+  },
+  {
+   "step": 509,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 710
+  },
+  {
+   "step": 510,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 711
+  },
+  {
+   "step": 511,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 712
+  },
+  {
+   "step": 512,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 713
+  },
+  {
+   "step": 513,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 714
+  },
+  {
+   "step": 514,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 715
+  },
+  {
+   "step": 515,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 716
+  },
+  {
+   "step": 516,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 717
+  },
+  {
+   "step": 517,
+   "loss": 0.0005,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 718
+  },
+  {
+   "step": 518,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 719
+  },
+  {
+   "step": 519,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 720
+  },
+  {
+   "step": 520,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 721
+  },
+  {
+   "step": 521,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 722
+  },
+  {
+   "step": 522,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 723
+  },
+  {
+   "step": 523,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 724
+  },
+  {
+   "step": 524,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 725
+  },
+  {
+   "step": 525,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 726
+  },
+  {
+   "step": 526,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 727
+  },
+  {
+   "step": 527,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 728
+  },
+  {
+   "step": 528,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 729
+  },
+  {
+   "step": 529,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 730
+  },
+  {
+   "step": 530,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 731
+  },
+  {
+   "step": 531,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 732
+  },
+  {
+   "step": 532,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 733
+  },
+  {
+   "step": 533,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 734
+  },
+  {
+   "step": 534,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 735
+  },
+  {
+   "step": 535,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 736
+  },
+  {
+   "step": 536,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 737
+  },
+  {
+   "step": 537,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 738
+  },
+  {
+   "step": 538,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 739
+  },
+  {
+   "step": 539,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 740
+  },
+  {
+   "step": 540,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 741
+  },
+  {
+   "step": 541,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 742
+  },
+  {
+   "step": 542,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 743
+  },
+  {
+   "step": 543,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 744
+  },
+  {
+   "step": 544,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 745
+  },
+  {
+   "step": 545,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 746
+  },
+  {
+   "step": 546,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 747
+  },
+  {
+   "step": 547,
+   "loss": 0.0031,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 748
+  },
+  {
+   "step": 548,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 749
+  },
+  {
+   "step": 549,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 750
+  },
+  {
+   "step": 550,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 751
+  },
+  {
+   "step": 551,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 752
+  },
+  {
+   "step": 552,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 753
+  },
+  {
+   "step": 553,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 754
+  },
+  {
+   "step": 554,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 755
+  },
+  {
+   "step": 555,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 756
+  },
+  {
+   "step": 556,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 757
+  },
+  {
+   "step": 557,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 758
+  },
+  {
+   "step": 558,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 759
+  },
+  {
+   "step": 559,
+   "loss": 0.0003,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 760
+  },
+  {
+   "step": 560,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 761
+  },
+  {
+   "step": 561,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 762
+  },
+  {
+   "step": 562,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 763
+  },
+  {
+   "step": 563,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 764
+  },
+  {
+   "step": 564,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 765
+  },
+  {
+   "step": 565,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 766
+  },
+  {
+   "step": 566,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 767
+  },
+  {
+   "step": 567,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 768
+  },
+  {
+   "step": 568,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 769
+  },
+  {
+   "step": 569,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 770
+  },
+  {
+   "step": 570,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 771
+  },
+  {
+   "step": 571,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 772
+  },
+  {
+   "step": 572,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 773
+  },
+  {
+   "step": 573,
+   "loss": 0.001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 774
+  },
+  {
+   "step": 574,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 775
+  },
+  {
+   "step": 575,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 776
+  },
+  {
+   "step": 576,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 777
+  },
+  {
+   "step": 577,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 778
+  },
+  {
+   "step": 578,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 779
+  },
+  {
+   "step": 579,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 780
+  },
+  {
+   "step": 580,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 781
+  },
+  {
+   "step": 581,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 782
+  },
+  {
+   "step": 582,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 783
+  },
+  {
+   "step": 583,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 784
+  },
+  {
+   "step": 584,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 785
+  },
+  {
+   "step": 585,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 786
+  },
+  {
+   "step": 586,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 787
+  },
+  {
+   "step": 587,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 788
+  },
+  {
+   "step": 588,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 789
+  },
+  {
+   "step": 589,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 790
+  },
+  {
+   "step": 590,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 791
+  },
+  {
+   "step": 591,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 792
+  },
+  {
+   "step": 592,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 793
+  },
+  {
+   "step": 593,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 794
+  },
+  {
+   "step": 594,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 795
+  },
+  {
+   "step": 595,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 796
+  },
+  {
+   "step": 596,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 797
+  },
+  {
+   "step": 597,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 798
+  },
+  {
+   "step": 598,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 799
+  },
+  {
+   "step": 599,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 800
+  },
+  {
+   "step": 600,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 801
+  },
+  {
+   "step": 601,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 802
+  },
+  {
+   "step": 602,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 803
+  },
+  {
+   "step": 603,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 804
+  },
+  {
+   "step": 604,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 805
+  },
+  {
+   "step": 605,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 806
+  },
+  {
+   "step": 606,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 807
+  },
+  {
+   "step": 607,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 808
+  },
+  {
+   "step": 608,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 809
+  },
+  {
+   "step": 609,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 810
+  },
+  {
+   "step": 610,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 811
+  },
+  {
+   "step": 611,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 812
+  },
+  {
+   "step": 612,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 813
+  },
+  {
+   "step": 613,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 814
+  },
+  {
+   "step": 614,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 815
+  },
+  {
+   "step": 615,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 816
+  },
+  {
+   "step": 616,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 817
+  },
+  {
+   "step": 617,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 818
+  },
+  {
+   "step": 618,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 819
+  },
+  {
+   "step": 619,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 820
+  },
+  {
+   "step": 620,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 821
+  },
+  {
+   "step": 621,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 822
+  },
+  {
+   "step": 622,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 823
+  },
+  {
+   "step": 623,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 824
+  },
+  {
+   "step": 624,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 825
+  },
+  {
+   "step": 625,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 826
+  },
+  {
+   "step": 626,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 827
+  },
+  {
+   "step": 627,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 828
+  },
+  {
+   "step": 628,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 829
+  },
+  {
+   "step": 629,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 830
+  },
+  {
+   "step": 630,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 831
+  },
+  {
+   "step": 631,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 832
+  },
+  {
+   "step": 632,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 833
+  },
+  {
+   "step": 633,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 834
+  },
+  {
+   "step": 634,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 835
+  },
+  {
+   "step": 635,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 836
+  },
+  {
+   "step": 636,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 837
+  },
+  {
+   "step": 637,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 838
+  },
+  {
+   "step": 638,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 839
+  },
+  {
+   "step": 639,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 840
+  },
+  {
+   "step": 640,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 841
+  },
+  {
+   "step": 641,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 842
+  },
+  {
+   "step": 642,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 843
+  },
+  {
+   "step": 643,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 844
+  },
+  {
+   "step": 644,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 845
+  },
+  {
+   "step": 645,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 846
+  },
+  {
+   "step": 646,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 847
+  },
+  {
+   "step": 647,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 848
+  },
+  {
+   "step": 648,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 849
+  },
+  {
+   "step": 649,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 850
+  },
+  {
+   "step": 650,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 851
+  },
+  {
+   "step": 651,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 852
+  },
+  {
+   "step": 652,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 853
+  },
+  {
+   "step": 653,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 854
+  },
+  {
+   "step": 654,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 855
+  },
+  {
+   "step": 655,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 856
+  },
+  {
+   "step": 656,
+   "loss": 0.0002,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 857
+  },
+  {
+   "step": 657,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 858
+  },
+  {
+   "step": 658,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 859
+  },
+  {
+   "step": 659,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 860
+  },
+  {
+   "step": 660,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 861
+  },
+  {
+   "step": 661,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 862
+  },
+  {
+   "step": 662,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 863
+  },
+  {
+   "step": 663,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 864
+  },
+  {
+   "step": 664,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 865
+  },
+  {
+   "step": 665,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 866
+  },
+  {
+   "step": 666,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 867
+  },
+  {
+   "step": 667,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 868
+  },
+  {
+   "step": 668,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 869
+  },
+  {
+   "step": 669,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 870
+  },
+  {
+   "step": 670,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 871
+  },
+  {
+   "step": 671,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 872
+  },
+  {
+   "step": 672,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 873
+  },
+  {
+   "step": 673,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 874
+  },
+  {
+   "step": 674,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 875
+  },
+  {
+   "step": 675,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 876
+  },
+  {
+   "step": 676,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 877
+  },
+  {
+   "step": 677,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 878
+  },
+  {
+   "step": 678,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 879
+  },
+  {
+   "step": 679,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 880
+  },
+  {
+   "step": 680,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 881
+  },
+  {
+   "step": 681,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 882
+  },
+  {
+   "step": 682,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 883
+  },
+  {
+   "step": 683,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 884
+  },
+  {
+   "step": 684,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 885
+  },
+  {
+   "step": 685,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 886
+  },
+  {
+   "step": 686,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 887
+  },
+  {
+   "step": 687,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 888
+  },
+  {
+   "step": 688,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 889
+  },
+  {
+   "step": 689,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 890
+  },
+  {
+   "step": 690,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 891
+  },
+  {
+   "step": 691,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 892
+  },
+  {
+   "step": 692,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 893
+  },
+  {
+   "step": 693,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 894
+  },
+  {
+   "step": 694,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 895
+  },
+  {
+   "step": 695,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 896
+  },
+  {
+   "step": 696,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 897
+  },
+  {
+   "step": 697,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 898
+  },
+  {
+   "step": 698,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 899
+  },
+  {
+   "step": 699,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 900
+  },
+  {
+   "step": 700,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 901
+  },
+  {
+   "step": 701,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 902
+  },
+  {
+   "step": 702,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 903
+  },
+  {
+   "step": 703,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 904
+  },
+  {
+   "step": 704,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 905
+  },
+  {
+   "step": 705,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 906
+  },
+  {
+   "step": 706,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 907
+  },
+  {
+   "step": 707,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 908
+  },
+  {
+   "step": 708,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 909
+  },
+  {
+   "step": 709,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 910
+  },
+  {
+   "step": 710,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 911
+  },
+  {
+   "step": 711,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 912
+  },
+  {
+   "step": 712,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 913
+  },
+  {
+   "step": 713,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 914
+  },
+  {
+   "step": 714,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 915
+  },
+  {
+   "step": 715,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 916
+  },
+  {
+   "step": 716,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 917
+  },
+  {
+   "step": 717,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 918
+  },
+  {
+   "step": 718,
+   "loss": 0.0001,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 919
+  },
+  {
+   "step": 719,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 920
+  },
+  {
+   "step": 720,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 921
+  },
+  {
+   "step": 721,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 922
+  },
+  {
+   "step": 722,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 923
+  },
+  {
+   "step": 723,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 924
+  },
+  {
+   "step": 724,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 925
+  },
+  {
+   "step": 725,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 926
+  },
+  {
+   "step": 726,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 927
+  },
+  {
+   "step": 727,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 928
+  },
+  {
+   "step": 728,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 929
+  },
+  {
+   "step": 729,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 930
+  },
+  {
+   "step": 730,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 931
+  },
+  {
+   "step": 731,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 932
+  },
+  {
+   "step": 732,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 933
+  },
+  {
+   "step": 733,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 934
+  },
+  {
+   "step": 734,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 935
+  },
+  {
+   "step": 735,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 936
+  },
+  {
+   "step": 736,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 937
+  },
+  {
+   "step": 737,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 938
+  },
+  {
+   "step": 738,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 939
+  },
+  {
+   "step": 739,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 940
+  },
+  {
+   "step": 740,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 941
+  },
+  {
+   "step": 741,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 942
+  },
+  {
+   "step": 742,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 943
+  },
+  {
+   "step": 743,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 944
+  },
+  {
+   "step": 744,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 945
+  },
+  {
+   "step": 745,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 946
+  },
+  {
+   "step": 746,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 947
+  },
+  {
+   "step": 747,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 948
+  },
+  {
+   "step": 748,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 949
+  },
+  {
+   "step": 749,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 950
+  },
+  {
+   "step": 750,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 951
+  },
+  {
+   "step": 751,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 952
+  },
+  {
+   "step": 752,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 953
+  },
+  {
+   "step": 753,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 954
+  },
+  {
+   "step": 754,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 955
+  },
+  {
+   "step": 755,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 956
+  },
+  {
+   "step": 756,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 957
+  },
+  {
+   "step": 757,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 958
+  },
+  {
+   "step": 758,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 959
+  },
+  {
+   "step": 759,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 960
+  },
+  {
+   "step": 760,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 961
+  },
+  {
+   "step": 761,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 962
+  },
+  {
+   "step": 762,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 963
+  },
+  {
+   "step": 763,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 964
+  },
+  {
+   "step": 764,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 965
+  },
+  {
+   "step": 765,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 966
+  },
+  {
+   "step": 766,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 967
+  },
+  {
+   "step": 767,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 968
+  },
+  {
+   "step": 768,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 969
+  },
+  {
+   "step": 769,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 970
+  },
+  {
+   "step": 770,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 971
+  },
+  {
+   "step": 771,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 972
+  },
+  {
+   "step": 772,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 973
+  },
+  {
+   "step": 773,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 974
+  },
+  {
+   "step": 774,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 975
+  },
+  {
+   "step": 775,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 976
+  },
+  {
+   "step": 776,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 977
+  },
+  {
+   "step": 777,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 978
+  },
+  {
+   "step": 778,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 979
+  },
+  {
+   "step": 779,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 980
+  },
+  {
+   "step": 780,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 981
+  },
+  {
+   "step": 781,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 982
+  },
+  {
+   "step": 782,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 983
+  },
+  {
+   "step": 783,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 984
+  },
+  {
+   "step": 784,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 985
+  },
+  {
+   "step": 785,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 986
+  },
+  {
+   "step": 786,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 987
+  },
+  {
+   "step": 787,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 988
+  },
+  {
+   "step": 788,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 989
+  },
+  {
+   "step": 789,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 990
+  },
+  {
+   "step": 790,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 991
+  },
+  {
+   "step": 791,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 992
+  },
+  {
+   "step": 792,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 993
+  },
+  {
+   "step": 793,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 994
+  },
+  {
+   "step": 794,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 995
+  },
+  {
+   "step": 795,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 996
+  },
+  {
+   "step": 796,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 997
+  },
+  {
+   "step": 797,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 998
+  },
+  {
+   "step": 798,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 999
+  },
+  {
+   "step": 799,
+   "loss": 0.0,
+   "class": 1.0,
+   "mem": 1.0,
+   "nsml_count": 1000
+  }
+ ],
+ "elapsed_s": 1237.2,
+ "nsml_count": 1000
+}

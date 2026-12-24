@@ -1,0 +1,128 @@
+{
+ "prereg": "native_neural_vq_v02_preregistration.md",
+ "seeds": [
+  20261401,
+  20261402,
+  20261403
+ ],
+ "status": "codebook smoke only; soft VQ-AE v0.2 on real CG/music/video; no caption/teacher; no capability",
+ "v0_negative_preserved": "native_neural_vq_results.json",
+ "v01_result_preserved": "native_neural_vq_v01_results.json",
+ "v01_mean_holdout_mse": {
+  "image": 0.00273,
+  "audio": 0.209462,
+  "video": 0.003705
+ },
+ "kmeans_baseline_holdout_mse": {
+  "image": 0.002117,
+  "audio": 0.116854,
+  "video": 0.003056
+ },
+ "runs": {
+  "image": [
+   {
+    "seed": 20261401,
+    "nan": false,
+    "steps": 1200,
+    "train_loss_first": 0.153421,
+    "train_loss_last": 0.01709,
+    "holdout_mse": 0.883257,
+    "codes_used_holdout": 16,
+    "dead_resets": 79
+   },
+   {
+    "seed": 20261402,
+    "nan": false,
+    "steps": 1200,
+    "train_loss_first": 0.136385,
+    "train_loss_last": 0.01112,
+    "holdout_mse": 0.274594,
+    "codes_used_holdout": 16,
+    "dead_resets": 75
+   },
+   {
+    "seed": 20261403,
+    "nan": false,
+    "steps": 1200,
+    "train_loss_first": 0.200324,
+    "train_loss_last": 0.011563,
+    "holdout_mse": 0.273941,
+    "codes_used_holdout": 15,
+    "dead_resets": 70
+   }
+  ],
+  "audio": [
+   {
+    "seed": 20261401,
+    "nan": false,
+    "steps": 1200,
+    "train_loss_first": 0.278296,
+    "train_loss_last": 0.21605,
+    "holdout_mse": 0.954129,
+    "codes_used_holdout": 16,
+    "dead_resets": 36
+   },
+   {
+    "seed": 20261402,
+    "nan": false,
+    "steps": 1200,
+    "train_loss_first": 0.276799,
+    "train_loss_last": 0.26144,
+    "holdout_mse": 1.340838,
+    "codes_used_holdout": 16,
+    "dead_resets": 28
+   },
+   {
+    "seed": 20261403,
+    "nan": false,
+    "steps": 1200,
+    "train_loss_first": 0.271044,
+    "train_loss_last": 0.375691,
+    "holdout_mse": 0.731478,
+    "codes_used_holdout": 16,
+    "dead_resets": 34
+   }
+  ],
+  "video": [
+   {
+    "seed": 20261401,
+    "nan": false,
+    "steps": 1200,
+    "train_loss_first": 0.1216,
+    "train_loss_last": 0.022001,
+    "holdout_mse": 0.739317,
+    "codes_used_holdout": 16,
+    "dead_resets": 73
+   },
+   {
+    "seed": 20261402,
+    "nan": false,
+    "steps": 1200,
+    "train_loss_first": 0.112153,
+    "train_loss_last": 0.010955,
+    "holdout_mse": 0.314603,
+    "codes_used_holdout": 16,
+    "dead_resets": 49
+   },
+   {
+    "seed": 20261403,
+    "nan": false,
+    "steps": 1200,
+    "train_loss_first": 0.165369,
+    "train_loss_last": 0.019406,
+    "holdout_mse": 0.281096,
+    "codes_used_holdout": 15,
+    "dead_resets": 77
+   }
+  ]
+ },
+ "passed": false,
+ "mean_codes_image": 15.67,
+ "mean_mse_image": 0.477264,
+ "mean_codes_audio": 16.0,
+ "mean_mse_audio": 1.008815,
+ "mean_codes_video": 15.67,
+ "mean_mse_video": 0.445005,
+ "elapsed_s": 16.0,
+ "note": "v0.2 soft VQ (tau=.5) + larger hidden/latent + 1200 steps + dead reset; 3 seeds; K=16; real CG/music/video; pass = codes>=8 and mean MSE <= v0.1; kmeans still reported; no release."
+}

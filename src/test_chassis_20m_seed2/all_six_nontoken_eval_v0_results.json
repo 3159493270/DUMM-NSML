@@ -1,0 +1,47 @@
+{
+ "note": "all-six non-token heldout evaluation; fresh fields; target next observation embedding mean; not 相元",
+ "per_project": {
+  "image": {
+   "n_states": 12,
+   "model_mse": 0.006484,
+   "baseline_current_embedding_mse": 0.000118,
+   "no_action_mse": 0.006632,
+   "two_action_pred_diff": 0.00031
+  },
+  "music": {
+   "n_states": 12,
+   "model_mse": 0.006731,
+   "baseline_current_embedding_mse": 0.000374,
+   "no_action_mse": 0.006698,
+   "two_action_pred_diff": 0.000408
+  },
+  "math": {
+   "n_states": 12,
+   "model_mse": 0.531029,
+   "baseline_current_embedding_mse": 0.65211,
+   "no_action_mse": 0.532368,
+   "two_action_pred_diff": 0.000749
+  },
+  "language": {
+   "n_states": 12,
+   "model_mse": 0.711449,
+   "baseline_current_embedding_mse": 0.249373,
+   "no_action_mse": 0.7115,
+   "two_action_pred_diff": 0.000635
+  },
+  "video": {
+   "n_states": 12,
+   "model_mse": 0.007267,
+   "baseline_current_embedding_mse": 9e-06,
+   "no_action_mse": 0.007173,
+   "two_action_pred_diff": 0.000875
+  },
+  "programming": {
+   "n_states": 12,
+   "model_mse": 0.003314,
+   "baseline_current_embedding_mse": 0.0,
+   "no_action_mse": 0.003441,
+   "two_action_pred_diff": 0.000359
+  }
+ }
+}

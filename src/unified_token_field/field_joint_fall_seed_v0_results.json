@@ -1,0 +1,21 @@
+{
+ "note": "joint base-OO voting + independent fall heads seeds 31/32/33; no slow loop; not L1/paper",
+ "n_test": 240,
+ "seeds": {
+  "31": {
+   "fall_acc": 1.0,
+   "joint_event_acc": 0.95
+  },
+  "32": {
+   "fall_acc": 1.0,
+   "joint_event_acc": 0.95
+  },
+  "33": {
+   "fall_acc": 1.0,
+   "joint_event_acc": 0.95
+  }
+ },
+ "base_accuracy_240": 0.949999988079071,
+ "mean_joint": 0.9499999999999998,
+ "std_joint": 1.1102230246251565e-16
+}

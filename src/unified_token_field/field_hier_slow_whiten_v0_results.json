@@ -1,0 +1,53 @@
+{
+ "note": "raw/centered/whitened hierarchical vectors -> OnlineReplayState; no slow training; not L1/paper",
+ "test_event_accuracy": 0.8333333333333334,
+ "n_train": 480,
+ "raw": {
+  "tag": "raw",
+  "fast_norm": 0.9221515655517578,
+  "slow_norm": 0.7995291948318481,
+  "slow_effective_rank": 7.758446216583252,
+  "slow_stable_rank": 1.0268179178237915,
+  "slow_top5": [
+   0.7890191674232483,
+   0.07589076459407806,
+   0.06104251369833946,
+   0.04182249680161476,
+   0.0335850715637207
+  ],
+  "pruned": 1658,
+  "slow_sparsity": 0.40478515625
+ },
+ "centered": {
+  "tag": "centered",
+  "fast_norm": 0.9948062300682068,
+  "slow_norm": 0.9086383581161499,
+  "slow_effective_rank": 4.167111873626709,
+  "slow_stable_rank": 1.0138059854507446,
+  "slow_top5": [
+   0.9024304151535034,
+   0.0780741274356842,
+   0.047697763890028,
+   0.027386663481593132,
+   0.020066460594534874
+  ],
+  "pruned": 1255,
+  "slow_sparsity": 0.306396484375
+ },
+ "whitened": {
+  "tag": "whitened",
+  "fast_norm": 0.5322644114494324,
+  "slow_norm": 0.3919738829135895,
+  "slow_effective_rank": 23.504486083984375,
+  "slow_stable_rank": 2.6971590518951416,
+  "slow_top5": [
+   0.23867328464984894,
+   0.21706724166870117,
+   0.13902638852596283,
+   0.10190865397453308,
+   0.09494040161371231
+  ],
+  "pruned": 2961,
+  "slow_sparsity": 0.722900390625
+ }
+}

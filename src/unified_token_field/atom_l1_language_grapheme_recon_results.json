@@ -1,0 +1,37 @@
+{
+ "prereg": "atom_l1_language_grapheme_recon_preregistration.md",
+ "seeds": [
+  20262941,
+  20262942,
+  20262943
+ ],
+ "n_graphemes": 20,
+ "n_train": 1800,
+ "n_holdout": 1200,
+ "criterion": "holdout MSE mean <= .06 and every seed <= .07",
+ "scope": "L1 partial atom->raw only: 20 graphemes; standalone decoder, not unified field; no phonology/grammar/meaning/native",
+ "runs": [
+  {
+   "seed": 20262941,
+   "params": 134592,
+   "holdout_mse": 0.050899,
+   "baseline_class_mean_mse": 0.050746
+  },
+  {
+   "seed": 20262942,
+   "params": 134592,
+   "holdout_mse": 0.050721,
+   "baseline_class_mean_mse": 0.050746
+  },
+  {
+   "seed": 20262943,
+   "params": 134592,
+   "holdout_mse": 0.050828,
+   "baseline_class_mean_mse": 0.050746
+  }
+ ],
+ "passed": true,
+ "mean_holdout_mse": 0.050816,
+ "elapsed_s": 10.6,
+ "note": "L1 partial grapheme atom->raw; class-mean baseline reported; standalone, not unified field; no release."
+}

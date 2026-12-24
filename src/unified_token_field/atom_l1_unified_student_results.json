@@ -1,0 +1,59 @@
+{
+ "prereg": "atom_l1_unified_student_preregistration.md",
+ "seeds": [
+  20262871,
+  20262872,
+  20262873
+ ],
+ "model": "L1UnifiedStudent shared CNN + 7 heads (standalone; not unified field)",
+ "n_params_expected": null,
+ "criterion": "digit>=.90, operators>=.90, grapheme>=.85, initial>=.85, final>=.85, tone>=.85, graphic>=.90; every seed; no NaN",
+ "runs": [
+  {
+   "seed": 20262871,
+   "params": 276360,
+   "digit": 0.9241,
+   "operators": 0.9875,
+   "grapheme": 0.8533,
+   "initial": 0.8383,
+   "final": 0.8325,
+   "tone": 0.8183,
+   "graphic": 0.7861
+  },
+  {
+   "seed": 20262872,
+   "params": 276360,
+   "digit": 0.9407,
+   "operators": 0.98,
+   "grapheme": 0.85,
+   "initial": 0.8425,
+   "final": 0.8033,
+   "tone": 0.7967,
+   "graphic": 0.7389
+  },
+  {
+   "seed": 20262873,
+   "params": 276360,
+   "digit": 0.9426,
+   "operators": 0.9775,
+   "grapheme": 0.8458,
+   "initial": 0.83,
+   "final": 0.8158,
+   "tone": 0.74,
+   "graphic": 0.725
+  }
+ ],
+ "passed": false,
+ "params": 276360,
+ "mean": {
+  "digit": 0.9358,
+  "operators": 0.9817,
+  "grapheme": 0.8497,
+  "initial": 0.8369,
+  "final": 0.8172,
+  "tone": 0.785,
+  "graphic": 0.75
+ },
+ "elapsed_s": 11.0,
+ "note": "L1 unified shared-CNN student (7 heads); standalone, not unified-field backbone, not full L1; no maths/language laws, no reconstruction; exam not used for training; no release."
+}

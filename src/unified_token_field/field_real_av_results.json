@@ -1,0 +1,70 @@
+{
+ "prereg": "field_real_av_preregistration.md",
+ "seeds": [
+  20261701,
+  20261702,
+  20261703
+ ],
+ "source_video": "G:\\DSH RUN\\ace-step\\out\\v15-two-volumes\\preview\\vol1-50s-preview.mp4",
+ "frames_decoded": 1200,
+ "audio_frames": 5011,
+ "distinct_video_codes": 4,
+ "sample_count": 1200,
+ "steps": 800,
+ "batch": 32,
+ "eval_n": 200,
+ "random_baseline": 0.0625,
+ "criterion": "read/write mean >= .80 and every seed >= .70; no NaN",
+ "runs": [
+  {
+   "seed": 20261701,
+   "nan": false,
+   "params": 370944,
+   "fast_norm": 0.364049,
+   "slow_norm": 0.033107,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "conf": 0.99937,
+   "train_loss_first": 14.9996,
+   "train_loss_last": 0.001
+  },
+  {
+   "seed": 20261702,
+   "nan": false,
+   "params": 370944,
+   "fast_norm": 0.375333,
+   "slow_norm": 0.034968,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "conf": 0.99942,
+   "train_loss_first": 15.1996,
+   "train_loss_last": 0.0017
+  },
+  {
+   "seed": 20261703,
+   "nan": false,
+   "params": 370944,
+   "fast_norm": 0.365804,
+   "slow_norm": 0.034161,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "conf": 0.99928,
+   "train_loss_first": 14.716,
+   "train_loss_last": 0.0015
+  }
+ ],
+ "passed": true,
+ "writeback": {
+  "episodes_tested": 40,
+  "written": 40,
+  "next_turn_correct": 40,
+  "next_turn_acc": 1.0,
+  "threshold": 0.9,
+  "field_saved": "field_real_av_field.json"
+ },
+ "reload_exact": true,
+ "mean_read": 1.0,
+ "mean_write": 1.0,
+ "elapsed_s": 33.8,
+ "note": "Real preview video frame patch code -> real same-time audio frame code; 4-pair toy; general masked read + fast/slow + writeback; no caption/teacher/page table; toy only; no release."
+}

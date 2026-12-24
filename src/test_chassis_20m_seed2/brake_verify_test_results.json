@@ -1,0 +1,11 @@
+{
+ "chassis": "test_chassis_20m_seed2",
+ "key": 81,
+ "nsml_latest_value": 455,
+ "nsml_read_value": 455,
+ "local_full": 455,
+ "local_corrupt": 464,
+ "normal_pass": true,
+ "corrupt_pass": false,
+ "note": "cross-check brake prototype: local answer vs NSML latest; not truth verifier; test only; no release"
+}

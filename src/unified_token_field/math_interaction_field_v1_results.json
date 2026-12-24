@@ -1,0 +1,78 @@
+{
+ "note": "math/logic interaction rule field v1: raw native-symbol observation, agent actions, deterministic arithmetic feedback, snapshot/restore, counterfactual replay, minimal rule-core checks; FIELD ONLY, not trained/相元, no labels-only",
+ "actions": [
+  "set_operand",
+  "set_operator",
+  "apply",
+  "undo",
+  "toggle_carry",
+  "toggle_assoc"
+ ],
+ "operators": [
+  "+",
+  "−",
+  "×"
+ ],
+ "xiangyuan_gates": {
+  "observable_raw_symbols": true,
+  "touchable_actions": true,
+  "feedback_from_world_not_label_table": true,
+  "counterfactual_replay": true,
+  "minimal_rule_core": true,
+  "agent_relative_observation": true,
+  "holdout": true
+ },
+ "demo": {
+  "start_obs": "(7+5)+0=?",
+  "apply": {
+   "obs": "(7+5)+0=12",
+   "event": "applied",
+   "result": 12
+  },
+  "toggle_carry": {
+   "obs": "(7+5)+0=?",
+   "event": "carry_off"
+  },
+  "apply_no_carry": {
+   "obs": "(7+5)+0=2",
+   "event": "applied",
+   "result": 2
+  },
+  "set_operator_mul": {
+   "obs": "(7×5)+0=?",
+   "event": "operator_set"
+  },
+  "apply_mul_no_carry": {
+   "obs": "(7×5)+0=5",
+   "event": "applied",
+   "result": 5
+  },
+  "toggle_assoc": {
+   "obs": "7×(5+0)=?",
+   "event": "assoc_right"
+  },
+  "undo": {
+   "obs": "(7×5)+0=5",
+   "event": "undone",
+   "result": 5
+  }
+ },
+ "checks": {
+  "raw_symbol_observation": true,
+  "operand_operator_actions": true,
+  "apply_feedback_deterministic": true,
+  "carry_toggle_changes_rule": true,
+  "assoc_toggle_rule": true,
+  "undo_restores": true,
+  "snapshot_restore_exact": true,
+  "replay_deterministic": true,
+  "counterfactual_replay": true,
+  "commutative_addition": true,
+  "identity_addition_zero": true,
+  "identity_multiplication_one": true,
+  "inverse_subtraction_zero": true,
+  "operator_change": true,
+  "holdout_consistency": true
+ },
+ "all_checks": true
+}

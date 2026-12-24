@@ -1,0 +1,35 @@
+{
+ "note": "previous-feedback conditioning; target=step-2 event; target feedback token absent; no manual labels; no slow loop; not L1/paper",
+ "results": {
+  "with_prev": {
+   "name": "with_prev",
+   "field_tokens": 421,
+   "test_accuracy": 0.574999988079071
+  },
+  "no_prev": {
+   "name": "no_prev",
+   "field_tokens": 419,
+   "test_accuracy": 0.6499999761581421
+  }
+ },
+ "events_step2": {
+  "with_prev": {
+   "blocked": 49,
+   "blocked_heavy": 0,
+   "moved": 138,
+   "moved+fall": 6,
+   "no_block": 47,
+   "pushed": 0,
+   "pushed+fall": 0
+  },
+  "no_prev": {
+   "blocked": 49,
+   "blocked_heavy": 0,
+   "moved": 138,
+   "moved+fall": 6,
+   "no_block": 47,
+   "pushed": 0,
+   "pushed+fall": 0
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "note": "full-batch raw 16-patch + one-hot action -> 20M field + MLP decoder; 8 states x 2 actions; not 相元",
+ "steps": 300,
+ "train_mse": 0.000152,
+ "holdout_mse": 0.018072,
+ "elapsed_s": 34.8,
+ "history": [
+  {
+   "step": 0,
+   "loss": 0.04009
+  },
+  {
+   "step": 1,
+   "loss": 0.04279
+  },
+  {
+   "step": 2,
+   "loss": 0.03371
+  },
+  {
+   "step": 200,
+   "loss": 0.00123
+  }
+ ]
+}

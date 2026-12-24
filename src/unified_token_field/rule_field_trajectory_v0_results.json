@@ -1,0 +1,71 @@
+{
+ "note": "trajectory field v0; control tokens are text-modality symbols, not text; candidate symbols not atoms; keymap uses 3 transitions; no training; not L1/paper",
+ "events": [
+  "moved",
+  "moved",
+  "moved"
+ ],
+ "field_summary": {
+  "total_tokens": 542,
+  "by_modality": {
+   "text": 6,
+   "math": 0,
+   "image": 480,
+   "graphic": 0,
+   "audio": 0,
+   "video": 0,
+   "xiangyuan": 56
+  },
+  "by_kind": {
+   "vq_patch": 480,
+   "action_control": 3,
+   "feedback_control": 3,
+   "candidate_symbol": 56
+  },
+  "single_field": true,
+  "page_table": false,
+  "vocab_size": 1792,
+  "stride": 256,
+  "modalities": [
+   "text",
+   "math",
+   "image",
+   "graphic",
+   "audio",
+   "video",
+   "xiangyuan"
+  ],
+  "modality_ids": {
+   "text": 0,
+   "math": 1,
+   "image": 2,
+   "graphic": 3,
+   "audio": 4,
+   "video": 5,
+   "xiangyuan": 6
+  }
+ },
+ "field_roundtrip": true,
+ "forward_shape": [
+  1,
+  542,
+  1792
+ ],
+ "model_params": 256576,
+ "state_dict_roundtrip_exact": true,
+ "control_action_codes": {
+  "0": 0,
+  "1": 1,
+  "2": 2,
+  "3": 3,
+  "4": 4
+ },
+ "control_feedback_codes": {
+  "moved": 20,
+  "blocked": 21,
+  "blocked_heavy": 22,
+  "pushed": 23,
+  "no_block": 24,
+  "fall": 25
+ }
+}

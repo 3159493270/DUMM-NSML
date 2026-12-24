@@ -1,0 +1,136 @@
+{
+ "bridge": "v8 L1 student predictions -> actual atom-table indexes in ONE UnifiedTokenField",
+ "student": "atom_l1_unified_student_v8 seed 20262871",
+ "student_is_unified_field_backbone": false,
+ "atom_table_order": [
+  "math_atoms.jsonl",
+  "math_atoms_ext.jsonl",
+  "math_atoms_ext2.jsonl",
+  "language_atoms.jsonl",
+  "multimodal_atoms.jsonl",
+  "language_feed_v0/language_phonology_atoms.jsonl"
+ ],
+ "atom_table_total": 235,
+ "n_tokens": 12,
+ "reload_exact": true,
+ "all_codes_are_actual_atom_indexes": true,
+ "rows": [
+  {
+   "atom_id": "math.symbol.4",
+   "atom_index": 4,
+   "answer": 4,
+   "pred": 4,
+   "correct": true,
+   "raw_kind": "sklearn 8x8 digit 4"
+  },
+  {
+   "atom_id": "math.operator.00",
+   "atom_index": 10,
+   "answer": 0,
+   "pred": 0,
+   "correct": true,
+   "raw_kind": "operator + holdout font"
+  },
+  {
+   "atom_id": "lang.grapheme.65e5",
+   "atom_index": 129,
+   "answer": 10,
+   "pred": 10,
+   "correct": true,
+   "raw_kind": "grapheme 日 holdout font"
+  },
+  {
+   "atom_id": "lang.phoneme.initial.r",
+   "atom_index": 188,
+   "answer": 7,
+   "pred": 7,
+   "correct": true,
+   "raw_kind": "initial of 日"
+  },
+  {
+   "atom_id": "lang.phoneme.final.i",
+   "atom_index": 192,
+   "answer": 6,
+   "pred": 5,
+   "correct": false,
+   "raw_kind": "final of 日"
+  },
+  {
+   "atom_id": "lang.phoneme.tone.4",
+   "atom_index": 230,
+   "answer": 2,
+   "pred": 3,
+   "correct": false,
+   "raw_kind": "tone of 日"
+  },
+  {
+   "atom_id": "graphic.primitive.point",
+   "atom_index": 154,
+   "answer": 0,
+   "pred": 0,
+   "correct": true,
+   "raw_kind": "synthetic graphic point"
+  },
+  {
+   "atom_id": "graphic.primitive.line",
+   "atom_index": 155,
+   "answer": 1,
+   "pred": 1,
+   "correct": true,
+   "raw_kind": "synthetic graphic line"
+  },
+  {
+   "atom_id": "graphic.primitive.curve",
+   "atom_index": 156,
+   "answer": 2,
+   "pred": 2,
+   "correct": true,
+   "raw_kind": "synthetic graphic curve"
+  },
+  {
+   "atom_id": "graphic.primitive.fill",
+   "atom_index": 157,
+   "answer": 3,
+   "pred": 3,
+   "correct": true,
+   "raw_kind": "synthetic graphic fill"
+  },
+  {
+   "atom_id": "graphic.primitive.layer",
+   "atom_index": 158,
+   "answer": 4,
+   "pred": 4,
+   "correct": true,
+   "raw_kind": "synthetic graphic layer"
+  },
+  {
+   "atom_id": "graphic.primitive.transform",
+   "atom_index": 159,
+   "answer": 5,
+   "pred": 5,
+   "correct": true,
+   "raw_kind": "synthetic graphic transform"
+  }
+ ],
+ "wrong": [
+  {
+   "atom_id": "lang.phoneme.final.i",
+   "atom_index": 192,
+   "answer": 6,
+   "pred": 5,
+   "correct": false,
+   "raw_kind": "final of 日"
+  },
+  {
+   "atom_id": "lang.phoneme.tone.4",
+   "atom_index": 230,
+   "answer": 2,
+   "pred": 3,
+   "correct": false,
+   "raw_kind": "tone of 日"
+  }
+ ],
+ "scope": "prototype bridge only; actual atom-table indexes; standalone student; not end-to-end; not L1 full",
+ "elapsed_s": 0.3,
+ "note": "one flat UnifiedTokenField with actual atom indexes; no release."
+}

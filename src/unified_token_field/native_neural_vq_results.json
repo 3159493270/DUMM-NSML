@@ -1,0 +1,142 @@
+{
+ "prereg": "native_neural_vq_preregistration.md",
+ "seeds": [
+  20261401,
+  20261402,
+  20261403
+ ],
+ "status": "codebook/field smoke only; neural VQ-AE on real CG/music/video; no caption/teacher; no capability",
+ "data": {
+  "image": [
+   4096,
+   2048
+  ],
+  "audio": [
+   1017,
+   982
+  ],
+  "video": [
+   10240,
+   5120
+  ]
+ },
+ "kmeans_baseline_holdout_mse": {
+  "image": 0.002117,
+  "audio": 0.116854,
+  "video": 0.003056
+ },
+ "runs": {
+  "image": [
+   {
+    "seed": 20261401,
+    "nan": false,
+    "steps": 600,
+    "train_loss_first": 0.214464,
+    "train_loss_last": 0.019653,
+    "holdout_mse": 0.008515,
+    "codes_used_holdout": 3
+   },
+   {
+    "seed": 20261402,
+    "nan": false,
+    "steps": 600,
+    "train_loss_first": 0.287909,
+    "train_loss_last": 0.01807,
+    "holdout_mse": 0.008049,
+    "codes_used_holdout": 2
+   },
+   {
+    "seed": 20261403,
+    "nan": false,
+    "steps": 600,
+    "train_loss_first": 0.317734,
+    "train_loss_last": 0.020196,
+    "holdout_mse": 0.007037,
+    "codes_used_holdout": 2
+   }
+  ],
+  "audio": [
+   {
+    "seed": 20261401,
+    "nan": false,
+    "steps": 600,
+    "train_loss_first": 0.317638,
+    "train_loss_last": 0.259133,
+    "holdout_mse": 0.250114,
+    "codes_used_holdout": 1
+   },
+   {
+    "seed": 20261402,
+    "nan": false,
+    "steps": 600,
+    "train_loss_first": 0.381805,
+    "train_loss_last": 0.242738,
+    "holdout_mse": 0.236114,
+    "codes_used_holdout": 2
+   },
+   {
+    "seed": 20261403,
+    "nan": false,
+    "steps": 600,
+    "train_loss_first": 0.392096,
+    "train_loss_last": 0.227106,
+    "holdout_mse": 0.237039,
+    "codes_used_holdout": 2
+   }
+  ],
+  "video": [
+   {
+    "seed": 20261401,
+    "nan": false,
+    "steps": 600,
+    "train_loss_first": 0.197595,
+    "train_loss_last": 0.031595,
+    "holdout_mse": 0.012547,
+    "codes_used_holdout": 2
+   },
+   {
+    "seed": 20261402,
+    "nan": false,
+    "steps": 600,
+    "train_loss_first": 0.267548,
+    "train_loss_last": 0.023353,
+    "holdout_mse": 0.010532,
+    "codes_used_holdout": 2
+   },
+   {
+    "seed": 20261403,
+    "nan": false,
+    "steps": 600,
+    "train_loss_first": 0.287959,
+    "train_loss_last": 0.018586,
+    "holdout_mse": 0.009198,
+    "codes_used_holdout": 2
+   }
+  ]
+ },
+ "field": {
+  "total_tokens": 832,
+  "by_modality": {
+   "text": 21,
+   "math": 5,
+   "image": 144,
+   "graphic": 10,
+   "audio": 20,
+   "video": 514,
+   "xiangyuan": 118
+  },
+  "single_field": true,
+  "page_table": false,
+  "caption_tokens": 0,
+  "reload_exact": true,
+  "video_tokens": 514
+ },
+ "model": {
+  "params": 188272,
+  "random_loss": 7.67277,
+  "forward_ok": true,
+  "grads_finite": true
+ },
+ "elapsed_s": 9.2,
+ "note": "neural VQ-AE codebooks on real CG image/real music/real animatic frames; K=16; 3 seeds; no caption/teacher; field smoke with random FieldModel; not full T3/T4/T5; no release."
+}

@@ -1,0 +1,167 @@
+{
+ "note": "slow-loop rule induction v0 + targeted contact curriculum; hand-written pixel perception; feedback only; no model/training; not L1",
+ "train_trajectories": 12080,
+ "train_random": 12000,
+ "train_curriculum": 80,
+ "test_trajectories": 1600,
+ "test_curriculum_trajectories": 40,
+ "rules": [
+  {
+   "kind": "push",
+   "when": {
+    "front": "none"
+   },
+   "then": "no_block",
+   "support": 2241
+  },
+  {
+   "kind": "push",
+   "when": {
+    "front": "heavy"
+   },
+   "then": "blocked_heavy",
+   "support": 115
+  },
+  {
+   "kind": "push",
+   "when": {
+    "front": "light",
+    "beyond_free": true
+   },
+   "then": "pushed",
+   "support": 122
+  },
+  {
+   "kind": "push",
+   "when": {
+    "front": "light",
+    "beyond_free": false
+   },
+   "then": "blocked",
+   "support": 68
+  },
+  {
+   "kind": "fall",
+   "when": {
+    "support": "floor"
+   },
+   "then": false,
+   "support": 18730
+  },
+  {
+   "kind": "fall",
+   "when": {
+    "support": "agent"
+   },
+   "then": false,
+   "support": 265
+  },
+  {
+   "kind": "fall",
+   "when": {
+    "support": "none"
+   },
+   "then": true,
+   "support": 73
+  },
+  {
+   "kind": "fall",
+   "when": {
+    "support_removed_by_push": true
+   },
+   "then": true,
+   "support": 80
+  }
+ ],
+ "test": {
+  "push": {
+   "n": 327,
+   "acc": 1.0
+  },
+  "fall": {
+   "n": 2546,
+   "acc": 1.0
+  },
+  "support_removed": {
+   "n": 1,
+   "acc": 1.0
+  }
+ },
+ "test_curriculum": {
+  "push": {
+   "n": 40,
+   "acc": 1.0
+  },
+  "fall": {
+   "n": 0,
+   "acc": null
+  },
+  "support_removed": {
+   "n": 40,
+   "acc": 1.0
+  }
+ },
+ "interventions": {
+  "heavy_push": {
+   "event": "blocked_heavy",
+   "blocks": [
+    [
+     4,
+     2
+    ]
+   ],
+   "passed_actual": "blocked_heavy",
+   "rule": "blocked_heavy"
+  },
+  "light_push_free": {
+   "event": "pushed",
+   "blocks": [
+    [
+     4,
+     3
+    ]
+   ],
+   "passed_actual": "pushed",
+   "rule": "pushed"
+  },
+  "no_block": {
+   "event": "no_block",
+   "blocks": [
+    [
+     4,
+     4
+    ]
+   ],
+   "passed_actual": "no_block",
+   "rule": "no_block"
+  },
+  "unsupported_fall": {
+   "block": [
+    4,
+    4
+   ],
+   "rule": true
+  },
+  "stack_support": {
+   "block": [
+    3,
+    3
+   ],
+   "rule": false
+  },
+  "push_support_removed": {
+   "event": "pushed+fall",
+   "blocks": [
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "rule": true
+  }
+ }
+}

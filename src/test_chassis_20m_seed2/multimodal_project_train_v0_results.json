@@ -1,0 +1,410 @@
+{
+ "note": "same-20M two-project continuous field stream scaffold: raw image+music interaction fields, shared backbone, shared token head event output; no heldout/counterfactual validation yet",
+ "steps": 40,
+ "history": [
+  {
+   "step": 0,
+   "project": "image",
+   "action": 0,
+   "event": "no_change",
+   "event_id": 400,
+   "loss": 7.3723,
+   "pred": 457,
+   "match": false
+  },
+  {
+   "step": 1,
+   "project": "music",
+   "action": 0,
+   "event": "octave_up",
+   "event_id": 406,
+   "loss": 6.1104,
+   "pred": 457,
+   "match": false
+  },
+  {
+   "step": 2,
+   "project": "image",
+   "action": 2,
+   "event": "moved",
+   "event_id": 403,
+   "loss": 7.5491,
+   "pred": 457,
+   "match": false
+  },
+  {
+   "step": 3,
+   "project": "music",
+   "action": 1,
+   "event": "octave_down",
+   "event_id": 407,
+   "loss": 6.7357,
+   "pred": 457,
+   "match": false
+  },
+  {
+   "step": 4,
+   "project": "image",
+   "action": 4,
+   "event": "recolored",
+   "event_id": 405,
+   "loss": 6.8334,
+   "pred": 457,
+   "match": false
+  },
+  {
+   "step": 5,
+   "project": "music",
+   "action": 2,
+   "event": "detuned",
+   "event_id": 409,
+   "loss": 6.9983,
+   "pred": 457,
+   "match": false
+  },
+  {
+   "step": 6,
+   "project": "image",
+   "action": 1,
+   "event": "occluded",
+   "event_id": 401,
+   "loss": 6.694,
+   "pred": 457,
+   "match": false
+  },
+  {
+   "step": 7,
+   "project": "music",
+   "action": 3,
+   "event": "transposed",
+   "event_id": 411,
+   "loss": 6.4101,
+   "pred": 457,
+   "match": false
+  },
+  {
+   "step": 8,
+   "project": "image",
+   "action": 3,
+   "event": "edge_blocked",
+   "event_id": 404,
+   "loss": 6.6914,
+   "pred": 457,
+   "match": false
+  },
+  {
+   "step": 9,
+   "project": "music",
+   "action": 4,
+   "event": "beat_on",
+   "event_id": 413,
+   "loss": 6.9359,
+   "pred": 457,
+   "match": false
+  },
+  {
+   "step": 10,
+   "project": "image",
+   "action": 0,
+   "event": "revealed",
+   "event_id": 402,
+   "loss": 6.8138,
+   "pred": 406,
+   "match": false
+  },
+  {
+   "step": 11,
+   "project": "music",
+   "action": 5,
+   "event": "beat_off",
+   "event_id": 414,
+   "loss": 6.7654,
+   "pred": 457,
+   "match": false
+  },
+  {
+   "step": 12,
+   "project": "image",
+   "action": 2,
+   "event": "edge_blocked",
+   "event_id": 404,
+   "loss": 5.8896,
+   "pred": 400,
+   "match": false
+  },
+  {
+   "step": 13,
+   "project": "music",
+   "action": 0,
+   "event": "octave_up",
+   "event_id": 406,
+   "loss": 4.1179,
+   "pred": 406,
+   "match": true
+  },
+  {
+   "step": 14,
+   "project": "image",
+   "action": 4,
+   "event": "recolored",
+   "event_id": 405,
+   "loss": 5.1391,
+   "pred": 406,
+   "match": false
+  },
+  {
+   "step": 15,
+   "project": "music",
+   "action": 1,
+   "event": "octave_down",
+   "event_id": 407,
+   "loss": 4.3964,
+   "pred": 406,
+   "match": false
+  },
+  {
+   "step": 16,
+   "project": "image",
+   "action": 1,
+   "event": "occluded",
+   "event_id": 401,
+   "loss": 5.254,
+   "pred": 406,
+   "match": false
+  },
+  {
+   "step": 17,
+   "project": "music",
+   "action": 2,
+   "event": "detuned",
+   "event_id": 409,
+   "loss": 5.1191,
+   "pred": 406,
+   "match": false
+  },
+  {
+   "step": 18,
+   "project": "image",
+   "action": 3,
+   "event": "edge_blocked",
+   "event_id": 404,
+   "loss": 4.9833,
+   "pred": 407,
+   "match": false
+  },
+  {
+   "step": 19,
+   "project": "music",
+   "action": 3,
+   "event": "transposed",
+   "event_id": 411,
+   "loss": 4.1812,
+   "pred": 407,
+   "match": false
+  },
+  {
+   "step": 20,
+   "project": "image",
+   "action": 0,
+   "event": "revealed",
+   "event_id": 402,
+   "loss": 5.3664,
+   "pred": 406,
+   "match": false
+  },
+  {
+   "step": 21,
+   "project": "music",
+   "action": 4,
+   "event": "beat_on",
+   "event_id": 413,
+   "loss": 5.4948,
+   "pred": 406,
+   "match": false
+  },
+  {
+   "step": 22,
+   "project": "image",
+   "action": 2,
+   "event": "edge_blocked",
+   "event_id": 404,
+   "loss": 4.2325,
+   "pred": 406,
+   "match": false
+  },
+  {
+   "step": 23,
+   "project": "music",
+   "action": 5,
+   "event": "beat_off",
+   "event_id": 414,
+   "loss": 4.575,
+   "pred": 406,
+   "match": false
+  },
+  {
+   "step": 24,
+   "project": "image",
+   "action": 4,
+   "event": "recolored",
+   "event_id": 405,
+   "loss": 3.8143,
+   "pred": 406,
+   "match": false
+  },
+  {
+   "step": 25,
+   "project": "music",
+   "action": 0,
+   "event": "octave_up",
+   "event_id": 406,
+   "loss": 2.8315,
+   "pred": 406,
+   "match": true
+  },
+  {
+   "step": 26,
+   "project": "image",
+   "action": 1,
+   "event": "occluded",
+   "event_id": 401,
+   "loss": 3.9945,
+   "pred": 407,
+   "match": false
+  },
+  {
+   "step": 27,
+   "project": "music",
+   "action": 1,
+   "event": "octave_down",
+   "event_id": 407,
+   "loss": 2.8747,
+   "pred": 407,
+   "match": true
+  },
+  {
+   "step": 28,
+   "project": "image",
+   "action": 3,
+   "event": "edge_blocked",
+   "event_id": 404,
+   "loss": 3.4763,
+   "pred": 411,
+   "match": false
+  },
+  {
+   "step": 29,
+   "project": "music",
+   "action": 2,
+   "event": "detuned",
+   "event_id": 409,
+   "loss": 3.6179,
+   "pred": 404,
+   "match": false
+  },
+  {
+   "step": 30,
+   "project": "image",
+   "action": 0,
+   "event": "revealed",
+   "event_id": 402,
+   "loss": 4.1648,
+   "pred": 406,
+   "match": false
+  },
+  {
+   "step": 31,
+   "project": "music",
+   "action": 3,
+   "event": "transposed",
+   "event_id": 411,
+   "loss": 2.5969,
+   "pred": 411,
+   "match": true
+  },
+  {
+   "step": 32,
+   "project": "image",
+   "action": 2,
+   "event": "edge_blocked",
+   "event_id": 404,
+   "loss": 2.7473,
+   "pred": 404,
+   "match": true
+  },
+  {
+   "step": 33,
+   "project": "music",
+   "action": 4,
+   "event": "beat_on",
+   "event_id": 413,
+   "loss": 4.1637,
+   "pred": 405,
+   "match": false
+  },
+  {
+   "step": 34,
+   "project": "image",
+   "action": 4,
+   "event": "recolored",
+   "event_id": 405,
+   "loss": 2.6162,
+   "pred": 405,
+   "match": true
+  },
+  {
+   "step": 35,
+   "project": "music",
+   "action": 5,
+   "event": "beat_off",
+   "event_id": 414,
+   "loss": 2.8024,
+   "pred": 414,
+   "match": true
+  },
+  {
+   "step": 36,
+   "project": "image",
+   "action": 1,
+   "event": "occluded",
+   "event_id": 401,
+   "loss": 2.9535,
+   "pred": 407,
+   "match": false
+  },
+  {
+   "step": 37,
+   "project": "music",
+   "action": 0,
+   "event": "octave_up",
+   "event_id": 406,
+   "loss": 1.9772,
+   "pred": 406,
+   "match": true
+  },
+  {
+   "step": 38,
+   "project": "image",
+   "action": 3,
+   "event": "edge_blocked",
+   "event_id": 404,
+   "loss": 2.3447,
+   "pred": 411,
+   "match": false
+  },
+  {
+   "step": 39,
+   "project": "music",
+   "action": 1,
+   "event": "octave_down",
+   "event_id": 407,
+   "loss": 1.8409,
+   "pred": 407,
+   "match": true
+  }
+ ],
+ "train_match_mean": 0.225,
+ "image_params": 117600,
+ "music_params": 115008,
+ "elapsed_s": 3.3
+}

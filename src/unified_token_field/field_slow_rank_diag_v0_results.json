@@ -1,0 +1,30 @@
+{
+ "note": "rank diagnostic only; pretrained contrastive v1 encoder; no training; no labels; candidate symbols not atoms; not L1/paper",
+ "n_fields": 40,
+ "field_tokens": 176,
+ "z_effective_rank": 8.775618553161621,
+ "z_top5_singular_values": [
+  4.582569599151611,
+  3.039430618286133,
+  2.604257345199585,
+  1.261260986328125,
+  0.8020902276039124
+ ],
+ "slow_before_prune_effective_rank": 3.6726603507995605,
+ "slow_before_prune_top5": [
+  0.4696699380874634,
+  0.23983299732208252,
+  0.16261249780654907,
+  0.04019246622920036,
+  0.012722049839794636
+ ],
+ "pruned_slow_entries": 2293,
+ "slow_after_prune_effective_rank": 17.28875732421875,
+ "slow_after_prune_top5": [
+  0.4505408704280853,
+  0.23391911387443542,
+  0.13935209810733795,
+  0.042729683220386505,
+  0.03783351182937622
+ ]
+}

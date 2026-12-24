@@ -1,0 +1,48 @@
+{
+ "prereg": "field_v13_preregistration.md",
+ "seeds": [
+  20261901,
+  20261902,
+  20261903
+ ],
+ "source": "v12 real video/audio K=32 pairs",
+ "episodes_per_seed": 20,
+ "criterion": "overwrite read_acc >= .95; reload exact; reloaded read_acc >= .95",
+ "runs": [
+  {
+   "seed": 20261901,
+   "episodes": 20,
+   "overwrite_read_ok": 20,
+   "overwrite_read_acc": 1.0,
+   "reloaded_read_ok": 20,
+   "reloaded_read_acc": 1.0
+  },
+  {
+   "seed": 20261902,
+   "episodes": 20,
+   "overwrite_read_ok": 20,
+   "overwrite_read_acc": 1.0,
+   "reloaded_read_ok": 20,
+   "reloaded_read_acc": 1.0
+  },
+  {
+   "seed": 20261903,
+   "episodes": 20,
+   "overwrite_read_ok": 20,
+   "overwrite_read_acc": 1.0,
+   "reloaded_read_ok": 20,
+   "reloaded_read_acc": 1.0
+  }
+ ],
+ "passed": true,
+ "total": 60,
+ "overwrite_correct": 60,
+ "reloaded_correct": 60,
+ "overwrite_acc": 1.0,
+ "reloaded_acc": 1.0,
+ "reload_bad": 0,
+ "reload_exact": true,
+ "elapsed_s": 10.1,
+ "note": "v13 in-place value overwrite + state_dict reload in one flat field; v12 real video/audio toy; one-token correction, not a learned write gate/full T2/T3/T4/T5/capability; no release.",
+ "bugfix_note": "An earlier run overwrote a random pair but queried meta['qi'] (wrong pair), giving 11/60; fixed to overwrite meta['qi']; old result preserved as field_v13_results_buggy_wrong_pair.json."
+}

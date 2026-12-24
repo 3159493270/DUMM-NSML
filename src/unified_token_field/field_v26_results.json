@@ -1,0 +1,51 @@
+{
+ "prereg": "field_v26_preregistration.md",
+ "seeds": [
+  20262301,
+  20262302,
+  20262303
+ ],
+ "train_pairs": 90,
+ "holdout_pairs": 10,
+ "split": "90/10 fixed random seed 20262600",
+ "random_baseline": 0.1,
+ "steps": 3000,
+ "batch": 32,
+ "backbone": "FieldOneHotAddMLP",
+ "criterion": "holdout acc mean >= .80 and every seed >= .70; no NaN",
+ "v24_preserved": "field_v24_results.json",
+ "runs": [
+  {
+   "seed": 20262301,
+   "nan": false,
+   "params": 73738,
+   "train_acc": 1.0,
+   "holdout_acc": 0.0,
+   "train_loss_first": 2.2921,
+   "train_loss_last": 0.0
+  },
+  {
+   "seed": 20262302,
+   "nan": false,
+   "params": 73738,
+   "train_acc": 1.0,
+   "holdout_acc": 0.0,
+   "train_loss_first": 2.3107,
+   "train_loss_last": 0.0
+  },
+  {
+   "seed": 20262303,
+   "nan": false,
+   "params": 73738,
+   "train_acc": 1.0,
+   "holdout_acc": 0.0,
+   "train_loss_first": 2.3167,
+   "train_loss_last": 0.0
+  }
+ ],
+ "passed": false,
+ "mean_holdout": 0.0,
+ "mean_train": 1.0,
+ "elapsed_s": 10.1,
+ "note": "v26 90/10 data-size diagnostic for math-atom addition mod 10; not a claim of solving math; toy only; no release."
+}

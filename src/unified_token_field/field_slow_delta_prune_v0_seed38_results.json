@@ -1,0 +1,53 @@
+{
+ "note": "slow ΔW=U V^T trained by supervised contrastive replay; S=Hebbian slow+ΔW; kNN event retrieval raw vs slow0 vs ΔW; no L1/paper",
+ "knn_event_raw": 0.7666666666666667,
+ "knn_event_slow0": 0.16666666666666666,
+ "knn_event_delta": 0.7916666666666666,
+ "slow0_effective_rank": 8.009483337402344,
+ "slow0_stable_rank": 1.0307189226150513,
+ "delta_effective_rank": 5.568465232849121,
+ "delta_stable_rank": 1.6654897928237915,
+ "delta_top5": [
+  6.716919422149658,
+  4.3449931144714355,
+  2.640049457550049,
+  2.0216994285583496,
+  0.17691518366336823
+ ],
+ "rank_R": 64,
+ "prune": {
+  "0.0": {
+   "sparsity": 0.0,
+   "knn_event": 0.7916666666666666
+  },
+  "0.25": {
+   "sparsity": 0.25,
+   "knn_event": 0.7958333333333333
+  },
+  "0.5": {
+   "sparsity": 0.5,
+   "knn_event": 0.7458333333333333
+  },
+  "0.75": {
+   "sparsity": 0.75,
+   "knn_event": 0.6958333333333333
+  },
+  "0.9": {
+   "sparsity": 0.89990234375,
+   "knn_event": 0.5
+  },
+  "0.95": {
+   "sparsity": 0.949951171875,
+   "knn_event": 0.35833333333333334
+  }
+ },
+ "state_dict_roundtrip_exact": true,
+ "state_dict_keys": [
+  "fast",
+  "m2",
+  "mean",
+  "n",
+  "slow"
+ ],
+ "train_supervised_contrastive_loss_final": 3.8874776363372803
+}

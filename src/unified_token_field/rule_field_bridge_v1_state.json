@@ -1,0 +1,466 @@
+{
+ "schema": "unified-token-field-v0",
+ "single_field": true,
+ "page_table": false,
+ "vocab_size": 1792,
+ "stride": 256,
+ "modalities": [
+  "text",
+  "math",
+  "image",
+  "graphic",
+  "audio",
+  "video",
+  "xiangyuan"
+ ],
+ "tokens": [
+  {
+   "token_id": 1771,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 235,
+   "position": 0
+  },
+  {
+   "token_id": 1773,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 237,
+   "position": 1
+  },
+  {
+   "token_id": 1775,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 239,
+   "position": 2
+  },
+  {
+   "token_id": 1780,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 244,
+   "position": 3
+  },
+  {
+   "token_id": 1777,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 241,
+   "position": 4
+  },
+  {
+   "token_id": 1787,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 251,
+   "position": 5
+  },
+  {
+   "token_id": 1772,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 236,
+   "position": 6
+  },
+  {
+   "token_id": 1771,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 235,
+   "position": 7
+  },
+  {
+   "token_id": 1773,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 237,
+   "position": 8
+  },
+  {
+   "token_id": 1775,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 239,
+   "position": 9
+  },
+  {
+   "token_id": 1782,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 246,
+   "position": 10
+  },
+  {
+   "token_id": 1777,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 241,
+   "position": 11
+  },
+  {
+   "token_id": 1785,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 249,
+   "position": 12
+  },
+  {
+   "token_id": 1772,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 236,
+   "position": 13
+  },
+  {
+   "token_id": 1771,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 235,
+   "position": 14
+  },
+  {
+   "token_id": 1773,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 237,
+   "position": 15
+  },
+  {
+   "token_id": 1775,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 239,
+   "position": 16
+  },
+  {
+   "token_id": 1781,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 245,
+   "position": 17
+  },
+  {
+   "token_id": 1776,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 240,
+   "position": 18
+  },
+  {
+   "token_id": 1783,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 247,
+   "position": 19
+  },
+  {
+   "token_id": 1777,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 241,
+   "position": 20
+  },
+  {
+   "token_id": 1786,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 250,
+   "position": 21
+  },
+  {
+   "token_id": 1772,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 236,
+   "position": 22
+  },
+  {
+   "token_id": 1771,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 235,
+   "position": 23
+  },
+  {
+   "token_id": 1773,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 237,
+   "position": 24
+  },
+  {
+   "token_id": 1775,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 239,
+   "position": 25
+  },
+  {
+   "token_id": 1781,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 245,
+   "position": 26
+  },
+  {
+   "token_id": 1776,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 240,
+   "position": 27
+  },
+  {
+   "token_id": 1784,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 248,
+   "position": 28
+  },
+  {
+   "token_id": 1777,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 241,
+   "position": 29
+  },
+  {
+   "token_id": 1784,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 248,
+   "position": 30
+  },
+  {
+   "token_id": 1772,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 236,
+   "position": 31
+  },
+  {
+   "token_id": 1771,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 235,
+   "position": 32
+  },
+  {
+   "token_id": 1774,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 238,
+   "position": 33
+  },
+  {
+   "token_id": 1780,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 244,
+   "position": 34
+  },
+  {
+   "token_id": 1777,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 241,
+   "position": 35
+  },
+  {
+   "token_id": 1778,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 242,
+   "position": 36
+  },
+  {
+   "token_id": 1772,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 236,
+   "position": 37
+  },
+  {
+   "token_id": 1771,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 235,
+   "position": 38
+  },
+  {
+   "token_id": 1774,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 238,
+   "position": 39
+  },
+  {
+   "token_id": 1790,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 254,
+   "position": 40
+  },
+  {
+   "token_id": 1777,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 241,
+   "position": 41
+  },
+  {
+   "token_id": 1779,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 243,
+   "position": 42
+  },
+  {
+   "token_id": 1772,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 236,
+   "position": 43
+  },
+  {
+   "token_id": 1771,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 235,
+   "position": 44
+  },
+  {
+   "token_id": 1774,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 238,
+   "position": 45
+  },
+  {
+   "token_id": 1789,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 253,
+   "position": 46
+  },
+  {
+   "token_id": 1777,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 241,
+   "position": 47
+  },
+  {
+   "token_id": 1779,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 243,
+   "position": 48
+  },
+  {
+   "token_id": 1772,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 236,
+   "position": 49
+  },
+  {
+   "token_id": 1771,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 235,
+   "position": 50
+  },
+  {
+   "token_id": 1774,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 238,
+   "position": 51
+  },
+  {
+   "token_id": 1788,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 252,
+   "position": 52
+  },
+  {
+   "token_id": 1777,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 241,
+   "position": 53
+  },
+  {
+   "token_id": 1778,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 242,
+   "position": 54
+  },
+  {
+   "token_id": 1772,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 236,
+   "position": 55
+  }
+ ]
+}

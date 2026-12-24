@@ -1,0 +1,54 @@
+{
+ "prereg": "field_v10_preregistration.md",
+ "seeds": [
+  20261711,
+  20261712,
+  20261713
+ ],
+ "source": "v9.1 real preview video/audio pairs",
+ "audio_codebook": {
+  "train_frames": 4008,
+  "holdout_frames": 1003,
+  "train_mse": 0.167159,
+  "holdout_mse": 0.258788
+ },
+ "episodes_per_seed": 20,
+ "threshold": 0.9,
+ "criterion": "next-turn read acc >= .95 over 60 written episodes; reload exact; no NaN",
+ "runs": [
+  {
+   "seed": 20261711,
+   "written": 20,
+   "next_turn_correct": 20,
+   "next_turn_acc": 1.0,
+   "reload_bad": 0
+  },
+  {
+   "seed": 20261712,
+   "written": 20,
+   "next_turn_correct": 20,
+   "next_turn_acc": 1.0,
+   "reload_bad": 0
+  },
+  {
+   "seed": 20261713,
+   "written": 20,
+   "next_turn_correct": 20,
+   "next_turn_acc": 1.0,
+   "reload_bad": 0
+  }
+ ],
+ "passed": true,
+ "written_total": 60,
+ "next_turn_correct_total": 60,
+ "next_turn_acc": 1.0,
+ "reload_bad": 0,
+ "reload_exact": true,
+ "elapsed_s": 9.5,
+ "state_dict_has_field_state": [
+  "state.token_ids",
+  "state.modality_ids",
+  "state.field_len"
+ ],
+ "note": "v10: model + field token state both in state_dict; fresh UnifiedFieldCar reload; next-turn read; 4-pair real video/audio toy; no caption/teacher/page table; not full T2/T3/T4/T5/capability; no release."
+}

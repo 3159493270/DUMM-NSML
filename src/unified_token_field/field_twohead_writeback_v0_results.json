@@ -1,0 +1,16 @@
+{
+ "note": "two-head shared field high-confidence predicted event token writeback; no slow loop; not L1/paper",
+ "before": {
+  "base": 0.862500011920929,
+  "fall": 1.0,
+  "event": 0.8625
+ },
+ "after": {
+  "base": 0.862500011920929,
+  "fall": 1.0,
+  "event": 0.8625
+ },
+ "writeback_count": 215,
+ "threshold": 0.9,
+ "test_n": 240
+}

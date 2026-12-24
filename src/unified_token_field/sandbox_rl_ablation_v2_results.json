@@ -1,0 +1,124 @@
+{
+ "prereg": "sandbox_rl_ablation_v2_prereg.md",
+ "config": {
+  "seed": 20260705,
+  "episodes": 300,
+  "eval_color_seed": 20260707,
+  "eval_pos_seed": 20260708,
+  "env_change": "ColorSandboxEnvV2: wrong pick no longer terminal"
+ },
+ "note": "only color env terminal condition changed; same eval seeds; not L1/paper",
+ "arms": {
+  "random": {
+   "color": {
+    "success": 4,
+    "episodes": 20,
+    "success_rate": 0.2,
+    "mean_reward": -0.4785,
+    "mean_steps": 38.65,
+    "action_counts": {
+     "0": 156,
+     "1": 144,
+     "2": 171,
+     "3": 161,
+     "4": 141
+    }
+   },
+   "position": {
+    "success": 11,
+    "episodes": 20,
+    "success_rate": 0.55,
+    "mean_reward": 0.2745,
+    "mean_steps": 28.1,
+    "action_counts": {
+     "0": 147,
+     "1": 140,
+     "2": 147,
+     "3": 128
+    }
+   }
+  },
+  "shared": {
+   "train_return_last50": {
+    "color": -0.467,
+    "position": 0.4768
+   },
+   "color": {
+    "success": 0,
+    "episodes": 20,
+    "success_rate": 0.0,
+    "mean_reward": -0.4,
+    "mean_steps": 40.0,
+    "action_counts": {
+     "1": 800
+    }
+   },
+   "position": {
+    "success": 1,
+    "episodes": 20,
+    "success_rate": 0.05,
+    "mean_reward": -0.3315,
+    "mean_steps": 38.2,
+    "action_counts": {
+     "1": 764
+    }
+   }
+  },
+  "color_only": {
+   "train_return_last50": {
+    "color": -0.4674
+   },
+   "color": {
+    "success": 0,
+    "episodes": 20,
+    "success_rate": 0.0,
+    "mean_reward": -0.48,
+    "mean_steps": 40.0,
+    "action_counts": {
+     "0": 40,
+     "2": 720,
+     "4": 40
+    }
+   },
+   "position": {
+    "success": 1,
+    "episodes": 20,
+    "success_rate": 0.05,
+    "mean_reward": -0.331,
+    "mean_steps": 38.15,
+    "action_counts": {
+     "0": 78,
+     "2": 685
+    }
+   }
+  },
+  "position_only": {
+   "train_return_last50": {
+    "position": 0.2926
+   },
+   "color": {
+    "success": 0,
+    "episodes": 20,
+    "success_rate": 0.0,
+    "mean_reward": -0.8,
+    "mean_steps": 40.0,
+    "action_counts": {
+     "2": 600,
+     "4": 200
+    }
+   },
+   "position": {
+    "success": 2,
+    "episodes": 20,
+    "success_rate": 0.1,
+    "mean_reward": -0.2625,
+    "mean_steps": 36.35,
+    "action_counts": {
+     "1": 84,
+     "2": 643
+    }
+   }
+  }
+ },
+ "elapsed_s": 153.0
+}

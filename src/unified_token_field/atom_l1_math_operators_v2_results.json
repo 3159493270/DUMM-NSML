@@ -1,0 +1,54 @@
+{
+ "prereg": "atom_l1_math_operators_v2_preregistration.md",
+ "seeds": [
+  20262811,
+  20262812,
+  20262813
+ ],
+ "symbols": [
+  "+",
+  "-",
+  "*",
+  "/",
+  "="
+ ],
+ "train_fonts": [
+  "arial.ttf",
+  "times.ttf",
+  "calibri.ttf"
+ ],
+ "holdout_fonts": [
+  "consola.ttf",
+  "segoeui.ttf"
+ ],
+ "n_train": 600,
+ "n_holdout": 400,
+ "criterion": "holdout acc mean >= .90 and every seed >= .85; no NaN",
+ "v1_preserved": "atom_l1_math_operators_results.json",
+ "scope": "L1 partial only: operator glyph -> operator atom; no digits/laws, no atom->image, not unified field",
+ "runs": [
+  {
+   "seed": 20262811,
+   "params": 267717,
+   "train_acc": 1.0,
+   "holdout_acc": 0.99
+  },
+  {
+   "seed": 20262812,
+   "params": 267717,
+   "train_acc": 1.0,
+   "holdout_acc": 0.99
+  },
+  {
+   "seed": 20262813,
+   "params": 267717,
+   "train_acc": 1.0,
+   "holdout_acc": 0.9925
+  }
+ ],
+ "passed": true,
+ "mean_holdout": 0.9908,
+ "mean_train": 1.0,
+ "elapsed_s": 29.1,
+ "note": "L1 partial v2 centered operator glyph + small CNN; font-holdout; not full L1/not math ability/not unified field; no release."
+}

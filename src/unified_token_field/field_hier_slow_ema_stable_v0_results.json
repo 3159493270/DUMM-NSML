@@ -1,0 +1,31 @@
+{
+ "note": "fixed EMA alpha=0.05 state stability; 480 train / 240 OOD; no slow training; not L1/paper",
+ "test_event_accuracy": 0.7208333333333333,
+ "alpha": 0.05,
+ "state_stat": {
+  "pruned": 2484,
+  "slow_effective_rank": 14.08067798614502,
+  "slow_stable_rank": 1.9733699560165405,
+  "slow_top5": [
+   0.40115970373153687,
+   0.36184948682785034,
+   0.1202797144651413,
+   0.04758293926715851,
+   0.04077016934752464
+  ],
+  "slow_norm": 0.5635358691215515,
+  "slow_sparsity": 0.6064453125
+ },
+ "repeat_same_rank": true,
+ "repeat_same_slow_norm": true,
+ "state_dict_roundtrip_exact": true,
+ "state_dict_keys": [
+  "cov",
+  "ema_n",
+  "fast",
+  "m2",
+  "mean",
+  "n",
+  "slow"
+ ]
+}

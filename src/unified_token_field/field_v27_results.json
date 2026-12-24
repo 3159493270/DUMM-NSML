@@ -1,0 +1,51 @@
+{
+ "prereg": "field_v27_preregistration.md",
+ "seeds": [
+  20262301,
+  20262302,
+  20262303
+ ],
+ "train_pairs": 90,
+ "holdout_pairs": 10,
+ "split": "90/10 fixed random seed 20262600",
+ "random_baseline": 0.1,
+ "steps": 3000,
+ "batch": 32,
+ "backbone": "FieldFourierAddMLP 5-order phase features",
+ "criterion": "holdout acc mean >= .80 and every seed >= .70; no NaN",
+ "v26_preserved": "field_v26_results.json",
+ "runs": [
+  {
+   "seed": 20262301,
+   "nan": false,
+   "params": 73738,
+   "train_acc": 1.0,
+   "holdout_acc": 0.0,
+   "train_loss_first": 2.2943,
+   "train_loss_last": 0.0
+  },
+  {
+   "seed": 20262302,
+   "nan": false,
+   "params": 73738,
+   "train_acc": 1.0,
+   "holdout_acc": 0.0,
+   "train_loss_first": 2.3168,
+   "train_loss_last": 0.0
+  },
+  {
+   "seed": 20262303,
+   "nan": false,
+   "params": 73738,
+   "train_acc": 1.0,
+   "holdout_acc": 0.0,
+   "train_loss_first": 2.3081,
+   "train_loss_last": 0.0
+  }
+ ],
+ "passed": false,
+ "mean_holdout": 0.0,
+ "mean_train": 1.0,
+ "elapsed_s": 9.9,
+ "note": "v27 fixed phase features + MLP for math-atom addition mod 10; toy only; not full math/T2-T5/capability; no release."
+}

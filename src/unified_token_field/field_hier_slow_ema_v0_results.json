@@ -1,0 +1,53 @@
+{
+ "note": "online EMA covariance whitening (alpha=0.05) for hierarchical vectors; balanced curriculum 480 / OOD 240; no slow training; not L1/paper",
+ "test_event_accuracy": 0.7666666666666667,
+ "alpha": 0.05,
+ "eps": 0.01,
+ "n_train": 480,
+ "ema": {
+  "fast_norm": 0.7017049193382263,
+  "slow_norm": 0.5814017653465271,
+  "slow_effective_rank": 15.51543140411377,
+  "slow_stable_rank": 1.584924340248108,
+  "slow_top5": [
+   0.4618193805217743,
+   0.3201426863670349,
+   0.10698281228542328,
+   0.04045465588569641,
+   0.035427067428827286
+  ],
+  "pruned": 1701,
+  "slow_sparsity": 0.415283203125,
+  "state_keys": [
+   "cov",
+   "ema_n",
+   "fast",
+   "m2",
+   "mean",
+   "n",
+   "slow"
+  ]
+ },
+ "cumulative": {
+  "fast_norm": 0.9669482111930847,
+  "slow_norm": 0.8082404136657715,
+  "slow_effective_rank": 8.535831451416016,
+  "slow_stable_rank": 1.0339574813842773,
+  "slow_top5": [
+   0.7948575615882874,
+   0.08738221973180771,
+   0.0725618526339531,
+   0.05754094943404198,
+   0.025276806205511093
+  ],
+  "pruned": 1732,
+  "slow_sparsity": 0.4228515625,
+  "state_keys": [
+   "fast",
+   "m2",
+   "mean",
+   "n",
+   "slow"
+  ]
+ }
+}

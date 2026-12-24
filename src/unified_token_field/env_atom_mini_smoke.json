@@ -1,0 +1,242 @@
+{
+ "env": "MiniAtomEnv 5x5",
+ "obs_shape": [
+  48,
+  40,
+  3
+ ],
+ "actions": [
+  "up",
+  "down",
+  "left",
+  "right",
+  "pick"
+ ],
+ "max_steps": 40,
+ "episodes": 20,
+ "random_policy_success": 1,
+ "mean_reward": -0.0505,
+ "rows": [
+  {
+   "ep": 0,
+   "steps": 1,
+   "reward": -0.05,
+   "success": false,
+   "obs_shape": [
+    48,
+    40,
+    3
+   ]
+  },
+  {
+   "ep": 1,
+   "steps": 3,
+   "reward": -0.07,
+   "success": false,
+   "obs_shape": [
+    48,
+    40,
+    3
+   ]
+  },
+  {
+   "ep": 2,
+   "steps": 9,
+   "reward": 0.92,
+   "success": true,
+   "obs_shape": [
+    48,
+    40,
+    3
+   ]
+  },
+  {
+   "ep": 3,
+   "steps": 1,
+   "reward": -0.05,
+   "success": false,
+   "obs_shape": [
+    48,
+    40,
+    3
+   ]
+  },
+  {
+   "ep": 4,
+   "steps": 1,
+   "reward": -0.05,
+   "success": false,
+   "obs_shape": [
+    48,
+    40,
+    3
+   ]
+  },
+  {
+   "ep": 5,
+   "steps": 4,
+   "reward": -0.08,
+   "success": false,
+   "obs_shape": [
+    48,
+    40,
+    3
+   ]
+  },
+  {
+   "ep": 6,
+   "steps": 7,
+   "reward": -0.11,
+   "success": false,
+   "obs_shape": [
+    48,
+    40,
+    3
+   ]
+  },
+  {
+   "ep": 7,
+   "steps": 2,
+   "reward": -0.06,
+   "success": false,
+   "obs_shape": [
+    48,
+    40,
+    3
+   ]
+  },
+  {
+   "ep": 8,
+   "steps": 12,
+   "reward": -0.16,
+   "success": false,
+   "obs_shape": [
+    48,
+    40,
+    3
+   ]
+  },
+  {
+   "ep": 9,
+   "steps": 13,
+   "reward": -0.17,
+   "success": false,
+   "obs_shape": [
+    48,
+    40,
+    3
+   ]
+  },
+  {
+   "ep": 10,
+   "steps": 2,
+   "reward": -0.06,
+   "success": false,
+   "obs_shape": [
+    48,
+    40,
+    3
+   ]
+  },
+  {
+   "ep": 11,
+   "steps": 2,
+   "reward": -0.06,
+   "success": false,
+   "obs_shape": [
+    48,
+    40,
+    3
+   ]
+  },
+  {
+   "ep": 12,
+   "steps": 4,
+   "reward": -0.08,
+   "success": false,
+   "obs_shape": [
+    48,
+    40,
+    3
+   ]
+  },
+  {
+   "ep": 13,
+   "steps": 2,
+   "reward": -0.06,
+   "success": false,
+   "obs_shape": [
+    48,
+    40,
+    3
+   ]
+  },
+  {
+   "ep": 14,
+   "steps": 3,
+   "reward": -0.07,
+   "success": false,
+   "obs_shape": [
+    48,
+    40,
+    3
+   ]
+  },
+  {
+   "ep": 15,
+   "steps": 3,
+   "reward": -0.07,
+   "success": false,
+   "obs_shape": [
+    48,
+    40,
+    3
+   ]
+  },
+  {
+   "ep": 16,
+   "steps": 17,
+   "reward": -0.21,
+   "success": false,
+   "obs_shape": [
+    48,
+    40,
+    3
+   ]
+  },
+  {
+   "ep": 17,
+   "steps": 11,
+   "reward": -0.15,
+   "success": false,
+   "obs_shape": [
+    48,
+    40,
+    3
+   ]
+  },
+  {
+   "ep": 18,
+   "steps": 19,
+   "reward": -0.23,
+   "success": false,
+   "obs_shape": [
+    48,
+    40,
+    3
+   ]
+  },
+  {
+   "ep": 19,
+   "steps": 10,
+   "reward": -0.14,
+   "success": false,
+   "obs_shape": [
+    48,
+    40,
+    3
+   ]
+  }
+ ],
+ "note": "environment smoke only; random policy; no model/training; not L1/paper"
+}

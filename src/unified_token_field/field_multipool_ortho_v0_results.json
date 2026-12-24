@@ -1,0 +1,19 @@
+{
+ "note": "K=4 multi-head vectors orthogonalized per field before OnlineReplayState + replay + prune; balanced curriculum 480 / balanced OOD 240; no slow training; not L1/paper",
+ "K": 4,
+ "test_base_accuracy": 0.8333333134651184,
+ "test_fall_accuracy": 1.0,
+ "test_combined_event_accuracy": 0.8333333333333334,
+ "head_pairwise_cosine_pre_orth": 0.21271531283855438,
+ "slow_effective_rank": 19.076913833618164,
+ "slow_stable_rank": 1.8079754114151,
+ "slow_top5": [
+  0.3906007409095764,
+  0.2827417254447937,
+  0.16379883885383606,
+  0.07720089703798294,
+  0.031752850860357285
+ ],
+ "pruned": 2262,
+ "slow_sparsity": 0.55224609375
+}

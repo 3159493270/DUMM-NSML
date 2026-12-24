@@ -1,0 +1,57 @@
+{
+ "prereg": "field_multimodal_preregistration.md",
+ "seeds": [
+  20261291,
+  20261292,
+  20261293
+ ],
+ "steps": 800,
+ "batch": 32,
+ "eval_n": 200,
+ "random_baseline": 0.0625,
+ "criterion": "read/write mean >= .80 and every seed >= .70",
+ "task": "image k-means codebook token key -> audio k-means codebook token value; same flat field; no caption",
+ "v2_preserved": "field_readwrite_results.json",
+ "runs": [
+  {
+   "seed": 20261291,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "write_conf_mean": 0.99932,
+   "params": 370944,
+   "train_loss_first": 15.0437,
+   "train_loss_last": 0.0013
+  },
+  {
+   "seed": 20261292,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "write_conf_mean": 0.99929,
+   "params": 370944,
+   "train_loss_first": 14.9961,
+   "train_loss_last": 0.0014
+  },
+  {
+   "seed": 20261293,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "write_conf_mean": 0.9993,
+   "params": 370944,
+   "train_loss_first": 14.999,
+   "train_loss_last": 0.0016
+  }
+ ],
+ "writeback": {
+  "episodes_tested": 40,
+  "written": 40,
+  "next_turn_correct": 40,
+  "next_turn_acc": 1.0,
+  "threshold": 0.9,
+  "field_saved": "field_multimodal_field.json"
+ },
+ "mean_read_acc": 1.0,
+ "mean_write_acc": 1.0,
+ "passed": true,
+ "elapsed_s": 15.7,
+ "note": "Cross-modal image-codebook -> audio-codebook recall in ONE flat field; synthetic raw k-means codebook tokens; no caption/teacher/page table; toy only; not full T2/T3/T4/T5/architecture/capability/vehicle; no release."
+}

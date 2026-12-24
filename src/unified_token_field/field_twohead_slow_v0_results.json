@@ -1,0 +1,25 @@
+{
+ "note": "two-head shared field pooled vectors -> OnlineReplayState + replay + prune; balanced curriculum 480 / OOD 240; no slow training; not L1/paper",
+ "test_base_accuracy": 0.8374999761581421,
+ "test_fall_accuracy": 1.0,
+ "test_combined_event_accuracy": 0.8375,
+ "slow_effective_rank": 12.167814254760742,
+ "slow_stable_rank": 1.5495978593826294,
+ "slow_top5": [
+  0.5051319599151611,
+  0.3568960428237915,
+  0.06188187003135681,
+  0.03608246147632599,
+  0.03581900894641876
+ ],
+ "pruned": 1543,
+ "slow_sparsity": 0.376708984375,
+ "state_dict_roundtrip_exact": true,
+ "state_dict_keys": [
+  "fast",
+  "m2",
+  "mean",
+  "n",
+  "slow"
+ ]
+}

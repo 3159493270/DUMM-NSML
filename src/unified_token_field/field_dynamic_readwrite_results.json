@@ -1,0 +1,69 @@
+{
+ "prereg": "field_dynamic_readwrite_preregistration.md",
+ "seeds": [
+  20261261,
+  20261262,
+  20261263
+ ],
+ "steps": 800,
+ "batch": 32,
+ "eval_n": 200,
+ "random_baseline": 0.125,
+ "criterion": "read/write mean >= .90 and every seed >= .80",
+ "v2_preserved": {
+  "read": 1.0,
+  "write": 1.0,
+  "writeback_next": 1.0,
+  "file": "field_readwrite_results.json"
+ },
+ "runs": [
+  {
+   "seed": 20261261,
+   "read_acc": 0.0,
+   "write_acc": 0.0,
+   "write_conf_mean": NaN,
+   "fast_norm": NaN,
+   "slow_norm": NaN,
+   "params": 370944,
+   "train_loss_first": 15.0386,
+   "train_loss_last": NaN
+  },
+  {
+   "seed": 20261262,
+   "read_acc": 0.0,
+   "write_acc": 0.0,
+   "write_conf_mean": NaN,
+   "fast_norm": NaN,
+   "slow_norm": NaN,
+   "params": 370944,
+   "train_loss_first": 15.0654,
+   "train_loss_last": NaN
+  },
+  {
+   "seed": 20261263,
+   "read_acc": 0.0,
+   "write_acc": 0.0,
+   "write_conf_mean": NaN,
+   "fast_norm": NaN,
+   "slow_norm": NaN,
+   "params": 370944,
+   "train_loss_first": 15.0358,
+   "train_loss_last": NaN
+  }
+ ],
+ "writeback": {
+  "episodes_tested": 40,
+  "written": 40,
+  "next_turn_correct": 0,
+  "next_turn_acc": 0.0,
+  "threshold": 0.9,
+  "field_saved": "field_dynamic_readwrite_field.json"
+ },
+ "reload_exact": false,
+ "state_dict_has_fast_slow": true,
+ "mean_read_acc": 0.0,
+ "mean_write_acc": 0.0,
+ "passed": false,
+ "elapsed_s": 16.8,
+ "note": "v2 read/write heads + fast/slow dynamic synapses trained together on ONE flat field; fast updated online each step, slow replay every 100 steps; toy only, not full T2/T3/T4/T5, no page table/captions/teacher; no release."
+}

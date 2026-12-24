@@ -1,0 +1,79 @@
+# -*- coding: utf-8 -*-
+"""L1MM v12：v5 教材 + 3 轮 probe 纠错 + 每轮 40 步文本回放；toy，非 AGI/大模型。"""
+import json, os, random, sys, time
+import torch
+
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); EXT = os.path.join(ROOT, "教材", "扩展", "v5")
+sys.path.insert(0, HERE)
+from asst_school_L1 import SchoolL1GPT
+import asst_school_L1mm_v6 as V6
+import asst_school_L1mm_v9 as V9
+import asst_school_L1mm_v11 as V11
+
+OUT_R = os.path.join(HERE, "asst_school_L1mm_v13_results.json")
+BASE_STEPS = 900; ROUNDS = 3; TEXT_REPLAY = 10
+SEEDS = [20261221, 20261222, 20261223]
+
+
+def load_all():
+    def j(n): return json.load(open(os.path.join(EXT, n), encoding="utf-8"))["cards"]
+    return j("music_cards.json"), j("image_cards.json"), j("video_cards.json"), j("text_cards.json")
+
+
+def main():
+    music, image, video, text = load_all()
+    vocab, extras = V6.build_vocab(music, image, video, text); inv = {v: k for k, v in vocab.items()}
+    V9.vocab = vocab; V9.inv = inv; V9.V = 512
+    probes = json.load(open(os.path.join(EXT, "probe_cards.json"), encoding="utf-8"))["cards"]
+    all_cards = {"music": music, "image": image, "video": video, "text": text}
+    train_by = {k: [c for c in v if c["split"] == "train"] for k, v in all_cards.items()}
+    dev_by = {k: [c for c in v if c["split"] == "dev"] for k, v in all_cards.items()}
+    print("probes", len(probes), "counts", {k: len(v) for k, v in train_by.items()}, flush=True)
+    try:
+        import torch_directml
+        device = torch_directml.device()
+    except Exception as ex:
+        device = torch.device("cpu"); print("CPU fallback:", ex, flush=True)
+    torch.manual_seed(0); m0 = SchoolL1GPT(512); params = sum(p.numel() for p in m0.parameters()); del m0
+    res = {"note": "L1MM v13 v5 pack + 3 probe rounds + text replay 10/round; same-source caveat; toy; NOT AGI/LLM",
+           "pre_registration": "L1MM-动态纠错-v13-pre-registration-20261221.md", "device": str(device), "params": params,
+           "base_steps": BASE_STEPS, "rounds": ROUNDS, "text_replay": TEXT_REPLAY, "probe_n": len(probes), "seeds": SEEDS, "runs": []}
+    all_pass = True
+    for seed in SEEDS:
+        torch.manual_seed(seed); rng = random.Random(seed)
+        m = SchoolL1GPT(512).to(device); opt = torch.optim.Adam(m.parameters(), lr=5e-4); t0 = time.time()
+        bl = V9.train_base(m, opt, train_by, BASE_STEPS, rng, device)
+        corr = []; rounds_log = []
+        for r in range(ROUNDS):
+            log, corr, cl = V9.teach_round(m, opt, probes, corr, train_by, rng, device)
+            trl = V9.train_mix(m, opt, train_by["text"], TEXT_REPLAY, rng, device)
+            rounds_log.append({"round": r + 1, "first_ok": round(sum(x["first_ok"] for x in log) / len(log), 4),
+                               "final_ok": round(sum(x["final_ok"] for x in log) / len(log), 4),
+                               "corrections": sum(x["corrections"] for x in log), "consolidate_loss": cl, "text_replay_loss": trl})
+            print("seed", seed, "round", r + 1, {k: rounds_log[-1][k] for k in ("first_ok", "final_ok", "corrections", "text_replay_loss")}, flush=True)
+        probe_rows = []
+        for c in probes:
+            got, ok = V9.ask_card(m, vocab, inv, c, device)
+            probe_rows.append({"id": c["id"], "modality": c["modality"], "ok": bool(ok)})
+        probe_final = round(sum(r["ok"] for r in probe_rows) / len(probe_rows), 4)
+        dv = V6.label_eval(m, vocab, inv, [c for k in ("music", "image", "video") for c in dev_by[k]], device)
+        dv_mean = round((dv["music"]["exact"] + dv["image"]["exact"] + dv["video"]["exact"]) / 3, 4)
+        text_dev = V6.label_loss(m, vocab, dev_by["text"], device)
+        passed = bool(probe_final >= 0.80 and dv_mean >= 0.20 and text_dev <= 3.145)
+        all_pass = all_pass and passed
+        run = {"seed": seed, "elapsed_s": round(time.time() - t0, 1), "base_loss": bl,
+               "rounds_log": rounds_log, "probe_final": probe_final, "probe_rows": probe_rows,
+               "dev_label": dv, "dev_label_exact_mean": dv_mean, "text_dev_ce": text_dev, "passed_seed": passed}
+        res["runs"].append(run)
+        print("SEED_DONE", seed, {"probe_final": probe_final, "dev_mod": {k: dv[k]["exact"] for k in ("music", "image", "video")},
+              "dev_label_exact_mean": dv_mean, "text_dev_ce": text_dev, "passed_seed": passed, "elapsed_s": run["elapsed_s"]}, flush=True)
+    res["all_seeds_passed"] = bool(all_pass); res["passed_prereg"] = bool(all_pass)
+    res["mean_probe_final"] = round(sum(r["probe_final"] for r in res["runs"]) / len(SEEDS), 4)
+    res["mean_dev_label_exact"] = round(sum(r["dev_label_exact_mean"] for r in res["runs"]) / len(SEEDS), 4)
+    res["mean_text_dev_ce"] = round(sum(r["text_dev_ce"] for r in res["runs"]) / len(SEEDS), 4)
+    open(OUT_R, "w", encoding="utf-8").write(json.dumps(res, ensure_ascii=False, indent=1))
+    print("RESULT", json.dumps({k: res[k] for k in ("params", "mean_probe_final", "mean_dev_label_exact", "mean_text_dev_ce", "passed_prereg")}, ensure_ascii=False), flush=True)
+
+
+if __name__ == "__main__":
+    main()

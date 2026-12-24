@@ -1,0 +1,34 @@
+{
+ "prereg": "atom_l1_native_reconstruction_preregistration.md",
+ "schema": "atom-l1-native-reconstruction-v1",
+ "status": "L1 native partial audit only; frozen k-means; not learned end-to-end encoder; no release",
+ "rows": {
+  "image": {
+   "holdout_mse": 0.002117,
+   "source": "6 CG images (G:/DSH RUN/ace-step/out/v15-two-volumes/cg); 4 train / 2 holdout; 128x128 grayscale; 4x4 patches",
+   "threshold": 0.01,
+   "pass": true
+  },
+  "video": {
+   "holdout_mse": 0.003056,
+   "source": "vol2-600s-animatic.mp4 (20 frames)",
+   "threshold": 0.01,
+   "pass": true
+  },
+  "audio_music_k16": {
+   "holdout_mse": 0.116854,
+   "source": "2 real music wavs (_preview/out); track1 train / track2 holdout; ~11k mono; 10ms frames",
+   "threshold": 0.13,
+   "pass": true
+  }
+ },
+ "preview_k32_audio": {
+  "holdout_mse": 0.241008,
+  "threshold": 0.13,
+  "pass": false,
+  "note": "v12 preview audio K=32 holdout .241008 is above .13; not passed"
+ },
+ "native_partial_passed": true,
+ "full_native_passed": false,
+ "scope": "raw->code->raw reconstruction for image/video/audio_music with frozen K=16 k-means; not raw->atom semantics, not graphic, not preview audio K=32, not learned encoder"
+}

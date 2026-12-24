@@ -1,0 +1,34 @@
+{
+ "note": "contrastive v1 with random block/agent observations via set_state; no labels/reward; k-means image tokens + candidate symbols; not L1/paper",
+ "field_tokens": 176,
+ "n_train": 200,
+ "n_test": 40,
+ "epochs": 10,
+ "kmeans": {
+  "patch": 4,
+  "k": 16,
+  "mse": 0.00959
+ },
+ "train_loss_by_epoch": [
+  2.703839980638944,
+  2.529563463651217,
+  2.4202827490293064,
+  2.252373273556049,
+  2.3143176482273984,
+  2.1327397456535926,
+  2.1717333243443417,
+  1.9723867728159978,
+  1.9968333702820997,
+  1.7710360288619995
+ ],
+ "retrieval_before": {
+  "top1": 1.0,
+  "mean_offdiag_cosine": 0.9991588592529297
+ },
+ "retrieval_after": {
+  "top1": 1.0,
+  "mean_offdiag_cosine": 0.4263189435005188
+ },
+ "model_params": 256641,
+ "state_dict_saved": true
+}

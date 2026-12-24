@@ -1,0 +1,66 @@
+{
+ "prereg": "field_readwrite_preregistration.md",
+ "seeds": [
+  20261251,
+  20261252,
+  20261253
+ ],
+ "steps": 800,
+ "batch": 32,
+ "eval_n": 200,
+ "random_baseline": 0.125,
+ "criterion": "read_acc and write_acc mean >= .90 and every seed >= .80",
+ "v0_negative_preserved": {
+  "mean_normal": 0.3883,
+  "passed": false,
+  "file": "field_recall_results.json"
+ },
+ "v1_read_preserved": {
+  "mean_normal": 1.0,
+  "passed": true,
+  "file": "field_read_results.json"
+ },
+ "runs": [
+  {
+   "seed": 20261251,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "write_conf_mean": 0.99962,
+   "params": 370944,
+   "train_loss_first": 14.9715,
+   "train_loss_last": 0.0008
+  },
+  {
+   "seed": 20261252,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "write_conf_mean": 0.99966,
+   "params": 370944,
+   "train_loss_first": 14.8264,
+   "train_loss_last": 0.0006
+  },
+  {
+   "seed": 20261253,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "write_conf_mean": 0.99964,
+   "params": 370944,
+   "train_loss_first": 15.0976,
+   "train_loss_last": 0.0007
+  }
+ ],
+ "writeback": {
+  "episodes_tested": 40,
+  "written": 40,
+  "next_turn_correct": 40,
+  "next_turn_acc": 1.0,
+  "threshold": 0.9,
+  "field_saved": "field_readwrite_field.json",
+  "bugfix_note": "An earlier run used rl[0,-1] (scalar last vocab logit) and got 0/40; fixed to rl[0].argmax(). Old result preserved as field_readwrite_results_buggy_nextturn0.json."
+ },
+ "mean_read_acc": 1.0,
+ "mean_write_acc": 1.0,
+ "passed": true,
+ "elapsed_s": 13.9,
+ "note": "Train read+write heads on ONE flat field; writeback appends predicted value to same field; next-turn read in same field; toy only, not full T2/T3/T4/T5, no captions/teacher/page table; no release."
+}

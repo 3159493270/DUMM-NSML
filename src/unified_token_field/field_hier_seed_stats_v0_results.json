@@ -1,0 +1,38 @@
+{
+ "note": "multi-seed hierarchical action + EMA=.05 slow state; same 480/240; no slow training; not L1/paper",
+ "n_train": 480,
+ "n_ood": 240,
+ "seeds": {
+  "31": {
+   "base_acc": 0.7208333611488342,
+   "fall_acc": 1.0,
+   "event_acc": 0.7208333333333333,
+   "slow_effective_rank": 14.08067798614502,
+   "slow_stable_rank": 1.9733699560165405,
+   "pruned": 2484,
+   "slow_sparsity": 0.6064453125
+  },
+  "32": {
+   "base_acc": 0.7749999761581421,
+   "fall_acc": 0.5874999761581421,
+   "event_acc": 0.49166666666666664,
+   "slow_effective_rank": 11.788772583007812,
+   "slow_stable_rank": 1.0686362981796265,
+   "pruned": 1660,
+   "slow_sparsity": 0.4052734375
+  },
+  "33": {
+   "base_acc": 0.8291666507720947,
+   "fall_acc": 0.5791666507720947,
+   "event_acc": 0.5125,
+   "slow_effective_rank": 16.140024185180664,
+   "slow_stable_rank": 1.2861915826797485,
+   "pruned": 2209,
+   "slow_sparsity": 0.539306640625
+  }
+ },
+ "mean_event_acc": 0.575,
+ "std_event_acc": 0.10346989184549543,
+ "mean_slow_effective_rank": 14.003158251444498,
+ "mean_slow_stable_rank": 1.442732612291972
+}

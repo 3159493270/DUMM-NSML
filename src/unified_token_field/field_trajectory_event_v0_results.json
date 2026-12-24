@@ -1,0 +1,44 @@
+{
+ "note": "FieldModel next-feedback prediction over 3-step trajectories; world feedback tokens only; no reward/manual labels; no slow loop; candidate symbols not atoms; not L1/paper",
+ "field_tokens": 422,
+ "field_modalities": {
+  "text": 6,
+  "math": 0,
+  "image": 360,
+  "graphic": 0,
+  "audio": 0,
+  "video": 0,
+  "xiangyuan": 56
+ },
+ "n_episodes": 240,
+ "n_train": 200,
+ "n_test": 40,
+ "steps_per_episode": 3,
+ "event_counts": {
+  "moved": 435,
+  "blocked": 158,
+  "blocked_heavy": 6,
+  "pushed": 4,
+  "no_block": 117,
+  "fall": 0
+ },
+ "train_loss_by_epoch": [
+  5.09131088256836,
+  1.8588898611068725,
+  0.8927867960929871,
+  0.728340060710907,
+  0.6670837521553039,
+  0.6380321228504181,
+  0.6179955196380615,
+  0.6051552140712738
+ ],
+ "test_event_loss": 0.6025949120521545,
+ "test_event_accuracy": 0.7833333611488342,
+ "test_accuracy_by_step": [
+  0.699999988079071,
+  0.824999988079071,
+  0.824999988079071
+ ],
+ "model_params": 256576,
+ "state_dict_saved": true
+}

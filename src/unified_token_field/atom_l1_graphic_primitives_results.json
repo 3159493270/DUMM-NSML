@@ -1,0 +1,46 @@
+{
+ "prereg": "atom_l1_graphic_primitives_preregistration.md",
+ "seeds": [
+  20262861,
+  20262862,
+  20262863
+ ],
+ "classes": [
+  "point",
+  "line",
+  "curve",
+  "fill",
+  "layer",
+  "transform"
+ ],
+ "n": 1200,
+ "n_train": 840,
+ "n_holdout": 360,
+ "criterion": "holdout acc mean >= .90 and every seed >= .85; no NaN",
+ "scope": "L1 partial only: synthetic rendered 6 graphic primitives; not real graphic, no atom->image, not unified field",
+ "runs": [
+  {
+   "seed": 20262861,
+   "params": 267846,
+   "train_acc": 1.0,
+   "holdout_acc": 0.9167
+  },
+  {
+   "seed": 20262862,
+   "params": 267846,
+   "train_acc": 1.0,
+   "holdout_acc": 0.9083
+  },
+  {
+   "seed": 20262863,
+   "params": 267846,
+   "train_acc": 1.0,
+   "holdout_acc": 0.9056
+  }
+ ],
+ "passed": true,
+ "mean_holdout": 0.9102,
+ "mean_train": 1.0,
+ "elapsed_s": 31.3,
+ "note": "L1 partial synthetic graphic primitive image -> primitive atom; standalone CNN; not full L1/not graphic understanding/not unified field; no release."
+}

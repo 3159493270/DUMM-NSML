@@ -1,0 +1,17 @@
+{
+ "note": "diagnostic only: h[-1] vs decoder output action sensitivity",
+ "h_action_vs_0_mse": {
+  "1": 0.00026,
+  "2": 0.00022,
+  "3": 0.00021,
+  "4": 0.00023
+ },
+ "pixel_action_vs_0_mse": {
+  "1": 8e-05,
+  "2": 7e-05,
+  "3": 6e-05,
+  "4": 7e-05
+ },
+ "h_norm": 0.2415,
+ "decoder_vs_current_mse": 0.03096
+}

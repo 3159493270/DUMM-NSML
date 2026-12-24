@@ -1,0 +1,18 @@
+{
+ "note": "8-state representation diagnostic with frozen random patch encoder; not 相元",
+ "raw_pairwise": {
+  "min": 0.036692,
+  "max": 0.103678,
+  "mean": 0.067407
+ },
+ "patch_token_mean_pairwise": {
+  "min": 0.0,
+  "max": 5.4e-05,
+  "mean": 2.6e-05
+ },
+ "h_mean_pairwise": {
+  "min": 0.0,
+  "max": 3e-06,
+  "mean": 2e-06
+ }
+}

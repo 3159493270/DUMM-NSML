@@ -1,0 +1,84 @@
+{
+ "prototype": "unified_token_field_v0",
+ "status": "protocol/smoke only; NOT trained; NOT capability",
+ "single_field": true,
+ "page_table": false,
+ "nsml_pages": false,
+ "vocab_size": 1792,
+ "num_modalities": 7,
+ "token_counts": {
+  "text": 21,
+  "math": 5,
+  "image": 9,
+  "graphic": 17,
+  "audio": 12,
+  "video": 19
+ },
+ "total_tokens": 83,
+ "summary": {
+  "total_tokens": 83,
+  "by_modality": {
+   "text": 21,
+   "math": 5,
+   "image": 9,
+   "graphic": 17,
+   "audio": 12,
+   "video": 19,
+   "xiangyuan": 0
+  },
+  "by_kind": {
+   "byte": 21,
+   "numeral": 3,
+   "operator": 2,
+   "patch": 9,
+   "cmd": 6,
+   "coord_x": 4,
+   "coord_y": 4,
+   "color": 3,
+   "frame": 12,
+   "frame_patch": 18,
+   "motion": 1
+  },
+  "single_field": true,
+  "page_table": false,
+  "vocab_size": 1792,
+  "stride": 256,
+  "modalities": [
+   "text",
+   "math",
+   "image",
+   "graphic",
+   "audio",
+   "video",
+   "xiangyuan"
+  ],
+  "modality_ids": {
+   "text": 0,
+   "math": 1,
+   "image": 2,
+   "graphic": 3,
+   "audio": 4,
+   "video": 5,
+   "xiangyuan": 6
+  }
+ },
+ "reload_exact": true,
+ "caption_tokens": 0,
+ "native_inputs": {
+  "image": "raw 12x12 pixels -> 4x4 patch features",
+  "graphic": "native vector commands/quantized coords",
+  "audio": "raw 8000 Hz waveform -> 10 ms frame energy/ZCR",
+  "video": "raw 12x12 frames -> patch features + motion",
+  "text": "UTF-8 bytes",
+  "math": "native digit/operator symbols"
+ },
+ "model": {
+  "name": "FieldModel(1-layer GRU, shared token embedding + modality embedding)",
+  "params": 188272,
+  "d": 48,
+  "forward_ok": true,
+  "random_loss": 7.462010860443115,
+  "backward_grads_finite": true
+ },
+ "note": "One flat token field; no per-modality separate model; no 8-token page; not trained; native codebooks/quantizers still hand-made; no release."
+}

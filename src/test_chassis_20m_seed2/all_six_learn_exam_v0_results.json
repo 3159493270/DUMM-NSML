@@ -1,0 +1,110 @@
+{
+ "note": "learn-then-exam loop on all-six state-summary target; not raw exam; not 相元",
+ "results": [
+  {
+   "steps": 300,
+   "per_course": {
+    "image": {
+     "recognition_pass": 4,
+     "counterfactual_pass": 3,
+     "n": 10
+    },
+    "music": {
+     "recognition_pass": 4,
+     "counterfactual_pass": 2,
+     "n": 10
+    },
+    "math": {
+     "recognition_pass": 5,
+     "counterfactual_pass": 2,
+     "n": 10
+    },
+    "language": {
+     "recognition_pass": 3,
+     "counterfactual_pass": 0,
+     "n": 10
+    },
+    "video": {
+     "recognition_pass": 2,
+     "counterfactual_pass": 2,
+     "n": 10
+    },
+    "programming": {
+     "recognition_pass": 6,
+     "counterfactual_pass": 4,
+     "n": 10
+    }
+   }
+  },
+  {
+   "steps": 600,
+   "per_course": {
+    "image": {
+     "recognition_pass": 0,
+     "counterfactual_pass": 0,
+     "n": 10
+    },
+    "music": {
+     "recognition_pass": 7,
+     "counterfactual_pass": 2,
+     "n": 10
+    },
+    "math": {
+     "recognition_pass": 6,
+     "counterfactual_pass": 2,
+     "n": 10
+    },
+    "language": {
+     "recognition_pass": 2,
+     "counterfactual_pass": 0,
+     "n": 10
+    },
+    "video": {
+     "recognition_pass": 2,
+     "counterfactual_pass": 1,
+     "n": 10
+    },
+    "programming": {
+     "recognition_pass": 4,
+     "counterfactual_pass": 4,
+     "n": 10
+    }
+   }
+  },
+  {
+   "steps": 900,
+   "per_course": {
+    "image": {
+     "recognition_pass": 3,
+     "counterfactual_pass": 0,
+     "n": 10
+    },
+    "music": {
+     "recognition_pass": 2,
+     "counterfactual_pass": 0,
+     "n": 10
+    },
+    "math": {
+     "recognition_pass": 3,
+     "counterfactual_pass": 0,
+     "n": 10
+    },
+    "language": {
+     "recognition_pass": 2,
+     "counterfactual_pass": 0,
+     "n": 10
+    },
+    "video": {
+     "recognition_pass": 5,
+     "counterfactual_pass": 3,
+     "n": 10
+    },
+    "programming": {
+     "recognition_pass": 7,
+     "counterfactual_pass": 5,
+     "n": 10
+    }
+   }
+  }
+ ]
+}

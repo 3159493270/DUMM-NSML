@@ -1,0 +1,44 @@
+{
+ "prereg": "field_recall_preregistration.md",
+ "seeds": [
+  20261231,
+  20261232,
+  20261233
+ ],
+ "steps": 800,
+ "batch": 32,
+ "eval_n": 200,
+ "random_baseline": 0.125,
+ "criterion": "mean normal >= .50 and every seed >= .30",
+ "runs": [
+  {
+   "seed": 20261231,
+   "normal_acc": 0.37,
+   "wrong_cue_acc": 0.425,
+   "train_loss_first": 7.6334,
+   "train_loss_last": 1.1864,
+   "train_loss_last50": 1.264
+  },
+  {
+   "seed": 20261232,
+   "normal_acc": 0.42,
+   "wrong_cue_acc": 0.42,
+   "train_loss_first": 7.7381,
+   "train_loss_last": 1.3297,
+   "train_loss_last50": 1.282
+  },
+  {
+   "seed": 20261233,
+   "normal_acc": 0.375,
+   "wrong_cue_acc": 0.39,
+   "train_loss_first": 7.4743,
+   "train_loss_last": 1.2766,
+   "train_loss_last50": 1.2663
+  }
+ ],
+ "mean_normal": 0.3883,
+ "mean_wrong_cue": 0.4117,
+ "passed": false,
+ "elapsed_s": 15.1,
+ "note": "Synthetic atom paired-recall in ONE flat field; 3 seeds; no page table; no caption; no teacher; not full v5/T2/T3/T4/T5; no capability claim beyond this task; no release."
+}

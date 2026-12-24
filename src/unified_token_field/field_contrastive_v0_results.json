@@ -1,0 +1,38 @@
+{
+ "note": "self-supervised InfoNCE over field instances; no labels/reward; k-means image tokens + candidate symbols; attention readout; not L1/paper",
+ "field_tokens": 176,
+ "n_train": 200,
+ "n_test": 40,
+ "epochs": 10,
+ "kmeans": {
+  "patch": 4,
+  "k": 16,
+  "mse": 0.00497
+ },
+ "train_loss_by_epoch": [
+  2.7197833978212795,
+  2.7192572263570933,
+  2.7191165593954234,
+  2.7187085151672363,
+  2.71312376169058,
+  2.6827474374037523,
+  2.6453882730924168,
+  2.659387652690594,
+  2.606894218004667,
+  2.4704800752493052
+ ],
+ "retrieval_before": {
+  "top1": 0.949999988079071,
+  "mean_offdiag_cosine": 0.9999657869338989
+ },
+ "retrieval_after": {
+  "top1": 1.0,
+  "mean_offdiag_cosine": 0.8492991328239441
+ },
+ "test_slice_cosine_before_after": {
+  "before": 0.9999657869338989,
+  "after": 0.8492991328239441
+ },
+ "model_params": 256641,
+ "state_dict_saved": true
+}

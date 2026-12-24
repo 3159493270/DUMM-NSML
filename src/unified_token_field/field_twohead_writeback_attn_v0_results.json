@@ -1,0 +1,12 @@
+{
+ "note": "attention diagnostic for writeback token; two-head shared field; no slow loop; not L1/paper",
+ "before_event_acc": 0.7708333333333334,
+ "after_event_acc": 0.7708333333333334,
+ "predictions_changed": 0,
+ "last_token_weight_before_base": 0.005354582332074642,
+ "last_token_weight_before_fall": 0.00013451857375912368,
+ "last_token_weight_after_base": 0.0028416381683200598,
+ "last_token_weight_after_fall": 0.00021991273388266563,
+ "test_n": 240,
+ "last_token_is_before_writeback": "candidate_symbol"
+}

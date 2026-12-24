@@ -1,0 +1,222 @@
+{
+ "note": "coverage-driven procedural curriculum v0; target list hand-authored; random coordinates; no labels; no model/training; not L1",
+ "prereq": {
+  "push_light_free": [],
+  "push_heavy": [],
+  "no_block": [],
+  "push_light_blocked": [
+   "push_light_free"
+  ],
+  "stable_floor": [],
+  "unsupported_fall": [],
+  "agent_stable": [],
+  "agent_support_fall": [
+   "agent_stable"
+  ],
+  "stack_support_removed": [
+   "push_light_free",
+   "agent_stable"
+  ]
+ },
+ "train_target_counts": {
+  "push_light_free": 18,
+  "agent_stable": 18,
+  "push_heavy": 18,
+  "no_block": 17,
+  "stable_floor": 17,
+  "unsupported_fall": 18,
+  "agent_support_fall": 18,
+  "push_light_blocked": 18,
+  "stack_support_removed": 18
+ },
+ "test_target_counts": {
+  "push_light_free": 9,
+  "agent_stable": 9,
+  "push_heavy": 9,
+  "no_block": 9,
+  "stable_floor": 9,
+  "unsupported_fall": 9,
+  "push_light_blocked": 9,
+  "agent_support_fall": 8,
+  "stack_support_removed": 9
+ },
+ "train_n": 160,
+ "test_n": 80,
+ "rules": [
+  {
+   "kind": "push",
+   "when": {
+    "front": "none"
+   },
+   "then": "no_block",
+   "support": 16
+  },
+  {
+   "kind": "push",
+   "when": {
+    "front": "heavy"
+   },
+   "then": "blocked_heavy",
+   "support": 19
+  },
+  {
+   "kind": "push",
+   "when": {
+    "front": "light",
+    "beyond_free": true
+   },
+   "then": "pushed",
+   "support": 36
+  },
+  {
+   "kind": "push",
+   "when": {
+    "front": "light",
+    "beyond_free": false
+   },
+   "then": "blocked",
+   "support": 18
+  },
+  {
+   "kind": "fall",
+   "when": {
+    "support": "agent"
+   },
+   "then": false,
+   "support": 18
+  },
+  {
+   "kind": "fall",
+   "when": {
+    "support": "none"
+   },
+   "then": true,
+   "support": 36
+  },
+  {
+   "kind": "fall",
+   "when": {
+    "support": "floor"
+   },
+   "then": false,
+   "support": 17
+  },
+  {
+   "kind": "fall",
+   "when": {
+    "support_removed_by_push": true
+   },
+   "then": true,
+   "support": 18
+  }
+ ],
+ "test": {
+  "push": {
+   "n": 45,
+   "acc": 1.0
+  },
+  "fall": {
+   "n": 35,
+   "acc": 1.0
+  },
+  "support_removed": {
+   "n": 9,
+   "acc": 1.0
+  }
+ },
+ "interventions": {
+  "heavy_push": {
+   "event": "blocked_heavy",
+   "blocks": [
+    [
+     4,
+     2
+    ]
+   ],
+   "passed_actual": "blocked_heavy",
+   "rule": "blocked_heavy"
+  },
+  "light_push_free": {
+   "event": "pushed",
+   "blocks": [
+    [
+     4,
+     3
+    ]
+   ],
+   "passed_actual": "pushed",
+   "rule": "pushed"
+  },
+  "no_block": {
+   "event": "no_block",
+   "blocks": [
+    [
+     4,
+     4
+    ]
+   ],
+   "passed_actual": "no_block",
+   "rule": "no_block"
+  },
+  "unsupported_fall": {
+   "block": [
+    4,
+    4
+   ],
+   "rule": true
+  },
+  "stack_support": {
+   "block": [
+    3,
+    3
+   ],
+   "rule": false
+  },
+  "push_support_removed": {
+   "event": "pushed+fall",
+   "blocks": [
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "rule": true
+  }
+ },
+ "order_head": [
+  "agent_stable",
+  "no_block",
+  "push_light_free",
+  "push_heavy",
+  "agent_support_fall",
+  "unsupported_fall",
+  "stack_support_removed",
+  "push_light_blocked",
+  "stable_floor",
+  "push_light_free",
+  "stable_floor",
+  "no_block",
+  "push_heavy",
+  "unsupported_fall",
+  "stack_support_removed",
+  "agent_support_fall",
+  "push_light_blocked",
+  "agent_stable",
+  "push_light_free",
+  "stable_floor",
+  "push_light_blocked",
+  "stack_support_removed",
+  "agent_support_fall",
+  "agent_stable",
+  "no_block",
+  "unsupported_fall",
+  "push_heavy",
+  "push_heavy",
+  "push_light_blocked",
+  "agent_support_fall"
+ ]
+}

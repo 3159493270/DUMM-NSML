@@ -1,0 +1,17 @@
+{
+ "note": "fast/slow loop mechanism smoke; 3 online writes + slow replay + long prune; no training; no labels; random FieldModel; not L1/paper",
+ "field_tokens": 176,
+ "online_writes": 3,
+ "replay_samples": 3,
+ "fast_norm_after_online": 3.9194393157958984,
+ "slow_norm_before_replay": 0.47232452034950256,
+ "slow_norm_after_replay": 1.550471544265747,
+ "delta_norm": 2.3689675331115723,
+ "pruned_slow_entries": 1211,
+ "slow_sparsity_after_prune": 0.295654296875,
+ "state_dict_keys": [
+  "fast",
+  "slow"
+ ],
+ "state_dict_roundtrip_exact": true
+}

@@ -1,0 +1,19 @@
+{
+ "note": "shared FieldModel + per-task attention layers (10 pair + fall); base 300 + curriculum 480 / OOD 240; no slow loop; not L1/paper",
+ "pair_acc": {
+  "moved_vs_blocked": 0.9479166865348816,
+  "moved_vs_blocked_heavy": 1.0,
+  "moved_vs_pushed": 1.0,
+  "moved_vs_no_block": 0.2291666716337204,
+  "blocked_vs_blocked_heavy": 0.6458333134651184,
+  "blocked_vs_pushed": 0.7083333134651184,
+  "blocked_vs_no_block": 0.7916666865348816,
+  "blocked_heavy_vs_pushed": 0.8020833134651184,
+  "blocked_heavy_vs_no_block": 0.7291666865348816,
+  "pushed_vs_no_block": 0.7291666865348816
+ },
+ "base_acc": 0.5249999761581421,
+ "fall_acc": 0.7958333492279053,
+ "joint_event_acc": 0.4083333333333333,
+ "model_params": 258831
+}

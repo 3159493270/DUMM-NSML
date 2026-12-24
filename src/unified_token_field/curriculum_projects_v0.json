@@ -1,0 +1,19 @@
+{
+  "decision": "2026-12-24 user: one full-modal model; per-modality curriculum-project rule fields; parallel training; no per-modality models/libraries/page tables",
+  "model": {
+    "base": "20M T3UQVec test_chassis_20m_seed2",
+    "unified_field": "inherits T3ASharedFieldModel -> NativeFieldSmall (one vocab/sequence/shared backbone)",
+    "nsml": "prototype nsml_pages 8000x8; persistent field_ids active-field loop not wired",
+    "current_base_run": {"script": "test_chassis_20m_seed2/curriculum_train_v0.py", "steps": 200, "status": "running_background", "note": "base v12 multimodal scaffold, NOT per-project rule-field stream"}
+  },
+  "projects": [
+    {"id": "image_interaction", "modality": "image", "rule_field": "raw 32x32 shape/color/occlusion/move interaction field", "field_file": "image_interaction_field_v1.py", "status": "field_built_untrained", "field_checks": {"occlude_event": true, "reveal_event": true, "recolor_shape_invariant": true, "move_feedback": true, "counterfactual_differs": true, "snapshot_restore_exact": true}, "note": "相元可得场级 checks 6/6; not trained/weights/composition; old image_shape_rule_v0 label-only is void for 相元可得"},
+    {"id": "music_octave", "modality": "music", "rule_field": "raw sine octave equivalence", "field_file": "music_octave_field_v1.py", "status": "trained_v1", "mean_full": 0.8575, "controls": {"zero_audio": 0.53, "shuffled_second": 0.4733}, "params": 64578, "note": "one rule test; not 相元; not 20M"},
+    {"id": "physics_contact", "modality": "physics_subfield", "rule_field": "RealRuleField push/block/support/gravity", "field_file": "raw_field_contact_v2.py", "status": "weak", "mean_full": 0.901, "controls": {"no_image": 0.133, "no_action": 0.871}, "params": 63499, "note": "action almost unused; not 相元; not a curriculum modality"},
+    {"id": "language_text", "modality": "text", "rule_field": "not built", "status": "feed_candidates_only", "existing": "language_feed_v0; language_atoms.jsonl; NTP smoke .2166 vs unigram .0184", "note": "needs native rule field + interaction section"},
+    {"id": "math_logic", "modality": "math", "rule_field": "not built", "status": "atoms_only", "existing": "129 math atom candidates; structure validation only", "note": "sources pending; no field-learned rules"},
+    {"id": "video", "modality": "video", "rule_field": "not built", "status": "codebook_only", "existing": "video VQ/codebook + 4 multimodal primitive candidates", "note": "no shot/edit/montage rule field"},
+    {"id": "programming", "modality": "programming", "rule_field": "not built", "status": "not_started", "note": "not started"}
+  ],
+  "must_not": ["token vocabulary as rule field", "per-modality independent model", "per-modality independent NSML library", "readout/classification as 相元", "atom-count as progress"]
+}

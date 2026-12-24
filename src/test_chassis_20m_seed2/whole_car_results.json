@@ -1,0 +1,68 @@
+{
+ "status": {
+  "package": "test_chassis_20m_seed2",
+  "entry": "whole_car.py",
+  "body": "body_seed20263402.pt",
+  "nsml_count": 652,
+  "panel": "test panel (NOT official 小家伙作战大屏)",
+  "status": "assembled_test_chassis_NOT_v5_NOT_factory_NOT_3seed"
+ },
+ "rows": [
+  {
+   "ok": true,
+   "reply": "写 k=81 v=2; local=2; NSML=2",
+   "count": [
+    650,
+    651
+   ],
+   "local": 2,
+   "latest": {
+    "page": 650,
+    "slot": 0,
+    "value_token": 455,
+    "read_token": 455,
+    "value": 2
+   }
+  },
+  {
+   "ok": true,
+   "reply": "读 k=81 → 2",
+   "latest": {
+    "page": 650,
+    "slot": 0,
+    "value_token": 455,
+    "read_token": 455,
+    "value": 2
+   }
+  },
+  {
+   "ok": true,
+   "reply": "写 k=81 v=3; local=3; NSML=3",
+   "count": [
+    651,
+    652
+   ],
+   "local": 3,
+   "latest": {
+    "page": 651,
+    "slot": 0,
+    "value_token": 456,
+    "read_token": 456,
+    "value": 3
+   }
+  },
+  {
+   "ok": true,
+   "reply": "读 k=81 → 3",
+   "latest": {
+    "page": 651,
+    "slot": 0,
+    "value_token": 456,
+    "read_token": 456,
+    "value": 3
+   }
+  }
+ ],
+ "all_ok": true,
+ "note": "key/value command bridge only; not natural-language chat; not factory; no release"
+}

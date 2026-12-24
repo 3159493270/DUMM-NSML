@@ -1,0 +1,57 @@
+{
+ "note": "mean-centering diagnostic; pretrained contrastive v1 encoder; no training; no labels; mechanism only; not L1/paper",
+ "field_tokens": 176,
+ "n_fields": 40,
+ "raw": {
+  "tag": "raw",
+  "mean_cos": 0.4554145336151123,
+  "input_effective_rank": 8.775618553161621,
+  "input_stable_rank": 1.9047669172286987,
+  "slow_before_prune_effective_rank": 3.6726603507995605,
+  "slow_before_prune_stable_rank": 1.3889843225479126,
+  "slow_before_prune_top5": [
+   0.4696699380874634,
+   0.23983299732208252,
+   0.16261249780654907,
+   0.04019246622920036,
+   0.012722049839794636
+  ],
+  "pruned": 2293,
+  "slow_after_prune_effective_rank": 17.28875732421875,
+  "slow_after_prune_stable_rank": 1.422731876373291,
+  "slow_after_prune_top5": [
+   0.4505408704280853,
+   0.23391911387443542,
+   0.13935209810733795,
+   0.042729683220386505,
+   0.03783351182937622
+  ],
+  "sparsity": 0.559814453125
+ },
+ "centered": {
+  "tag": "centered",
+  "mean_cos": -0.013702932745218277,
+  "input_effective_rank": 10.57509708404541,
+  "input_stable_rank": 2.4682607650756836,
+  "slow_before_prune_effective_rank": 4.330370903015137,
+  "slow_before_prune_stable_rank": 1.678568720817566,
+  "slow_before_prune_top5": [
+   0.4007640779018402,
+   0.3005886375904083,
+   0.12010949850082397,
+   0.05703567713499069,
+   0.02491372637450695
+  ],
+  "pruned": 2550,
+  "slow_after_prune_effective_rank": 16.693988800048828,
+  "slow_after_prune_stable_rank": 1.6521629095077515,
+  "slow_after_prune_top5": [
+   0.38913848996162415,
+   0.27078038454055786,
+   0.1123151034116745,
+   0.062078218907117844,
+   0.03845285251736641
+  ],
+  "sparsity": 0.62255859375
+ }
+}

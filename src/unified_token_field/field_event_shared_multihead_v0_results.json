@@ -1,0 +1,22 @@
+{
+ "note": "one shared FieldModel/attention with 10 pair heads + fall head; base-only 300 + curriculum 480 / balanced OOD 240; no slow loop; not L1/paper",
+ "n_train_base": 300,
+ "n_train_cur": 480,
+ "n_test": 240,
+ "pair_acc": {
+  "moved_vs_blocked": 0.5,
+  "moved_vs_blocked_heavy": 0.1145833358168602,
+  "moved_vs_pushed": 0.5208333134651184,
+  "moved_vs_no_block": 0.0,
+  "blocked_vs_blocked_heavy": 0.5,
+  "blocked_vs_pushed": 0.5,
+  "blocked_vs_no_block": 0.5,
+  "blocked_heavy_vs_pushed": 0.5833333134651184,
+  "blocked_heavy_vs_no_block": 0.4270833432674408,
+  "pushed_vs_no_block": 0.6458333134651184
+ },
+ "base_acc": 0.05416666716337204,
+ "fall_acc": 0.5833333134651184,
+ "joint_event_acc": 0.05416666666666667,
+ "model_params": 258181
+}

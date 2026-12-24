@@ -1,0 +1,56 @@
+{
+ "feed": "language_feed_v0",
+ "date": "2026-12-23",
+ "status": "feed/candidate extraction only; not 相元 validated; no model training; no release",
+ "sources": {
+  "cedict": {
+   "path": "G:\\DSH RUN\\v41_nsml_min\\教材\\open_corpus\\cedict_1_0_ts_utf-8_mdbg.txt",
+   "bytes": 9895880,
+   "sha256": "1eed01bf283a61a14efc91e3239953691e1b49686867e6c83dec044336563d98",
+   "license_note": "CC-CEDICT (MDBG); check redistribution terms before release"
+  },
+  "poetry": {
+   "诗经_中文.txt": {
+    "lines": 3866,
+    "chars": 30557,
+    "bytes": 147059,
+    "sha256": "7d4e5a6f7d89c118f567581d9b81f3971664a006eb0ebdcf80e30b772004b90b"
+   },
+   "唐诗三百首_中文.txt": {
+    "lines": 3837,
+    "chars": 22535,
+    "bytes": 107805,
+    "sha256": "060f5ed1ac889564e39c751c04be40438b984455a18aafe64a2c620274e0de68"
+   }
+  },
+  "prose": {
+   "红楼梦_中文.txt": {
+    "lines": 27793,
+    "chars": 724619,
+    "bytes": 2663455,
+    "sha256": "ff1526996bf4b81807651921a85e5c1c0f1d1d123c9fa4553057ba6a3ec72011"
+   }
+  },
+  "gutenberg_note": "Project Gutenberg public-domain texts; headers/license stripped before line extraction"
+ },
+ "counts": {
+  "cedict_entries": 125621,
+  "cedict_unique_headword_chars": 14171,
+  "poetry_lines": 7703,
+  "poetry_unique_chars": 3961,
+  "prose_lines": 27793,
+  "prose_unique_chars": 4268,
+  "all_unique_chars": 14205,
+  "language_atom_seed_existing_graphemes": 20,
+  "new_grapheme_candidates": 3000
+ },
+ "artifacts": [
+  "cedict_entries.jsonl.gz",
+  "poetry_lines.jsonl",
+  "prose_lines.jsonl.gz",
+  "char_inventory.json",
+  "language_unit_candidates.jsonl",
+  "language_feed_results.json"
+ ],
+ "note": "Dictionary entries, poetry lines, and prose lines are FEED materials. Grapheme candidates need review; they are NOT automatically 相元. Prose/poetry themselves are not 相元."
+}

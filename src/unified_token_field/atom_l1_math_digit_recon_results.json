@@ -1,0 +1,35 @@
+{
+ "prereg": "atom_l1_math_digit_recon_preregistration.md",
+ "seeds": [
+  20262921,
+  20262922,
+  20262923
+ ],
+ "task": "digit atom 0..9 -> 8x8 raw image; conditional decoder",
+ "criterion": "holdout MSE mean <= .05 and every seed <= .06",
+ "scope": "L1 partial atom->raw only: digits; standalone decoder, not unified field; no operators/laws/language/graphic",
+ "runs": [
+  {
+   "seed": 20262921,
+   "params": 5408,
+   "holdout_mse": 0.042103,
+   "baseline_class_mean_mse": 0.042087
+  },
+  {
+   "seed": 20262922,
+   "params": 5408,
+   "holdout_mse": 0.043343,
+   "baseline_class_mean_mse": 0.043318
+  },
+  {
+   "seed": 20262923,
+   "params": 5408,
+   "holdout_mse": 0.042333,
+   "baseline_class_mean_mse": 0.042304
+  }
+ ],
+ "passed": true,
+ "mean_holdout_mse": 0.042593,
+ "elapsed_s": 7.9,
+ "note": "L1 partial digit atom->raw decoder; class-mean baseline reported; standalone, not unified field; no release."
+}

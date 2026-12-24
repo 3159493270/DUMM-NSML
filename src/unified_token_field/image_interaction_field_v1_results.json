@@ -1,0 +1,19 @@
+{
+ "note": "image interaction field v1: raw RGB, actions, world feedback, snapshot/restore, counterfactual replay; FIELD ONLY, not trained/相元",
+ "actions": [
+  "reveal",
+  "occlude",
+  "move_right",
+  "move_down",
+  "recolor"
+ ],
+ "checks": {
+  "occlude_event": true,
+  "reveal_event": true,
+  "recolor_shape_invariant": true,
+  "move_feedback": true,
+  "counterfactual_differs": true,
+  "snapshot_restore_exact": true
+ },
+ "all_checks": true
+}

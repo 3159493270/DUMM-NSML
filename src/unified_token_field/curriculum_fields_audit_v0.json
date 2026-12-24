@@ -1,0 +1,43 @@
+{
+ "audit": "first batch of six curriculum rule fields",
+ "fields": [
+  {
+   "file": "image_interaction_field_v1_results.json",
+   "exists": true,
+   "all_checks": true,
+   "note": "image interaction field v1: raw RGB, actions, world feedback, snapshot/restore, counterfactual repla"
+  },
+  {
+   "file": "music_interaction_field_v1_results.json",
+   "exists": true,
+   "all_checks": true,
+   "note": "music interaction field v1: raw 8 kHz sine waveform (float32, no tokenization/quantization), actions"
+  },
+  {
+   "file": "math_interaction_field_v1_results.json",
+   "exists": true,
+   "all_checks": true,
+   "note": "math/logic interaction rule field v1: raw native-symbol observation, agent actions, deterministic ar"
+  },
+  {
+   "file": "video_interaction_field_v1_results.json",
+   "exists": true,
+   "all_checks": true,
+   "note": "video interaction field v1: raw generated RGB frame sequences (uint8 32x32, no tokenization/captions"
+  },
+  {
+   "file": "programming_interaction_field_v1_results.json",
+   "exists": true,
+   "all_checks": true,
+   "note": "programming interaction field v1: raw source text + raw state observation, tiny deterministic interp"
+  },
+  {
+   "file": "language_interaction_field_v1_results.json",
+   "exists": true,
+   "all_checks": true,
+   "note": "language interaction rule field v1: raw 9x9 glyph bitmap + raw character sequence + raw [initial, fi"
+  }
+ ],
+ "all_ok": true,
+ "boundary": "field-level self-checks only; not trained; not 相元"
+}

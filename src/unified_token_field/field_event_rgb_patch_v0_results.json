@@ -1,0 +1,26 @@
+{
+ "note": "RGB 4x4x3 patch k-means tokenizer (not grayscale) + hierarchical action readout; balanced curriculum 480 / balanced 3-5 OOD 240; no slow loop; not L1/paper",
+ "kmeans": {
+  "patch": "4x4x3",
+  "k": 16,
+  "mse": 0.01116
+ },
+ "test_base_accuracy": 0.8500000238418579,
+ "test_fall_accuracy": 0.9958333373069763,
+ "test_combined_event_accuracy": 0.85,
+ "per_event_recall": {
+  "moved": 0.5,
+  "blocked": 1.0,
+  "blocked_heavy": 0.9166666666666666,
+  "pushed": 1.0,
+  "no_block": 0.7916666666666666,
+  "moved+fall": 0.5,
+  "blocked+fall": 1.0,
+  "blocked_heavy+fall": 0.9166666666666666,
+  "pushed+fall": 1.0,
+  "no_block+fall": 0.875
+ },
+ "train_n": 480,
+ "test_n": 240,
+ "model_params": 257131
+}

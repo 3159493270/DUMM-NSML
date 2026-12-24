@@ -1,0 +1,95 @@
+{
+ "prereg": "field_real_av_v91_preregistration.md",
+ "seeds": [
+  20261711,
+  20261712,
+  20261713
+ ],
+ "source_video": "G:\\DSH RUN\\ace-step\\out\\v15-two-volumes\\preview\\vol1-50s-preview.mp4",
+ "frames_decoded": 1200,
+ "audio_frames": 5011,
+ "distinct_video_codes": 16,
+ "distinct_code_list": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15
+ ],
+ "sample_count": 1200,
+ "audio_codebook": {
+  "train_frames": 4008,
+  "holdout_frames": 1003,
+  "train_mse": 0.167159,
+  "holdout_mse": 0.258788
+ },
+ "steps": 800,
+ "batch": 32,
+ "eval_n": 200,
+ "random_baseline": 0.0625,
+ "criterion": "distinct video codes >=8; read/write mean >= .80 and every seed >= .70; no NaN",
+ "v9_preserved": "field_real_av_results.json",
+ "runs": [
+  {
+   "seed": 20261711,
+   "nan": false,
+   "params": 370944,
+   "fast_norm": 0.238493,
+   "slow_norm": 0.028041,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "conf": 0.99933,
+   "train_loss_first": 14.9147,
+   "train_loss_last": 0.0009
+  },
+  {
+   "seed": 20261712,
+   "nan": false,
+   "params": 370944,
+   "fast_norm": 0.296919,
+   "slow_norm": 0.028312,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "conf": 0.99943,
+   "train_loss_first": 15.0314,
+   "train_loss_last": 0.001
+  },
+  {
+   "seed": 20261713,
+   "nan": false,
+   "params": 370944,
+   "fast_norm": 0.345169,
+   "slow_norm": 0.030678,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "conf": 0.99955,
+   "train_loss_first": 15.1728,
+   "train_loss_last": 0.0014
+  }
+ ],
+ "passed": true,
+ "writeback": {
+  "episodes_tested": 40,
+  "written": 40,
+  "next_turn_correct": 40,
+  "next_turn_acc": 1.0,
+  "threshold": 0.9,
+  "field_saved": "field_real_av_v91_field.json"
+ },
+ "reload_exact": true,
+ "mean_read": 1.0,
+ "mean_write": 1.0,
+ "elapsed_s": 34.3,
+ "note": "v9.1 real preview video sampled-patch code -> real same-time audio code; audio codebook from the video's own audio; 4-pair toy; general masked read + fast/slow; no caption/teacher/page table; toy only; no release."
+}

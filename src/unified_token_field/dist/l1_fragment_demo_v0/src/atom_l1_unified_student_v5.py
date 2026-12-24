@@ -1,0 +1,58 @@
+# -*- coding: utf-8 -*-
+"""Pre-registered L1 unified student v5: shared CNN 7 heads, 600 epochs,
+extra graphic and initial updates; standalone L1 student."""
+import json, os, sys, time
+import numpy as np
+import torch
+import torch.nn.functional as F
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from atom_l1_unified_student import L1UnifiedStudent, build_data, evaluate, SEEDS
+
+
+def main():
+    torch.set_num_threads(4); t0 = time.time()
+    digits, operators, language, graphic, names = build_data()
+    res = {"prereg": "atom_l1_unified_student_v5_preregistration.md", "seeds": SEEDS,
+           "model": "L1UnifiedStudent shared CNN + 7 heads (standalone; not unified field)",
+           "epochs": 600, "extra_tasks": "graphic + initial",
+           "criterion": "digit>=.90, operators>=.90, grapheme/initial/final/tone>=.85, graphic>=.90; every seed; no NaN",
+           "v4_preserved": "atom_l1_unified_student_v4_results.json", "runs": [], "passed": False}
+    for seed in SEEDS:
+        torch.manual_seed(seed)
+        model = L1UnifiedStudent(); opt = torch.optim.Adam(model.parameters(), lr=0.001)
+        for ep in range(600):
+            model.train()
+            for task in range(6):
+                if task == 0:
+                    idx = torch.randint(0, len(digits[0]), (32,)); z = model(digits[0][idx]); loss = F.cross_entropy(z[0], digits[1][idx])
+                elif task == 1:
+                    idx = torch.randint(0, len(operators[0]), (32,)); z = model(operators[0][idx]); loss = F.cross_entropy(z[1], operators[1][idx])
+                elif task == 2:
+                    idx = torch.randint(0, len(language[0][0]), (32,)); z = model(language[0][0][idx])
+                    loss = sum(F.cross_entropy(z[2 + k], language[0][1][k][idx]) for k in range(4))
+                elif task == 3 or task == 4:
+                    idx = torch.randint(0, len(graphic[0]), (32,)); z = model(graphic[0][idx]); loss = F.cross_entropy(z[6], graphic[1][idx])
+                else:
+                    idx = torch.randint(0, len(language[0][0]), (32,)); z = model(language[0][0][idx]); loss = F.cross_entropy(z[3], language[0][1][1][idx])
+                opt.zero_grad(); loss.backward(); opt.step()
+        model.eval(); ev = evaluate(model, (digits, operators, language, graphic))
+        row = {"seed": seed, "params": model.count()}
+        row.update({k: ev[k]["holdout"] for k in ("digit", "operators", "grapheme", "initial", "final", "tone", "graphic")})
+        res["runs"].append(row); torch.save(model.state_dict(), os.path.join(HERE, "atom_l1_unified_student_v5_seed%d.pt" % seed))
+        print("SEED", row, flush=True)
+    keys = ["digit", "operators", "grapheme", "initial", "final", "tone", "graphic"]
+    thr = {"digit": .90, "operators": .90, "grapheme": .85, "initial": .85, "final": .85, "tone": .85, "graphic": .90}
+    res["passed"] = bool(all(min(r[k] for r in res["runs"]) >= thr[k] for k in keys))
+    res["params"] = res["runs"][0]["params"]
+    res["mean"] = {k: round(float(np.mean([r[k] for r in res["runs"]])), 4) for k in keys}
+    res["elapsed_s"] = round(time.time() - t0, 1)
+    res["note"] = ("L1 unified shared-CNN student v5, 600 epochs with extra graphic+initial updates; standalone L1 student, "
+                   "not unified-field backbone, not full L1; exam not used for training; no release.")
+    open(os.path.join(HERE, "atom_l1_unified_student_v5_results.json"), "w", encoding="utf-8").write(json.dumps(res, ensure_ascii=False, indent=1))
+    print("RESULT", json.dumps({k: v for k, v in res.items() if k != "runs"}, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()

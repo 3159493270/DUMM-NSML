@@ -1,0 +1,34 @@
+{
+ "note": "raw vs orthogonal replay into slow; pretrained contrastive encoder; no training; no labels; mechanism only; candidate symbols not atoms; not L1/paper",
+ "field_tokens": 176,
+ "n_fields": 3,
+ "pairwise_cosine": [
+  0.9992002844810486,
+  0.9557908177375793,
+  0.9526987671852112
+ ],
+ "raw_slow_top5": [
+  0.18901096284389496,
+  0.003987663425505161,
+  4.686960528488271e-05,
+  5.640104916437849e-08,
+  5.1548255441957735e-08
+ ],
+ "raw_slow_effective_rank": 1.108358383178711,
+ "orthogonal_component_norms": [
+  1.0,
+  0.039986398071050644,
+  0.28822752833366394
+ ],
+ "orth_slow_top5": [
+  0.09428851306438446,
+  0.005341040901839733,
+  0.00014567823382094502,
+  2.143388222464182e-08,
+  2.0158211100351764e-08
+ ],
+ "orth_slow_effective_rank": 1.2457365989685059,
+ "orth_pruned_slow_entries": 4090,
+ "orth_slow_sparsity": 0.99853515625,
+ "state_dict_roundtrip_exact": true
+}

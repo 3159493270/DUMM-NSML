@@ -1,0 +1,142 @@
+# -*- coding: utf-8 -*-
+"""T3i all-modal: four interleaved MQ outputs are supervised (read each block
+class); final MQ+cue selects target class; 3 seeds x1500; same T3a 353k."""
+import json, os, random, time, torch
+from t3a_v5_facthidden_car import T3AFactHiddenCar
+from t3a_v5_audio_formal import load_audio_cards
+from t3a_v5_video_car import load_video_cards
+from t3a_shared_field_pilot import (load_v12_train_cards, TAG_TEXT, TAG_IMAGE, TAG_MUSIC, TAG_VIDEO, EOS,
+    T_SPECIAL, T_TEXT_CONTEXT, T_IMAGE_CONTEXT, T_VIDEO_RESERVED, T_AUDIO_RESERVED,
+    T_MEMORY_WRITE, T_MEMORY_KEY, T_MEMORY_VALUE, T_MEMORY_QUERY, MW, MK, MV, MQ,
+    MEMORY_LO, VALUE_POOL, PAD, T_PAD, TEXT_BLOCK_LEN, IMAGE_BLOCK_LEN, AUDIO_LO, VIDEO_LO)
+from t2a_write_head_pilot import train_seed, VAL_LO, VAL_N
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(HERE, "t3i_allmodal_interleaved_sel_results.json")
+SEEDS = [20261791, 20261792, 20261793]
+T2_SEEDS = [20261801, 20261802, 20261803]
+AUDIO_LEN = 16
+VIDEO_BLOCK_LEN = 64
+TAGS = [TAG_TEXT, TAG_IMAGE, TAG_VIDEO, TAG_MUSIC]
+
+
+def build(cards, idx, phase, seed, modality=None, cls=None, slots=2):
+    rng = random.Random(seed * 1000003 + idx * 97 + {"A": 1, "B": 2, "C": 3}[phase])
+    mod = rng.randrange(4) if modality is None else modality
+    c = rng.randrange(4) if cls is None else cls
+    tc = cards["text_cards"][idx % len(cards["text_cards"])]
+    ic = cards["image_cards"][idx % len(cards["image_cards"])]
+    vc = cards["video_cards"][idx % len(cards["video_cards"])]
+    ac = cards["audio_cards"][idx % len(cards["audio_cards"])]
+    tb = list(tc["text"].encode("utf-8"))[:TEXT_BLOCK_LEN]; tb += [PAD] * (TEXT_BLOCK_LEN - len(tb))
+    it = [int(t) & 3 for t in ic.get("tokens", [])][:IMAGE_BLOCK_LEN]; it += [0] * (IMAGE_BLOCK_LEN - len(it))
+    vt = [int(t) & 3 for t in vc.get("tokens", [])][:VIDEO_BLOCK_LEN]; vt += [0] * (VIDEO_BLOCK_LEN - len(vt))
+    at = [int(t) & 7 for t in ac.get("tokens", [])][:AUDIO_LEN]; at += [0] * (AUDIO_LEN - len(at))
+    cs = [rng.randrange(4) for _ in range(4)]
+    cs[mod] = c
+    tb[-1] = cs[0]; it[-1] = cs[1]; vt[-1] = cs[2]; at[-1] = cs[3]
+    blocks = [
+        (TAG_TEXT, tb, T_TEXT_CONTEXT),
+        (TAG_IMAGE, [261 + t for t in it], T_IMAGE_CONTEXT),
+        (TAG_VIDEO, [VIDEO_LO + t for t in vt], T_VIDEO_RESERVED),
+        (TAG_MUSIC, [AUDIO_LO + t for t in at], T_AUDIO_RESERVED),
+    ]
+    # no cue at start; blocks first, each followed by MQ
+    ids, types = [], []
+    out_pos = []
+    for tag, data, typ in blocks:
+        ids.append(tag); types.append(T_SPECIAL)
+        ids += data; types += [typ] * len(data)
+        ids.append(EOS); types.append(T_SPECIAL)
+        ids.append(MQ); types.append(T_MEMORY_QUERY)
+        out_pos.append(len(ids) - 1)
+    keys = rng.sample(range(0, 128), slots); vals = rng.sample(VALUE_POOL, slots)
+    write_pos, key_tg, val_tg, mem_key_pos, mem_val_pos = [], [], [], [], []
+    for k, v in zip(keys, vals):
+        ids += [MW, MK, k, MV, v]
+        types += [T_MEMORY_WRITE, T_MEMORY_KEY, T_MEMORY_KEY, T_MEMORY_VALUE, T_MEMORY_VALUE]
+        write_pos.append(len(ids) - 1); key_tg.append(k); val_tg.append(v - MEMORY_LO)
+        ids += [MW, MK]; types += [T_MEMORY_WRITE, T_MEMORY_KEY]
+        mem_key_pos.append(len(ids) - 1); ids.append(PAD); types.append(T_MEMORY_KEY)
+        ids += [MV]; types += [T_MEMORY_VALUE]
+        mem_val_pos.append(len(ids) - 1)
+        ids.append(PAD); types.append(T_MEMORY_VALUE)
+    ids += [MQ, TAGS[mod]]; types += [T_MEMORY_QUERY, T_MEMORY_QUERY]
+    target_ids = [-100] * len(ids); loss_mask = [False] * len(ids)
+    for q, cc in zip(out_pos, cs):
+        target_ids[q] = cc; loss_mask[q] = True
+    p = len(ids) - 1
+    target_ids[p] = c; loss_mask[p] = True
+    return {"phase": phase, "idx": idx, "input_ids": torch.tensor(ids, dtype=torch.long),
+            "type_ids": torch.tensor(types, dtype=torch.long), "pos_ids": torch.arange(len(ids), dtype=torch.long),
+            "loss_mask": torch.tensor(loss_mask, dtype=torch.bool), "target_ids": torch.tensor(target_ids, dtype=torch.long),
+            "write_positions": torch.tensor(write_pos, dtype=torch.long),
+            "mem_key_positions": torch.tensor(mem_key_pos, dtype=torch.long),
+            "mem_value_positions": torch.tensor(mem_val_pos, dtype=torch.long),
+            "key_targets": torch.tensor(key_tg, dtype=torch.long), "value_targets": torch.tensor(val_tg, dtype=torch.long),
+            "modality": mod, "class": c, "target_pos": p}
+
+
+def eval_all(model, cards, seed, phase, no_cue=False, n_per=8):
+    model.eval(); acc = {}; kw = vw = 0.0; total_n = 0
+    with torch.no_grad():
+        for mod in range(4):
+            ok = 0; total = 0
+            for i in range(n_per):
+                c = i % 4
+                ep = build(cards, 3000 + i, phase, seed, modality=mod, cls=c)
+                if no_cue:
+                    ep["input_ids"][-1] = PAD
+                    ep["type_ids"][-1] = T_PAD
+                out = model.run(ep, control="full"); m = ep["loss_mask"]
+                ok += int(out["logits"][-1].argmax(-1) == ep["target_ids"][-1]); total += 1
+                kw += float(out["key_acc"]); vw += float(out["value_acc"]); total_n += 1
+            acc[mod] = round(ok / max(1, total), 4)
+    return acc, round(kw / max(1, total_n), 4), round(vw / max(1, total_n), 4)
+
+
+def main():
+    t0 = time.time(); torch.set_num_threads(6)
+    cards = load_v12_train_cards(); vs, vsha = load_video_cards()
+    cards["video_cards"] = vs; cards["audio_cards"] = load_audio_cards()
+    res = {"note": "T3g all-modal select read: cue at start; blocks fixed order with MQ after each; loss only at cue-selected MQ; 3 seeds x1500; same-source v12; NOT full T3/6.8M",
+           "video_cards_sha256": vsha, "runs": []}
+    for seed, t2seed in zip(SEEDS, T2_SEEDS):
+        torch.manual_seed(t2seed); random.seed(t2seed)
+        t2m, _ = train_seed(t2seed, 1000, 4, verbose=False)
+        kw = t2m.write_head.weight[:128].detach().clone(); kb = t2m.write_head.bias[:128].detach().clone()
+        vw = t2m.write_head.weight[VAL_LO:VAL_LO + VAL_N].detach().clone()
+        vb = t2m.write_head.bias[VAL_LO:VAL_LO + VAL_N].detach().clone()
+        torch.manual_seed(seed); random.seed(seed)
+        model = T3AFactHiddenCar()
+        model.key_head.weight.data.copy_(kw); model.key_head.bias.data.copy_(kb)
+        model.value_head.weight.data.copy_(vw); model.value_head.bias.data.copy_(vb)
+        opt = torch.optim.Adam([p for n, p in model.named_parameters() if n != "fast"], lr=1e-3)
+        for step in range(1, 1501):
+            ph = ("A", "B", "C")[(step - 1) % 3]
+            ep = build(cards, (step // 3 + seed) % 200, ph, seed)
+            out = model.run(ep)
+            loss = out["query_loss"] + 1.0 * out["write_loss"]
+            opt.zero_grad(); loss.backward(); torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0); opt.step()
+        full = {ph: eval_all(model, cards, seed, ph, False, 8) for ph in ("A", "B", "C")}
+        nocue = {ph: eval_all(model, cards, seed, ph, True, 8) for ph in ("A", "B", "C")}
+        row = {"seed": seed, "t2_seed": t2seed,
+               "full": {ph: full[ph][0] for ph in full}, "no_cue": {ph: nocue[ph][0] for ph in nocue},
+               "write_acc": {ph: [full[ph][1], full[ph][2]] for ph in full},
+               "state_has_fast_slow": "fast" in model.state_dict() and "slow" in model.state_dict()}
+        res["runs"].append(row)
+        print("SEED", seed, "full", row["full"], "no_cue", row["no_cue"], flush=True)
+    res["mean_full"] = {ph: {m: round(sum(r["full"][ph][m] for r in res["runs"]) / len(res["runs"]), 4) for m in range(4)}
+                        for ph in ("A", "B", "C")}
+    res["mean_no_cue"] = {ph: {m: round(sum(r["no_cue"][ph][m] for r in res["runs"]) / len(res["runs"]), 4) for m in range(4)}
+                          for ph in ("A", "B", "C")}
+    res["passed"] = all(res["mean_full"][ph][m] >= 0.70 for ph in ("A", "B", "C") for m in range(4)) and \
+                    all(res["mean_no_cue"][ph][m] <= 0.40 for ph in ("A", "B", "C") for m in range(4))
+    res["elapsed_s"] = round(time.time() - t0, 1)
+    open(OUT, "w", encoding="utf-8").write(json.dumps(res, ensure_ascii=False, indent=1))
+    print("RESULT", json.dumps({"full": res["mean_full"], "no_cue": res["mean_no_cue"],
+                                "passed": res["passed"], "elapsed_s": res["elapsed_s"]}, ensure_ascii=False), flush=True)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,82 @@
+{
+ "prereg": "field_v15_1_preregistration.md",
+ "seeds": [
+  20262201,
+  20262202,
+  20262203
+ ],
+ "video_codes": 32,
+ "lang_pairs": 20,
+ "steps": 800,
+ "batch": 32,
+ "random_baseline": 0.05134,
+ "criterion": "first and second read/write mean>=.80 and every seed>=.70; writeback next>=.95; no NaN",
+ "v15_preserved": "field_v15_results.json",
+ "runs": [
+  {
+   "seed": 20262201,
+   "nan": false,
+   "params": 370944,
+   "fast_norm": 0.221698,
+   "slow_norm": 0.023542,
+   "first_read": 1.0,
+   "first_write": 1.0,
+   "first_conf": 0.99513,
+   "second_read": 1.0,
+   "second_write": 1.0,
+   "second_conf": 0.99742,
+   "train_loss_first": 14.9758,
+   "train_loss_last": 0.0024
+  },
+  {
+   "seed": 20262202,
+   "nan": false,
+   "params": 370944,
+   "fast_norm": 0.248503,
+   "slow_norm": 0.02627,
+   "first_read": 1.0,
+   "first_write": 1.0,
+   "first_conf": 0.9965,
+   "second_read": 1.0,
+   "second_write": 1.0,
+   "second_conf": 0.99776,
+   "train_loss_first": 14.9294,
+   "train_loss_last": 0.0071
+  },
+  {
+   "seed": 20262203,
+   "nan": false,
+   "params": 370944,
+   "fast_norm": 0.254451,
+   "slow_norm": 0.029056,
+   "first_read": 1.0,
+   "first_write": 0.995,
+   "first_conf": 0.99258,
+   "second_read": 1.0,
+   "second_write": 1.0,
+   "second_conf": 0.9959,
+   "train_loss_first": 14.9202,
+   "train_loss_last": 0.0027
+  }
+ ],
+ "passed": true,
+ "writeback": {
+  "episodes_tested": 40,
+  "written": 40,
+  "next_turn_correct": 40,
+  "next_turn_acc": 1.0,
+  "threshold": 0.9,
+  "field_saved": "field_v15_1_field.json"
+ },
+ "reload_exact": true,
+ "mean_first_read": 1.0,
+ "min_first_read": 1.0,
+ "mean_first_write": 0.9983,
+ "min_first_write": 0.995,
+ "mean_second_read": 1.0,
+ "min_second_read": 1.0,
+ "mean_second_write": 1.0,
+ "min_second_write": 1.0,
+ "elapsed_s": 25.3,
+ "note": "v15.1 trains alternating first-turn and second-turn (writeback) sequences on mixed real video/audio + grapheme/phonology pairs; toy only; no caption/teacher/page table; no release."
+}

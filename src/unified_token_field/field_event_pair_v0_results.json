@@ -1,0 +1,24 @@
+{
+ "note": "pairwise blocked vs blocked+fall; random layouts; new-seed test; no slow loop; not L1/paper",
+ "pair": [
+  "blocked",
+  "blocked+fall"
+ ],
+ "train_n": 240,
+ "test_n": 60,
+ "test_accuracy": 1.0,
+ "confusion": [
+  [
+   30,
+   0
+  ],
+  [
+   0,
+   30
+  ]
+ ],
+ "class_names": [
+  "blocked",
+  "blocked+fall"
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "note": "joint 10-class OOD: base OO pair voting + fall binary head; fall head trained on balanced curriculum, base pairs on base-only OOD; no slow loop; not L1/paper",
+ "pair_accuracies": {
+  "moved_vs_blocked": 0.9895833134651184,
+  "moved_vs_blocked_heavy": 1.0,
+  "moved_vs_pushed": 1.0,
+  "moved_vs_no_block": 1.0,
+  "blocked_vs_blocked_heavy": 0.96875,
+  "blocked_vs_pushed": 1.0,
+  "blocked_vs_no_block": 1.0,
+  "blocked_heavy_vs_pushed": 0.75,
+  "blocked_heavy_vs_no_block": 1.0,
+  "pushed_vs_no_block": 0.9166666865348816
+ },
+ "base_accuracy": 0.9416666626930237,
+ "fall_accuracy": 1.0,
+ "combined_event_accuracy": 0.9416666666666667,
+ "confusion": [
+  [
+   24,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   24,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   2,
+   22,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   24,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   5,
+   19,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   24,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   24,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   20,
+   2,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   24,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   3,
+   21
+  ]
+ ],
+ "classes": [
+  "moved",
+  "blocked",
+  "blocked_heavy",
+  "pushed",
+  "no_block",
+  "moved+fall",
+  "blocked+fall",
+  "blocked_heavy+fall",
+  "pushed+fall",
+  "no_block+fall"
+ ],
+ "n_test": 240
+}

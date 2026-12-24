@@ -1,0 +1,26 @@
+{
+ "note": "fusion grayscale+RGB patch k-means k=16; hierarchical action readout; balanced curriculum 480 / balanced 3-5 OOD 240; no slow loop; not L1/paper",
+ "kmeans": {
+  "patch": "gray16+rgb48",
+  "k": 16,
+  "mse": 0.01027
+ },
+ "test_base_accuracy": 0.7791666388511658,
+ "test_fall_accuracy": 0.6791666746139526,
+ "test_combined_event_accuracy": 0.5791666666666667,
+ "per_event_recall": {
+  "moved": 0.5833333333333334,
+  "blocked": 0.0,
+  "blocked_heavy": 0.375,
+  "pushed": 0.0,
+  "no_block": 0.7916666666666666,
+  "moved+fall": 0.5833333333333334,
+  "blocked+fall": 1.0,
+  "blocked_heavy+fall": 0.9166666666666666,
+  "pushed+fall": 0.75,
+  "no_block+fall": 0.7916666666666666
+ },
+ "train_n": 480,
+ "test_n": 240,
+ "model_params": 257131
+}

@@ -1,0 +1,26 @@
+{
+ "note": "event readout inside FieldModel via attention; no feedback token in input; events are world feedback; no reward/manual labels; no slow loop; not L1/paper",
+ "results": {
+  "full": {
+   "name": "full",
+   "field_tokens": 177,
+   "train_loss_last": 0.012874432194691438,
+   "test_loss": 0.012144381180405617,
+   "test_accuracy": 1.0
+  },
+  "no_image": {
+   "name": "no_image",
+   "field_tokens": 57,
+   "train_loss_last": 1.1420591932076674,
+   "test_loss": 1.3884673118591309,
+   "test_accuracy": 0.25
+  },
+  "no_rules": {
+   "name": "no_rules",
+   "field_tokens": 121,
+   "train_loss_last": 0.0482660116484532,
+   "test_loss": 0.047605957835912704,
+   "test_accuracy": 1.0
+  }
+ }
+}

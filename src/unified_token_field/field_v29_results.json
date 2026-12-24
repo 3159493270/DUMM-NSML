@@ -1,0 +1,66 @@
+{
+ "prereg": "field_v29_preregistration.md",
+ "seeds": [
+  20262701,
+  20262702,
+  20262703
+ ],
+ "source": "v28 checkpoints, fast/slow zeroed, +200 steps; v12 K=32 4-pair",
+ "d": 1600,
+ "additional_steps": 200,
+ "batch": 1,
+ "eval_n": 200,
+ "random_baseline": 0.03125,
+ "criterion": "read/write mean >= .80 and every seed >= .70; no NaN",
+ "v28_1_preserved": "field_v28_1_results.json",
+ "runs": [
+  {
+   "seed": 20262701,
+   "nan": false,
+   "fast_norm": 0.4046,
+   "slow_norm": 0.014454,
+   "read_acc": 0.33,
+   "write_acc": 0.335,
+   "conf": 0.69872,
+   "train_loss_first": 37.8298,
+   "train_loss_last": 11.7177
+  },
+  {
+   "seed": 20262702,
+   "nan": false,
+   "fast_norm": 0.389964,
+   "slow_norm": 0.014415,
+   "read_acc": 0.205,
+   "write_acc": 0.0,
+   "conf": 0.75347,
+   "train_loss_first": 63.7833,
+   "train_loss_last": 2.7469
+  },
+  {
+   "seed": 20262703,
+   "nan": false,
+   "fast_norm": 0.40209,
+   "slow_norm": 0.014365,
+   "read_acc": 0.3,
+   "write_acc": 0.3,
+   "conf": 0.9795,
+   "train_loss_first": 51.6238,
+   "train_loss_last": 11.8618
+  }
+ ],
+ "passed": false,
+ "writeback": {
+  "episodes_tested": 40,
+  "written": 13,
+  "next_turn_correct": 7,
+  "next_turn_acc": 0.5385,
+  "threshold": 0.9,
+  "field_saved": "field_v29_field.json"
+ },
+ "reload_exact": true,
+ "mean_read": 0.2783,
+ "mean_write": 0.2117,
+ "params": 34539776,
+ "elapsed_s": 203.9,
+ "note": "v29 v28 20M+ checkpoints with fast/slow zeroed, 200 more steps; real video/audio 4-pair toy; not full T2-T5/capability; no release."
+}

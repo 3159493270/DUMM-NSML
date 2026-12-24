@@ -1,0 +1,28 @@
+{
+ "prototype": "unified_token_field_v0 + atom map v5 CANDIDATES (v4 + ext2 21)",
+ "status": "field smoke only; NOT trained; NOT capability; ext2 candidates needs_review; v4 remains default",
+ "single_field": true,
+ "page_table": false,
+ "nsml_pages": false,
+ "vocab_size": 1792,
+ "native_tokens": 83,
+ "atom_tokens": 235,
+ "total_tokens": 318,
+ "atom_domains": {
+  "math": 119,
+  "language": 96,
+  "multimodal": 20
+ },
+ "atom_offset": 1536,
+ "atom_ids_ok": true,
+ "reload_exact": true,
+ "caption_tokens": 0,
+ "model": {
+  "params": 188272,
+  "d": 48,
+  "forward_ok": true,
+  "random_loss": 7.53107,
+  "grads_finite": true
+ },
+ "note": "Candidate v5: 214 v4 atoms + 21 ext2 math candidates = 235 atoms + 83 native = 318 tokens; ext2 all needs_review; v4 remains 297; no page table; no training; no release."
+}

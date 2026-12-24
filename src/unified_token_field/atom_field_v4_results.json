@@ -1,0 +1,28 @@
+{
+ "prototype": "unified_token_field_v0 + atom map v4 (math extension + phonology candidates)",
+ "status": "protocol/field smoke only; NOT trained; NOT capability; math_ext/phonology needs_review",
+ "single_field": true,
+ "page_table": false,
+ "nsml_pages": false,
+ "vocab_size": 1792,
+ "native_tokens": 83,
+ "atom_tokens": 214,
+ "total_tokens": 297,
+ "atom_domains": {
+  "math": 98,
+  "language": 96,
+  "multimodal": 20
+ },
+ "atom_offset": 1536,
+ "atom_ids_ok": true,
+ "reload_exact": true,
+ "caption_tokens": 0,
+ "model": {
+  "params": 188272,
+  "d": 48,
+  "forward_ok": true,
+  "random_loss": 7.52558,
+  "grads_finite": true
+ },
+ "note": "214 atoms (math 98 incl. 30 extension candidates; language 96 incl. 66 phonology candidates; multimodal 20) + 83 native tokens in one field; candidates needs_review; no page table; no training; no release."
+}

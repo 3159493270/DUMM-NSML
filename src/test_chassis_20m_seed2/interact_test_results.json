@@ -1,0 +1,16 @@
+{
+ "chassis": "test_chassis_20m_seed2",
+ "command": {
+  "key": 81,
+  "value": 455
+ },
+ "count": [
+  650,
+  651
+ ],
+ "local_pred": 455,
+ "nsml_latest_value": 455,
+ "nsml_read": 455,
+ "pass": true,
+ "note": "key/value command interaction at model token level; NOT natural language/true interaction/factory; no release"
+}

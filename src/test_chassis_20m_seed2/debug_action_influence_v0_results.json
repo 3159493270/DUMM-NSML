@@ -1,0 +1,11 @@
+{
+ "note": "action influence diagnostic only; same fixed image, vary action",
+ "action_vs_0_mse": {
+  "1": 0.09557,
+  "2": 0.03382,
+  "3": 0.03142,
+  "4": 0.08739
+ },
+ "action_embedding_norm": 35.8775,
+ "output_norm": 0.05289
+}

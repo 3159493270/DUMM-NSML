@@ -1,0 +1,15 @@
+{
+ "prereg": "field_scale20m_smoke_preregistration.md",
+ "module": "FieldModel(vocab=1792, modalities=7, d=1600)",
+ "params": 21116992,
+ "params_ge_20m": true,
+ "input_tokens": 21,
+ "loss": 7.4684,
+ "forward_ok": true,
+ "grads_finite": true,
+ "forward_s": 0.07,
+ "backward_s": 0.24,
+ "state_dict_tensors": 8,
+ "state_dict_bytes_MB": 80.6,
+ "note": "20M+ capacity/forward-backward smoke on CPU; NOT trained; no capability; not 500M; not full T2/T3/T4/T5; no release."
+}

@@ -1,0 +1,135 @@
+{
+ "note": "video interaction field v1: raw generated RGB frame sequences (uint8 32x32, no tokenization/captions), actions next_frame/cut/splice/move_object/freeze/occlude, world feedback measured from raw frame transitions (continuity/motion/cut), snapshot/restore, counterfactual replay; FIELD ONLY, not trained/相元",
+ "frame_height": 32,
+ "frame_width": 32,
+ "channels": 3,
+ "frame_dtype": "uint8",
+ "observation_shape": [
+  3,
+  32,
+  32,
+  3
+ ],
+ "cut_delta_threshold": 12.0,
+ "actions": [
+  "next_frame",
+  "cut",
+  "splice",
+  "move_object",
+  "freeze",
+  "occlude"
+ ],
+ "checks": {
+  "raw_frame_sequence": true,
+  "temporal_continuity": true,
+  "cut_event": true,
+  "occlusion": true,
+  "counterfactual_differs": true,
+  "snapshot_restore_exact": true
+ },
+ "evidence": {
+  "raw_frame_unique_colors": 2,
+  "raw_frame_min_max": [
+   12,
+   220
+  ],
+  "continuity_events": [
+   "continuity",
+   "continuity",
+   "continuity"
+  ],
+  "continuity_frame_deltas": [
+   2.953125,
+   2.953125,
+   2.953125
+  ],
+  "continuity_motion_px": [
+   3.0,
+   3.0,
+   3.0
+  ],
+  "continuity_centroids": [
+   [
+    8.5,
+    16.5
+   ],
+   [
+    11.5,
+    16.5
+   ],
+   [
+    14.5,
+    16.5
+   ]
+  ],
+  "observation_window_deltas": [
+   2.953125,
+   2.953125
+  ],
+  "cut": {
+   "event": "cut",
+   "shot": 1,
+   "frame_idx": 0,
+   "frame_delta": 19.109375,
+   "threshold": 12.0,
+   "next_event": "continuity",
+   "next_motion_px": 3.605551
+  },
+  "splice": {
+   "event": "splice",
+   "shot": 1,
+   "frame_idx": 4,
+   "frame_delta": 18.25
+  },
+  "playback_to_edit_boundary": {
+   "events": [
+    "continuity",
+    "continuity",
+    "continuity",
+    "continuity",
+    "continuity",
+    "continuity",
+    "continuity",
+    "cut"
+   ],
+   "frame_deltas": [
+    2.953125,
+    2.953125,
+    2.953125,
+    2.953125,
+    2.953125,
+    2.953125,
+    2.953125,
+    19.109375
+   ]
+  },
+  "occlusion": {
+   "event": "occluded",
+   "occluder_pixels": 64,
+   "centroid_hidden": null,
+   "hidden_next_event": "continuity",
+   "hidden_next_idx": 4,
+   "revealed_event": "revealed",
+   "centroid_after_reveal": [
+    17.5,
+    16.5
+   ]
+  },
+  "counterfactual": {
+   "next_frame_event": "continuity",
+   "cut_event": "cut",
+   "last_frames_equal": false,
+   "freeze_event": "frozen",
+   "frozen_next_event": "still_frozen",
+   "move_event": "object_moved",
+   "move_motion_px": 4.0
+  },
+  "snapshot_restore": {
+   "state_equal": true,
+   "hist_equal": true,
+   "obs_equal": true,
+   "replay_equal": true
+  }
+ },
+ "all_checks": true
+}

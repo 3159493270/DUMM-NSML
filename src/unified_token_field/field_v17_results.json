@@ -1,0 +1,51 @@
+{
+ "prereg": "field_v17_preregistration.md",
+ "seeds": [
+  20262301,
+  20262302,
+  20262303
+ ],
+ "train_pairs": 80,
+ "holdout_pairs": 20,
+ "split": "fixed random seed 20262400",
+ "random_baseline": 0.1,
+ "steps": 3000,
+ "batch": 32,
+ "backbone": "FieldAttentionModel d128 L2 H4 causal",
+ "criterion": "holdout acc mean >= .80 and every seed >= .70; no NaN",
+ "v16_2_preserved": "field_v16_2_results.json",
+ "runs": [
+  {
+   "seed": 20262301,
+   "nan": false,
+   "params": 734848,
+   "train_acc": 1.0,
+   "holdout_acc": 0.0,
+   "train_loss_first": 7.5019,
+   "train_loss_last": 0.0
+  },
+  {
+   "seed": 20262302,
+   "nan": false,
+   "params": 734848,
+   "train_acc": 0.9875,
+   "holdout_acc": 0.05,
+   "train_loss_first": 7.4085,
+   "train_loss_last": 0.034
+  },
+  {
+   "seed": 20262303,
+   "nan": false,
+   "params": 734848,
+   "train_acc": 1.0,
+   "holdout_acc": 0.0,
+   "train_loss_first": 7.586,
+   "train_loss_last": 0.0
+  }
+ ],
+ "passed": false,
+ "mean_holdout": 0.0167,
+ "mean_train": 0.9958,
+ "elapsed_s": 58.8,
+ "note": "v17 math-atom addition mod 10; causal transformer backbone; 80/20 random holdout; toy arithmetic only; not full math/T2-T5/capability; no release."
+}

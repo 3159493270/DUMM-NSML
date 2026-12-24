@@ -1,0 +1,35 @@
+{
+ "prototype": "unified_field_loop_v0",
+ "status": "protocol/smoke only; random init; NOT trained; NOT capability; confidence/gate not truth",
+ "single_field": true,
+ "page_table": false,
+ "nsml_pages": false,
+ "field_len_before": 201,
+ "field_len_after": 202,
+ "read_vec_norm": 1.31115,
+ "read_attn_sum": 1.0,
+ "write_proposal": {
+  "token_id": 1169,
+  "confidence": 0.001296,
+  "gate": 0.615949,
+  "loss": 7.62024
+ },
+ "write_grads_finite": true,
+ "all_used_grads_finite": true,
+ "commit": {
+  "written": true,
+  "token_id": 1169,
+  "gate": 0.6159490942955017,
+  "confidence": 0.0012963872868567705,
+  "threshold": 0.0,
+  "field_len": 202
+ },
+ "state_dict_has_field_state": [
+  "state.field_len",
+  "state.modality_ids",
+  "state.token_ids"
+ ],
+ "reload_exact": true,
+ "reloaded_field_len": 202,
+ "note": "Read attention over the same field; write head+gate are nn.Linear/sigmoid (differentiable); commit appends to same field; threshold 0.0 only to exercise commit; no page table; no release."
+}

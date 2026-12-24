@@ -1,0 +1,30 @@
+{
+ "note": "raw 32x32 image shape-identity/color-invariance field; no token vocab/captions; toy; not L1/相元",
+ "train_colors": "red/green/blue",
+ "test_colors": "yellow/cyan/magenta (held-out)",
+ "n_train": 1200,
+ "n_test": 400,
+ "seeds": {
+  "31": {
+   "full": 0.8174999952316284,
+   "zero_image": 0.5425000190734863,
+   "shuffled_second_image": 0.512499988079071,
+   "params": 31970
+  },
+  "32": {
+   "full": 0.8324999809265137,
+   "zero_image": 0.5425000190734863,
+   "shuffled_second_image": 0.5174999833106995,
+   "params": 31970
+  },
+  "33": {
+   "full": 0.8299999833106995,
+   "zero_image": 0.5425000190734863,
+   "shuffled_second_image": 0.5149999856948853,
+   "params": 31970
+  }
+ },
+ "mean_full": 0.8266666531562805,
+ "mean_zero_image": 0.5425000190734863,
+ "mean_shuffled_second_image": 0.5149999856948853
+}

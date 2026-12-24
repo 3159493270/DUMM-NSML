@@ -1,0 +1,70 @@
+{
+ "prereg": "field_v14_preregistration.md",
+ "seeds": [
+  20262001,
+  20262002,
+  20262003
+ ],
+ "grapheme_seeds": 20,
+ "usable_pairs": 20,
+ "missing_chars": [],
+ "distinct_initials": 14,
+ "initial_phoneme_atoms": 23,
+ "random_baseline": 0.07143,
+ "steps": 800,
+ "batch": 32,
+ "eval_n": 200,
+ "criterion": "read/write mean >= .80 and every seed >= .70; no NaN",
+ "runs": [
+  {
+   "seed": 20262001,
+   "nan": false,
+   "params": 370944,
+   "fast_norm": 0.311522,
+   "slow_norm": 0.030312,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "conf": 0.99943,
+   "train_loss_first": 14.9522,
+   "train_loss_last": 0.0012
+  },
+  {
+   "seed": 20262002,
+   "nan": false,
+   "params": 370944,
+   "fast_norm": 0.343115,
+   "slow_norm": 0.03001,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "conf": 0.99946,
+   "train_loss_first": 14.9491,
+   "train_loss_last": 0.0011
+  },
+  {
+   "seed": 20262003,
+   "nan": false,
+   "params": 370944,
+   "fast_norm": 0.362651,
+   "slow_norm": 0.030717,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "conf": 0.99939,
+   "train_loss_first": 14.977,
+   "train_loss_last": 0.0012
+  }
+ ],
+ "passed": true,
+ "writeback": {
+  "episodes_tested": 40,
+  "written": 40,
+  "next_turn_correct": 40,
+  "next_turn_acc": 1.0,
+  "threshold": 0.9,
+  "field_saved": "field_v14_field.json"
+ },
+ "reload_exact": true,
+ "mean_read": 1.0,
+ "mean_write": 1.0,
+ "elapsed_s": 13.2,
+ "note": "v14 real dictionary grapheme seeds -> pinyin initial phoneme atoms; key tokens are encoded text IDs; general masked read + fast/slow; toy only; not full T2/T3/T4/T5/language understanding/capability; no release."
+}

@@ -1,0 +1,124 @@
+{
+ "note": "structured candidate-rule token bridge; codes 235..255 are unused xiangyuan codes, candidate grammar symbols not atoms; no training; not L1/paper",
+ "rules": 8,
+ "field_tokens": 56,
+ "field_summary": {
+  "total_tokens": 56,
+  "by_modality": {
+   "text": 0,
+   "math": 0,
+   "image": 0,
+   "graphic": 0,
+   "audio": 0,
+   "video": 0,
+   "xiangyuan": 56
+  },
+  "by_kind": {
+   "candidate_symbol": 56
+  },
+  "single_field": true,
+  "page_table": false,
+  "vocab_size": 1792,
+  "stride": 256,
+  "modalities": [
+   "text",
+   "math",
+   "image",
+   "graphic",
+   "audio",
+   "video",
+   "xiangyuan"
+  ],
+  "modality_ids": {
+   "text": 0,
+   "math": 1,
+   "image": 2,
+   "graphic": 3,
+   "audio": 4,
+   "video": 5,
+   "xiangyuan": 6
+  }
+ },
+ "spans": [
+  {
+   "rule_index": 0,
+   "kind": "push",
+   "start": 0,
+   "end": 7
+  },
+  {
+   "rule_index": 1,
+   "kind": "push",
+   "start": 7,
+   "end": 14
+  },
+  {
+   "rule_index": 2,
+   "kind": "push",
+   "start": 14,
+   "end": 23
+  },
+  {
+   "rule_index": 3,
+   "kind": "push",
+   "start": 23,
+   "end": 32
+  },
+  {
+   "rule_index": 4,
+   "kind": "fall",
+   "start": 32,
+   "end": 38
+  },
+  {
+   "rule_index": 5,
+   "kind": "fall",
+   "start": 38,
+   "end": 44
+  },
+  {
+   "rule_index": 6,
+   "kind": "fall",
+   "start": 44,
+   "end": 50
+  },
+  {
+   "rule_index": 7,
+   "kind": "fall",
+   "start": 50,
+   "end": 56
+  }
+ ],
+ "field_roundtrip": true,
+ "symbol_table": {
+  "RULE_START": 235,
+  "RULE_END": 236,
+  "PUSH": 237,
+  "FALL": 238,
+  "FRONT": 239,
+  "BEYOND": 240,
+  "THEN": 241,
+  "TRUE": 242,
+  "FALSE": 243,
+  "NONE": 244,
+  "LIGHT": 245,
+  "HEAVY": 246,
+  "FREE": 247,
+  "BLOCKED": 248,
+  "BLOCKED_HEAVY": 249,
+  "PUSHED": 250,
+  "NO_BLOCK": 251,
+  "REMOVED": 252,
+  "FLOOR": 253,
+  "AGENT": 254,
+  "ROOT": 255
+ },
+ "model": "FieldModel(vocab_size=1792, d=64)",
+ "model_params": 256576,
+ "forward_shape": [
+  1,
+  56,
+  1792
+ ],
+ "state_dict_roundtrip_exact": true
+}

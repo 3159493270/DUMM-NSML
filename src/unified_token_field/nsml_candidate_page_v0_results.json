@@ -1,0 +1,9 @@
+{
+ "status": "candidate",
+ "is_token": false,
+ "nontoken_roundtrip_exact": true,
+ "rule_dim": 32,
+ "confidence": 0.42,
+ "promoted": false,
+ "note": "candidate page schema only; not certified/frozen 相元; not wired into 20M"
+}

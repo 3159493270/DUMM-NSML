@@ -1,0 +1,28 @@
+{
+ "note": "online causal whitening + fast/slow state in one state_dict; no training; no labels; held-out frozen whiten is not trained; not L1/paper",
+ "n_observations": 40,
+ "field_tokens": 176,
+ "state_dict_keys": [
+  "fast",
+  "m2",
+  "mean",
+  "n",
+  "slow"
+ ],
+ "n": 40.0,
+ "fast_norm": 0.43539777398109436,
+ "slow_norm": 0.166120246052742,
+ "slow_effective_rank": 19.731565475463867,
+ "slow_stable_rank": 2.454841375350952,
+ "slow_top5_singular_values": [
+  0.10602562874555588,
+  0.06829339265823364,
+  0.05302635207772255,
+  0.04560428857803345,
+  0.039627186954021454
+ ],
+ "pruned_slow_entries": 3776,
+ "slow_sparsity": 0.921875,
+ "heldout_frozen_whiten_mean_cos": -0.04774320870637894,
+ "state_dict_roundtrip_exact": true
+}

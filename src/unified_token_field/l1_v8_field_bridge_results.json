@@ -1,0 +1,127 @@
+{
+ "bridge": "v8 L1 student outputs -> one UnifiedTokenField (xiangyuan codes)",
+ "student": "atom_l1_unified_student_v8 seed 20262871",
+ "student_is_unified_field_backbone": false,
+ "field": "one flat field; modality xiangyuan; codes 0..71; no page table; no captions",
+ "n_tokens": 12,
+ "reload_exact": true,
+ "rows": [
+  {
+   "kind": "l1.digit",
+   "code": 4,
+   "answer": 4,
+   "pred": 4,
+   "correct": true,
+   "raw_kind": "sklearn 8x8 digit 4"
+  },
+  {
+   "kind": "l1.operator",
+   "code": 10,
+   "answer": 0,
+   "pred": 0,
+   "correct": true,
+   "raw_kind": "operator + holdout font"
+  },
+  {
+   "kind": "l1.grapheme",
+   "code": 25,
+   "answer": 10,
+   "pred": 10,
+   "correct": true,
+   "raw_kind": "grapheme 日 holdout font"
+  },
+  {
+   "kind": "l1.initial",
+   "code": 42,
+   "answer": 7,
+   "pred": 7,
+   "correct": true,
+   "raw_kind": "initial of 日"
+  },
+  {
+   "kind": "l1.final",
+   "code": 54,
+   "answer": 6,
+   "pred": 5,
+   "correct": false,
+   "raw_kind": "final of 日"
+  },
+  {
+   "kind": "l1.tone",
+   "code": 64,
+   "answer": 2,
+   "pred": 3,
+   "correct": false,
+   "raw_kind": "tone of 日"
+  },
+  {
+   "kind": "l1.graphic",
+   "code": 66,
+   "answer": 0,
+   "pred": 0,
+   "correct": true,
+   "raw_kind": "synthetic graphic point"
+  },
+  {
+   "kind": "l1.graphic",
+   "code": 67,
+   "answer": 1,
+   "pred": 1,
+   "correct": true,
+   "raw_kind": "synthetic graphic line"
+  },
+  {
+   "kind": "l1.graphic",
+   "code": 68,
+   "answer": 2,
+   "pred": 2,
+   "correct": true,
+   "raw_kind": "synthetic graphic curve"
+  },
+  {
+   "kind": "l1.graphic",
+   "code": 69,
+   "answer": 3,
+   "pred": 3,
+   "correct": true,
+   "raw_kind": "synthetic graphic fill"
+  },
+  {
+   "kind": "l1.graphic",
+   "code": 70,
+   "answer": 4,
+   "pred": 4,
+   "correct": true,
+   "raw_kind": "synthetic graphic layer"
+  },
+  {
+   "kind": "l1.graphic",
+   "code": 71,
+   "answer": 5,
+   "pred": 5,
+   "correct": true,
+   "raw_kind": "synthetic graphic transform"
+  }
+ ],
+ "wrong": [
+  {
+   "kind": "l1.final",
+   "code": 54,
+   "answer": 6,
+   "pred": 5,
+   "correct": false,
+   "raw_kind": "final of 日"
+  },
+  {
+   "kind": "l1.tone",
+   "code": 64,
+   "answer": 2,
+   "pred": 3,
+   "correct": false,
+   "raw_kind": "tone of 日"
+  }
+ ],
+ "scope": "prototype bridge only: standalone L1 student mapping; not end-to-end; not L1 full; no learned field encoder",
+ "elapsed_s": 0.4,
+ "note": "one flat UnifiedTokenField with L1 atom tokens; no release."
+}

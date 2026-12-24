@@ -1,0 +1,682 @@
+{
+ "schema": "unified-token-field-v0",
+ "single_field": true,
+ "page_table": false,
+ "vocab_size": 1792,
+ "stride": 256,
+ "modalities": [
+  "text",
+  "math",
+  "image",
+  "graphic",
+  "audio",
+  "video",
+  "xiangyuan"
+ ],
+ "tokens": [
+  {
+   "token_id": 228,
+   "modality": "text",
+   "modality_id": 0,
+   "kind": "byte",
+   "code": 228,
+   "position": 0
+  },
+  {
+   "token_id": 189,
+   "modality": "text",
+   "modality_id": 0,
+   "kind": "byte",
+   "code": 189,
+   "position": 1
+  },
+  {
+   "token_id": 160,
+   "modality": "text",
+   "modality_id": 0,
+   "kind": "byte",
+   "code": 160,
+   "position": 2
+  },
+  {
+   "token_id": 229,
+   "modality": "text",
+   "modality_id": 0,
+   "kind": "byte",
+   "code": 229,
+   "position": 3
+  },
+  {
+   "token_id": 165,
+   "modality": "text",
+   "modality_id": 0,
+   "kind": "byte",
+   "code": 165,
+   "position": 4
+  },
+  {
+   "token_id": 189,
+   "modality": "text",
+   "modality_id": 0,
+   "kind": "byte",
+   "code": 189,
+   "position": 5
+  },
+  {
+   "token_id": 239,
+   "modality": "text",
+   "modality_id": 0,
+   "kind": "byte",
+   "code": 239,
+   "position": 6
+  },
+  {
+   "token_id": 188,
+   "modality": "text",
+   "modality_id": 0,
+   "kind": "byte",
+   "code": 188,
+   "position": 7
+  },
+  {
+   "token_id": 140,
+   "modality": "text",
+   "modality_id": 0,
+   "kind": "byte",
+   "code": 140,
+   "position": 8
+  },
+  {
+   "token_id": 229,
+   "modality": "text",
+   "modality_id": 0,
+   "kind": "byte",
+   "code": 229,
+   "position": 9
+  },
+  {
+   "token_id": 176,
+   "modality": "text",
+   "modality_id": 0,
+   "kind": "byte",
+   "code": 176,
+   "position": 10
+  },
+  {
+   "token_id": 143,
+   "modality": "text",
+   "modality_id": 0,
+   "kind": "byte",
+   "code": 143,
+   "position": 11
+  },
+  {
+   "token_id": 229,
+   "modality": "text",
+   "modality_id": 0,
+   "kind": "byte",
+   "code": 229,
+   "position": 12
+  },
+  {
+   "token_id": 174,
+   "modality": "text",
+   "modality_id": 0,
+   "kind": "byte",
+   "code": 174,
+   "position": 13
+  },
+  {
+   "token_id": 182,
+   "modality": "text",
+   "modality_id": 0,
+   "kind": "byte",
+   "code": 182,
+   "position": 14
+  },
+  {
+   "token_id": 228,
+   "modality": "text",
+   "modality_id": 0,
+   "kind": "byte",
+   "code": 228,
+   "position": 15
+  },
+  {
+   "token_id": 188,
+   "modality": "text",
+   "modality_id": 0,
+   "kind": "byte",
+   "code": 188,
+   "position": 16
+  },
+  {
+   "token_id": 153,
+   "modality": "text",
+   "modality_id": 0,
+   "kind": "byte",
+   "code": 153,
+   "position": 17
+  },
+  {
+   "token_id": 227,
+   "modality": "text",
+   "modality_id": 0,
+   "kind": "byte",
+   "code": 227,
+   "position": 18
+  },
+  {
+   "token_id": 128,
+   "modality": "text",
+   "modality_id": 0,
+   "kind": "byte",
+   "code": 128,
+   "position": 19
+  },
+  {
+   "token_id": 130,
+   "modality": "text",
+   "modality_id": 0,
+   "kind": "byte",
+   "code": 130,
+   "position": 20
+  },
+  {
+   "token_id": 257,
+   "modality": "math",
+   "modality_id": 1,
+   "kind": "numeral",
+   "code": 1,
+   "position": 21
+  },
+  {
+   "token_id": 266,
+   "modality": "math",
+   "modality_id": 1,
+   "kind": "operator",
+   "code": 10,
+   "position": 22
+  },
+  {
+   "token_id": 257,
+   "modality": "math",
+   "modality_id": 1,
+   "kind": "numeral",
+   "code": 1,
+   "position": 23
+  },
+  {
+   "token_id": 270,
+   "modality": "math",
+   "modality_id": 1,
+   "kind": "operator",
+   "code": 14,
+   "position": 24
+  },
+  {
+   "token_id": 258,
+   "modality": "math",
+   "modality_id": 1,
+   "kind": "numeral",
+   "code": 2,
+   "position": 25
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "patch",
+   "code": 0,
+   "position": 26
+  },
+  {
+   "token_id": 524,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "patch",
+   "code": 12,
+   "position": 27
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "patch",
+   "code": 0,
+   "position": 28
+  },
+  {
+   "token_id": 524,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "patch",
+   "code": 12,
+   "position": 29
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "patch",
+   "code": 0,
+   "position": 30
+  },
+  {
+   "token_id": 524,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "patch",
+   "code": 12,
+   "position": 31
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "patch",
+   "code": 0,
+   "position": 32
+  },
+  {
+   "token_id": 524,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "patch",
+   "code": 12,
+   "position": 33
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "patch",
+   "code": 0,
+   "position": 34
+  },
+  {
+   "token_id": 768,
+   "modality": "graphic",
+   "modality_id": 3,
+   "kind": "cmd",
+   "code": 0,
+   "position": 35
+  },
+  {
+   "token_id": 802,
+   "modality": "graphic",
+   "modality_id": 3,
+   "kind": "coord_x",
+   "code": 34,
+   "position": 36
+  },
+  {
+   "token_id": 834,
+   "modality": "graphic",
+   "modality_id": 3,
+   "kind": "coord_y",
+   "code": 66,
+   "position": 37
+  },
+  {
+   "token_id": 769,
+   "modality": "graphic",
+   "modality_id": 3,
+   "kind": "cmd",
+   "code": 1,
+   "position": 38
+  },
+  {
+   "token_id": 810,
+   "modality": "graphic",
+   "modality_id": 3,
+   "kind": "coord_x",
+   "code": 42,
+   "position": 39
+  },
+  {
+   "token_id": 834,
+   "modality": "graphic",
+   "modality_id": 3,
+   "kind": "coord_y",
+   "code": 66,
+   "position": 40
+  },
+  {
+   "token_id": 769,
+   "modality": "graphic",
+   "modality_id": 3,
+   "kind": "cmd",
+   "code": 1,
+   "position": 41
+  },
+  {
+   "token_id": 810,
+   "modality": "graphic",
+   "modality_id": 3,
+   "kind": "coord_x",
+   "code": 42,
+   "position": 42
+  },
+  {
+   "token_id": 842,
+   "modality": "graphic",
+   "modality_id": 3,
+   "kind": "coord_y",
+   "code": 74,
+   "position": 43
+  },
+  {
+   "token_id": 769,
+   "modality": "graphic",
+   "modality_id": 3,
+   "kind": "cmd",
+   "code": 1,
+   "position": 44
+  },
+  {
+   "token_id": 802,
+   "modality": "graphic",
+   "modality_id": 3,
+   "kind": "coord_x",
+   "code": 34,
+   "position": 45
+  },
+  {
+   "token_id": 842,
+   "modality": "graphic",
+   "modality_id": 3,
+   "kind": "coord_y",
+   "code": 74,
+   "position": 46
+  },
+  {
+   "token_id": 771,
+   "modality": "graphic",
+   "modality_id": 3,
+   "kind": "cmd",
+   "code": 3,
+   "position": 47
+  },
+  {
+   "token_id": 772,
+   "modality": "graphic",
+   "modality_id": 3,
+   "kind": "cmd",
+   "code": 4,
+   "position": 48
+  },
+  {
+   "token_id": 872,
+   "modality": "graphic",
+   "modality_id": 3,
+   "kind": "color",
+   "code": 104,
+   "position": 49
+  },
+  {
+   "token_id": 867,
+   "modality": "graphic",
+   "modality_id": 3,
+   "kind": "color",
+   "code": 99,
+   "position": 50
+  },
+  {
+   "token_id": 865,
+   "modality": "graphic",
+   "modality_id": 3,
+   "kind": "color",
+   "code": 97,
+   "position": 51
+  },
+  {
+   "token_id": 1036,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "frame",
+   "code": 12,
+   "position": 52
+  },
+  {
+   "token_id": 1036,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "frame",
+   "code": 12,
+   "position": 53
+  },
+  {
+   "token_id": 1036,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "frame",
+   "code": 12,
+   "position": 54
+  },
+  {
+   "token_id": 1036,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "frame",
+   "code": 12,
+   "position": 55
+  },
+  {
+   "token_id": 1036,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "frame",
+   "code": 12,
+   "position": 56
+  },
+  {
+   "token_id": 1032,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "frame",
+   "code": 8,
+   "position": 57
+  },
+  {
+   "token_id": 1032,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "frame",
+   "code": 8,
+   "position": 58
+  },
+  {
+   "token_id": 1032,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "frame",
+   "code": 8,
+   "position": 59
+  },
+  {
+   "token_id": 1032,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "frame",
+   "code": 8,
+   "position": 60
+  },
+  {
+   "token_id": 1032,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "frame",
+   "code": 8,
+   "position": 61
+  },
+  {
+   "token_id": 1032,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "frame",
+   "code": 8,
+   "position": 62
+  },
+  {
+   "token_id": 1032,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "frame",
+   "code": 8,
+   "position": 63
+  },
+  {
+   "token_id": 1280,
+   "modality": "video",
+   "modality_id": 5,
+   "kind": "frame_patch",
+   "code": 0,
+   "position": 64
+  },
+  {
+   "token_id": 1292,
+   "modality": "video",
+   "modality_id": 5,
+   "kind": "frame_patch",
+   "code": 12,
+   "position": 65
+  },
+  {
+   "token_id": 1280,
+   "modality": "video",
+   "modality_id": 5,
+   "kind": "frame_patch",
+   "code": 0,
+   "position": 66
+  },
+  {
+   "token_id": 1292,
+   "modality": "video",
+   "modality_id": 5,
+   "kind": "frame_patch",
+   "code": 12,
+   "position": 67
+  },
+  {
+   "token_id": 1280,
+   "modality": "video",
+   "modality_id": 5,
+   "kind": "frame_patch",
+   "code": 0,
+   "position": 68
+  },
+  {
+   "token_id": 1292,
+   "modality": "video",
+   "modality_id": 5,
+   "kind": "frame_patch",
+   "code": 12,
+   "position": 69
+  },
+  {
+   "token_id": 1280,
+   "modality": "video",
+   "modality_id": 5,
+   "kind": "frame_patch",
+   "code": 0,
+   "position": 70
+  },
+  {
+   "token_id": 1292,
+   "modality": "video",
+   "modality_id": 5,
+   "kind": "frame_patch",
+   "code": 12,
+   "position": 71
+  },
+  {
+   "token_id": 1280,
+   "modality": "video",
+   "modality_id": 5,
+   "kind": "frame_patch",
+   "code": 0,
+   "position": 72
+  },
+  {
+   "token_id": 1280,
+   "modality": "video",
+   "modality_id": 5,
+   "kind": "frame_patch",
+   "code": 0,
+   "position": 73
+  },
+  {
+   "token_id": 1280,
+   "modality": "video",
+   "modality_id": 5,
+   "kind": "frame_patch",
+   "code": 0,
+   "position": 74
+  },
+  {
+   "token_id": 1292,
+   "modality": "video",
+   "modality_id": 5,
+   "kind": "frame_patch",
+   "code": 12,
+   "position": 75
+  },
+  {
+   "token_id": 1292,
+   "modality": "video",
+   "modality_id": 5,
+   "kind": "frame_patch",
+   "code": 12,
+   "position": 76
+  },
+  {
+   "token_id": 1292,
+   "modality": "video",
+   "modality_id": 5,
+   "kind": "frame_patch",
+   "code": 12,
+   "position": 77
+  },
+  {
+   "token_id": 1280,
+   "modality": "video",
+   "modality_id": 5,
+   "kind": "frame_patch",
+   "code": 0,
+   "position": 78
+  },
+  {
+   "token_id": 1280,
+   "modality": "video",
+   "modality_id": 5,
+   "kind": "frame_patch",
+   "code": 0,
+   "position": 79
+  },
+  {
+   "token_id": 1280,
+   "modality": "video",
+   "modality_id": 5,
+   "kind": "frame_patch",
+   "code": 0,
+   "position": 80
+  },
+  {
+   "token_id": 1292,
+   "modality": "video",
+   "modality_id": 5,
+   "kind": "frame_patch",
+   "code": 12,
+   "position": 81
+  },
+  {
+   "token_id": 1283,
+   "modality": "video",
+   "modality_id": 5,
+   "kind": "motion",
+   "code": 3,
+   "position": 82
+  }
+ ]
+}

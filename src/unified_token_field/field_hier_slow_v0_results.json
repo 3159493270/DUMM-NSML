@@ -1,0 +1,29 @@
+{
+ "note": "hierarchical action model pooled vectors -> online causal state + replay + prune; trained on curriculum 480; tested on balanced OOD 240; no slow training; not L1/paper",
+ "test_base_accuracy": 0.8541666865348816,
+ "test_fall_accuracy": 0.9541666507720947,
+ "test_combined_event_accuracy": 0.8125,
+ "n_train_fields": 480,
+ "n_ood": 240,
+ "state_dict_keys": [
+  "fast",
+  "m2",
+  "mean",
+  "n",
+  "slow"
+ ],
+ "fast_norm": 0.9366211295127869,
+ "slow_norm": 0.8134391903877258,
+ "slow_effective_rank": 7.956535816192627,
+ "slow_stable_rank": 1.0267510414123535,
+ "slow_top5": [
+  0.8027727603912354,
+  0.07768142968416214,
+  0.06050930544734001,
+  0.05029420182108879,
+  0.02870042808353901
+ ],
+ "pruned_slow_entries": 1628,
+ "slow_sparsity": 0.3974609375,
+ "state_dict_roundtrip_exact": true
+}

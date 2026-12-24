@@ -1,0 +1,1426 @@
+{
+ "schema": "unified-token-field-v0",
+ "single_field": true,
+ "page_table": false,
+ "vocab_size": 1792,
+ "stride": 256,
+ "modalities": [
+  "text",
+  "math",
+  "image",
+  "graphic",
+  "audio",
+  "video",
+  "xiangyuan"
+ ],
+ "tokens": [
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 0
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 1
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 2
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 3
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 4
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 5
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 6
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 7
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 8
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 9
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 10
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 11
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 12
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 13
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 14
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 15
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 16
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 17
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 18
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 19
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 20
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 21
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 22
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 23
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 24
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 25
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 26
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 27
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 28
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 29
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 30
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 31
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 32
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 33
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 34
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 35
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 36
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 37
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 38
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 39
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 40
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 41
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 42
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 43
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 44
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 45
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 46
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 47
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 48
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 49
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 50
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 51
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 52
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 53
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 54
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 55
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 56
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 57
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 58
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 59
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 60
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 61
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 62
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 63
+  },
+  {
+   "token_id": 513,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 1,
+   "position": 64
+  },
+  {
+   "token_id": 527,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 15,
+   "position": 65
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 66
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 67
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 68
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 69
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 70
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 71
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 72
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 73
+  },
+  {
+   "token_id": 527,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 15,
+   "position": 74
+  },
+  {
+   "token_id": 522,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 10,
+   "position": 75
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 76
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 77
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 78
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 79
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 80
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 81
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 82
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 83
+  },
+  {
+   "token_id": 513,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 1,
+   "position": 84
+  },
+  {
+   "token_id": 513,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 1,
+   "position": 85
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 86
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 87
+  },
+  {
+   "token_id": 513,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 1,
+   "position": 88
+  },
+  {
+   "token_id": 513,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 1,
+   "position": 89
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 90
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 91
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 92
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 93
+  },
+  {
+   "token_id": 522,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 10,
+   "position": 94
+  },
+  {
+   "token_id": 522,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 10,
+   "position": 95
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 96
+  },
+  {
+   "token_id": 512,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 0,
+   "position": 97
+  },
+  {
+   "token_id": 522,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 10,
+   "position": 98
+  },
+  {
+   "token_id": 522,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 10,
+   "position": 99
+  },
+  {
+   "token_id": 527,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 15,
+   "position": 100
+  },
+  {
+   "token_id": 527,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 15,
+   "position": 101
+  },
+  {
+   "token_id": 527,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 15,
+   "position": 102
+  },
+  {
+   "token_id": 527,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 15,
+   "position": 103
+  },
+  {
+   "token_id": 527,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 15,
+   "position": 104
+  },
+  {
+   "token_id": 527,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 15,
+   "position": 105
+  },
+  {
+   "token_id": 527,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 15,
+   "position": 106
+  },
+  {
+   "token_id": 527,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 15,
+   "position": 107
+  },
+  {
+   "token_id": 527,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 15,
+   "position": 108
+  },
+  {
+   "token_id": 527,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 15,
+   "position": 109
+  },
+  {
+   "token_id": 527,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 15,
+   "position": 110
+  },
+  {
+   "token_id": 527,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 15,
+   "position": 111
+  },
+  {
+   "token_id": 527,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 15,
+   "position": 112
+  },
+  {
+   "token_id": 527,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 15,
+   "position": 113
+  },
+  {
+   "token_id": 527,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 15,
+   "position": 114
+  },
+  {
+   "token_id": 527,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 15,
+   "position": 115
+  },
+  {
+   "token_id": 527,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 15,
+   "position": 116
+  },
+  {
+   "token_id": 527,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 15,
+   "position": 117
+  },
+  {
+   "token_id": 527,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 15,
+   "position": 118
+  },
+  {
+   "token_id": 527,
+   "modality": "image",
+   "modality_id": 2,
+   "kind": "vq_patch",
+   "code": 15,
+   "position": 119
+  },
+  {
+   "token_id": 1771,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 235,
+   "position": 120
+  },
+  {
+   "token_id": 1773,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 237,
+   "position": 121
+  },
+  {
+   "token_id": 1775,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 239,
+   "position": 122
+  },
+  {
+   "token_id": 1780,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 244,
+   "position": 123
+  },
+  {
+   "token_id": 1777,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 241,
+   "position": 124
+  },
+  {
+   "token_id": 1787,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 251,
+   "position": 125
+  },
+  {
+   "token_id": 1772,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 236,
+   "position": 126
+  },
+  {
+   "token_id": 1771,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 235,
+   "position": 127
+  },
+  {
+   "token_id": 1773,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 237,
+   "position": 128
+  },
+  {
+   "token_id": 1775,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 239,
+   "position": 129
+  },
+  {
+   "token_id": 1782,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 246,
+   "position": 130
+  },
+  {
+   "token_id": 1777,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 241,
+   "position": 131
+  },
+  {
+   "token_id": 1785,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 249,
+   "position": 132
+  },
+  {
+   "token_id": 1772,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 236,
+   "position": 133
+  },
+  {
+   "token_id": 1771,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 235,
+   "position": 134
+  },
+  {
+   "token_id": 1773,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 237,
+   "position": 135
+  },
+  {
+   "token_id": 1775,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 239,
+   "position": 136
+  },
+  {
+   "token_id": 1781,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 245,
+   "position": 137
+  },
+  {
+   "token_id": 1776,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 240,
+   "position": 138
+  },
+  {
+   "token_id": 1783,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 247,
+   "position": 139
+  },
+  {
+   "token_id": 1777,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 241,
+   "position": 140
+  },
+  {
+   "token_id": 1786,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 250,
+   "position": 141
+  },
+  {
+   "token_id": 1772,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 236,
+   "position": 142
+  },
+  {
+   "token_id": 1771,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 235,
+   "position": 143
+  },
+  {
+   "token_id": 1773,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 237,
+   "position": 144
+  },
+  {
+   "token_id": 1775,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 239,
+   "position": 145
+  },
+  {
+   "token_id": 1781,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 245,
+   "position": 146
+  },
+  {
+   "token_id": 1776,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 240,
+   "position": 147
+  },
+  {
+   "token_id": 1784,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 248,
+   "position": 148
+  },
+  {
+   "token_id": 1777,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 241,
+   "position": 149
+  },
+  {
+   "token_id": 1784,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 248,
+   "position": 150
+  },
+  {
+   "token_id": 1772,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 236,
+   "position": 151
+  },
+  {
+   "token_id": 1771,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 235,
+   "position": 152
+  },
+  {
+   "token_id": 1774,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 238,
+   "position": 153
+  },
+  {
+   "token_id": 1780,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 244,
+   "position": 154
+  },
+  {
+   "token_id": 1777,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 241,
+   "position": 155
+  },
+  {
+   "token_id": 1778,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 242,
+   "position": 156
+  },
+  {
+   "token_id": 1772,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 236,
+   "position": 157
+  },
+  {
+   "token_id": 1771,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 235,
+   "position": 158
+  },
+  {
+   "token_id": 1774,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 238,
+   "position": 159
+  },
+  {
+   "token_id": 1790,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 254,
+   "position": 160
+  },
+  {
+   "token_id": 1777,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 241,
+   "position": 161
+  },
+  {
+   "token_id": 1779,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 243,
+   "position": 162
+  },
+  {
+   "token_id": 1772,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 236,
+   "position": 163
+  },
+  {
+   "token_id": 1771,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 235,
+   "position": 164
+  },
+  {
+   "token_id": 1774,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 238,
+   "position": 165
+  },
+  {
+   "token_id": 1789,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 253,
+   "position": 166
+  },
+  {
+   "token_id": 1777,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 241,
+   "position": 167
+  },
+  {
+   "token_id": 1779,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 243,
+   "position": 168
+  },
+  {
+   "token_id": 1772,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 236,
+   "position": 169
+  },
+  {
+   "token_id": 1771,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 235,
+   "position": 170
+  },
+  {
+   "token_id": 1774,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 238,
+   "position": 171
+  },
+  {
+   "token_id": 1788,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 252,
+   "position": 172
+  },
+  {
+   "token_id": 1777,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 241,
+   "position": 173
+  },
+  {
+   "token_id": 1778,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 242,
+   "position": 174
+  },
+  {
+   "token_id": 1772,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "candidate_symbol",
+   "code": 236,
+   "position": 175
+  }
+ ]
+}

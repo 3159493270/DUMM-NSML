@@ -1,0 +1,319 @@
+{
+ "note": "L0 sandbox smoke only; random policy; no model/training; no labels in obs",
+ "envs": {
+  "self_action": {
+   "obs_shape": [
+    48,
+    40,
+    3
+   ],
+   "actions": [
+    "up",
+    "down",
+    "left",
+    "right"
+   ],
+   "random_effect_rate_mean": 0.8162,
+   "rows": [
+    {
+     "steps": 40,
+     "self_effect_rate": 0.775,
+     "obs_shape": [
+      48,
+      40,
+      3
+     ]
+    },
+    {
+     "steps": 40,
+     "self_effect_rate": 0.75,
+     "obs_shape": [
+      48,
+      40,
+      3
+     ]
+    },
+    {
+     "steps": 40,
+     "self_effect_rate": 0.675,
+     "obs_shape": [
+      48,
+      40,
+      3
+     ]
+    },
+    {
+     "steps": 40,
+     "self_effect_rate": 0.775,
+     "obs_shape": [
+      48,
+      40,
+      3
+     ]
+    },
+    {
+     "steps": 40,
+     "self_effect_rate": 0.8,
+     "obs_shape": [
+      48,
+      40,
+      3
+     ]
+    },
+    {
+     "steps": 40,
+     "self_effect_rate": 0.925,
+     "obs_shape": [
+      48,
+      40,
+      3
+     ]
+    },
+    {
+     "steps": 40,
+     "self_effect_rate": 0.7,
+     "obs_shape": [
+      48,
+      40,
+      3
+     ]
+    },
+    {
+     "steps": 40,
+     "self_effect_rate": 0.8,
+     "obs_shape": [
+      48,
+      40,
+      3
+     ]
+    },
+    {
+     "steps": 40,
+     "self_effect_rate": 0.95,
+     "obs_shape": [
+      48,
+      40,
+      3
+     ]
+    },
+    {
+     "steps": 40,
+     "self_effect_rate": 0.75,
+     "obs_shape": [
+      48,
+      40,
+      3
+     ]
+    },
+    {
+     "steps": 40,
+     "self_effect_rate": 0.75,
+     "obs_shape": [
+      48,
+      40,
+      3
+     ]
+    },
+    {
+     "steps": 40,
+     "self_effect_rate": 0.95,
+     "obs_shape": [
+      48,
+      40,
+      3
+     ]
+    },
+    {
+     "steps": 40,
+     "self_effect_rate": 0.9,
+     "obs_shape": [
+      48,
+      40,
+      3
+     ]
+    },
+    {
+     "steps": 40,
+     "self_effect_rate": 0.85,
+     "obs_shape": [
+      48,
+      40,
+      3
+     ]
+    },
+    {
+     "steps": 40,
+     "self_effect_rate": 0.9,
+     "obs_shape": [
+      48,
+      40,
+      3
+     ]
+    },
+    {
+     "steps": 40,
+     "self_effect_rate": 0.75,
+     "obs_shape": [
+      48,
+      40,
+      3
+     ]
+    },
+    {
+     "steps": 40,
+     "self_effect_rate": 0.85,
+     "obs_shape": [
+      48,
+      40,
+      3
+     ]
+    },
+    {
+     "steps": 40,
+     "self_effect_rate": 0.95,
+     "obs_shape": [
+      48,
+      40,
+      3
+     ]
+    },
+    {
+     "steps": 40,
+     "self_effect_rate": 0.775,
+     "obs_shape": [
+      48,
+      40,
+      3
+     ]
+    },
+    {
+     "steps": 40,
+     "self_effect_rate": 0.75,
+     "obs_shape": [
+      48,
+      40,
+      3
+     ]
+    }
+   ]
+  },
+  "object_permanence": {
+   "obs_shape": [
+    48,
+    40,
+    3
+   ],
+   "actions": [
+    "up",
+    "down",
+    "left",
+    "right",
+    "pick"
+   ],
+   "episodes_seen_hidden": 9,
+   "random_policy_success": 0,
+   "rows": [
+    {
+     "steps": 3,
+     "seen_hidden": false,
+     "success": false
+    },
+    {
+     "steps": 2,
+     "seen_hidden": false,
+     "success": false
+    },
+    {
+     "steps": 9,
+     "seen_hidden": true,
+     "success": false
+    },
+    {
+     "steps": 6,
+     "seen_hidden": true,
+     "success": false
+    },
+    {
+     "steps": 3,
+     "seen_hidden": false,
+     "success": false
+    },
+    {
+     "steps": 10,
+     "seen_hidden": true,
+     "success": false
+    },
+    {
+     "steps": 9,
+     "seen_hidden": true,
+     "success": false
+    },
+    {
+     "steps": 1,
+     "seen_hidden": false,
+     "success": false
+    },
+    {
+     "steps": 2,
+     "seen_hidden": false,
+     "success": false
+    },
+    {
+     "steps": 1,
+     "seen_hidden": false,
+     "success": false
+    },
+    {
+     "steps": 20,
+     "seen_hidden": true,
+     "success": false
+    },
+    {
+     "steps": 8,
+     "seen_hidden": true,
+     "success": false
+    },
+    {
+     "steps": 3,
+     "seen_hidden": false,
+     "success": false
+    },
+    {
+     "steps": 1,
+     "seen_hidden": false,
+     "success": false
+    },
+    {
+     "steps": 1,
+     "seen_hidden": false,
+     "success": false
+    },
+    {
+     "steps": 1,
+     "seen_hidden": false,
+     "success": false
+    },
+    {
+     "steps": 1,
+     "seen_hidden": false,
+     "success": false
+    },
+    {
+     "steps": 12,
+     "seen_hidden": true,
+     "success": false
+    },
+    {
+     "steps": 10,
+     "seen_hidden": true,
+     "success": false
+    },
+    {
+     "steps": 9,
+     "seen_hidden": true,
+     "success": false
+    }
+   ]
+  }
+ }
+}

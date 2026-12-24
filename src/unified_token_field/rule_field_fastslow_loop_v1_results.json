@@ -1,0 +1,25 @@
+{
+ "note": "fast/slow loop v1; 3 different real observations; same v2 field layout; random FieldModel; k-means image tokens; no training; no labels; not L1/paper",
+ "field_tokens_per_obs": 176,
+ "fields": 3,
+ "kmeans": {
+  "patch": 4,
+  "k": 16,
+  "mse": 0.00792
+ },
+ "pairwise_cosine": [
+  0.9999351501464844,
+  0.9999988079071045,
+  0.9999408721923828
+ ],
+ "online_writes": 3,
+ "replay_samples": 3,
+ "fast_norm_after_online": 3.887645721435547,
+ "slow_norm_before_replay": 0.46850430965423584,
+ "slow_norm_after_replay": 1.5379278659820557,
+ "delta_norm": 2.349717855453491,
+ "pruned_slow_entries": 1290,
+ "slow_sparsity_after_prune": 0.31494140625,
+ "field0_roundtrip": true,
+ "state_dict_roundtrip_exact": true
+}

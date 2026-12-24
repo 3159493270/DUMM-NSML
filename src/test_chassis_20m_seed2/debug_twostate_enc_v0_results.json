@@ -1,0 +1,9 @@
+{
+ "note": "two-state diagnostic only",
+ "state0_vs_state1": {
+  "pixel_mse": 0.08393,
+  "encoder_emb_mse": 0.000927,
+  "h_last_mse": 0.01695,
+  "h_norm_mean": 18.51073
+ }
+}

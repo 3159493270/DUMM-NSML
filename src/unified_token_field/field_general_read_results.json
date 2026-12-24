@@ -1,0 +1,84 @@
+{
+ "prereg": "field_general_read_preregistration.md",
+ "seeds": [
+  20261321,
+  20261322,
+  20261323
+ ],
+ "train_n_pairs": 4,
+ "eval_n_pairs": [
+  2,
+  4,
+  6
+ ],
+ "steps": 800,
+ "batch": 32,
+ "eval_n": 200,
+ "random_baseline": 0.0625,
+ "criterion": "N=4 read/write mean >= .80, every seed >= .70; N=2,N=6 mean >= .60",
+ "v5_preserved": "field_multimodal_v5_results.json",
+ "runs": [
+  {
+   "seed": 20261321,
+   "params": 370944,
+   "train_loss_first": 14.9156,
+   "train_loss_last": 0.0013,
+   "read_acc_n2": 1.0,
+   "write_acc_n2": 1.0,
+   "conf_n2": 0.99937,
+   "read_acc_n4": 1.0,
+   "write_acc_n4": 1.0,
+   "conf_n4": 0.99936,
+   "read_acc_n6": 1.0,
+   "write_acc_n6": 1.0,
+   "conf_n6": 0.99936
+  },
+  {
+   "seed": 20261322,
+   "params": 370944,
+   "train_loss_first": 15.1036,
+   "train_loss_last": 0.0013,
+   "read_acc_n2": 1.0,
+   "write_acc_n2": 1.0,
+   "conf_n2": 0.99937,
+   "read_acc_n4": 1.0,
+   "write_acc_n4": 1.0,
+   "conf_n4": 0.99933,
+   "read_acc_n6": 1.0,
+   "write_acc_n6": 1.0,
+   "conf_n6": 0.99934
+  },
+  {
+   "seed": 20261323,
+   "params": 370944,
+   "train_loss_first": 15.0215,
+   "train_loss_last": 0.0016,
+   "read_acc_n2": 1.0,
+   "write_acc_n2": 1.0,
+   "conf_n2": 0.99932,
+   "read_acc_n4": 1.0,
+   "write_acc_n4": 1.0,
+   "conf_n4": 0.99925,
+   "read_acc_n6": 1.0,
+   "write_acc_n6": 1.0,
+   "conf_n6": 0.99924
+  }
+ ],
+ "writeback": {
+  "episodes_tested": 40,
+  "written": 40,
+  "next_turn_correct": 40,
+  "next_turn_acc": 1.0,
+  "threshold": 0.9,
+  "field_saved": "field_general_field.json"
+ },
+ "mean_read_n2": 1.0,
+ "mean_write_n2": 1.0,
+ "mean_read_n4": 1.0,
+ "mean_write_n4": 1.0,
+ "mean_read_n6": 1.0,
+ "mean_write_n6": 1.0,
+ "passed": true,
+ "elapsed_s": 18.6,
+ "note": "General masked read (keys=image/graphic/video modality; values=audio next position; query=last); trained N=4 only, evaluated N=2/4/6; synthetic codebooks/commands; toy only; no page table/captions/teacher; no release."
+}

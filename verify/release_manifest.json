@@ -1,0 +1,67 @@
+{
+  "schema": "dumm-nsml-release-manifest-v1",
+  "frozen": "2026-12-24",
+  "doi": "10.5281/zenodo.25595729",
+  "files": [
+    {
+      "path": "paper/DUMM-preprint-v1-20261224.pdf",
+      "bytes": 2590951,
+      "sha256": "0fdd97b4beb1adc88bd3bd6880a1ce255b46c4f05d91182f1a51c72a69ea233b"
+    },
+    {
+      "path": "paper/DUMM-preprint-v1-20261224.md",
+      "bytes": 224533,
+      "sha256": "15ed8a4409617cc0f358677bdecf5aeef3412a92d9135c34c1f1d8ee128fc119"
+    },
+    {
+      "path": "src/unified_token_field/field.py",
+      "bytes": 3935,
+      "sha256": "560e6e820f4a3270975015880c57252c877fe1e1bdff92f0663dcca856faf45b"
+    },
+    {
+      "path": "src/unified_token_field/field_model.py",
+      "bytes": 979,
+      "sha256": "3831c9f32237e2ba4c9a8e32eaeb06604e038752729dca668a8c7914c5d0393d"
+    },
+    {
+      "path": "src/atoms/math_atoms.jsonl",
+      "bytes": 27930,
+      "sha256": "ecf6356c36c6ab9adc45031618d198187e20dfa0f089bebea18e28096499c640"
+    },
+    {
+      "path": "src/atoms/math_atoms_ext.jsonl",
+      "bytes": 13862,
+      "sha256": "eb5495a556d07fa1e6a1d72f249b56a500bb818eee48a8bd88227e27b7c58e3d"
+    },
+    {
+      "path": "src/atoms/math_atoms_ext2.jsonl",
+      "bytes": 10298,
+      "sha256": "4d09bbe0b313acef10a3331febc45f24f800771c2627c4ae11d2087ef4172e44"
+    },
+    {
+      "path": "src/atoms/math_atoms_ext3.jsonl",
+      "bytes": 4488,
+      "sha256": "58bee8dfe0a5cd302602104d58f4ec75a51f0af45f8ed3b9d8ec5751bf040344"
+    },
+    {
+      "path": "src/atoms/language_atoms.jsonl",
+      "bytes": 13915,
+      "sha256": "e9186037eb6d00c7df756b29cf1af5e83282e9d5a16ecd0138956e10ab24a185"
+    },
+    {
+      "path": "src/atoms/multimodal_atoms.jsonl",
+      "bytes": 9225,
+      "sha256": "20bd60e5692e0050766c3eb08f087cc16e0baa2b5c15a0300f8e317feb44e812"
+    },
+    {
+      "path": "src/atoms/music_atoms.jsonl",
+      "bytes": 3932,
+      "sha256": "11634e2f647e6d48075e7aa55619e09e98b5e3e4990d7808b5917655c1db8b21"
+    },
+    {
+      "path": "src/atoms/language_feed_v0/language_phonology_atoms.jsonl",
+      "bytes": 22236,
+      "sha256": "c7a8db519f6005655b1045df6f0b3b50d0073c85bc42ba4b3255a340d2833ac1"
+    }
+  ]
+}

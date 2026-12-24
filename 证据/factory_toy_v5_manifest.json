@@ -1,0 +1,15 @@
+{
+ "model": "DUMM-toy-v5-factory",
+ "assistant": "none",
+ "teacher": "none",
+ "external_nsml": false,
+ "rag": false,
+ "nsml_initial": "empty (nsml_count=0, nsml_pages all -1)",
+ "files": [
+  "seed_20262901.pt",
+  "seed_20262902.pt",
+  "seed_20262903.pt",
+  "factory_manifest.json"
+ ],
+ "note": "toy factory artifact; 386,977+arc; NOT 6.8M/full T3/T4/T5/release; no Qwen/assistant/teacher"
+}

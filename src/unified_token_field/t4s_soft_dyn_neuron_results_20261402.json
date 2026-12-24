@@ -1,0 +1,59 @@
+{
+ "note": "T4s exploratory: T4h hard prune -> soft gate (no structure deletion), 1 seed; not full T4/paper evidence; no release",
+ "gate_factor": 0.25,
+ "video_cards_sha256": "c8b7021e36178657fceb6c861a35f2cda27835db8ba46fb1842d726ea3b41332",
+ "run": {
+  "seed": 20261402,
+  "t2_seed": 20261412,
+  "acc": {
+   "A": 0.5,
+   "B": 0.4,
+   "C": 0.95,
+   "D": 1.0
+  },
+  "gate_min": 2.3283064365386963e-10,
+  "gate_mean": 0.9375,
+  "bank_size": 52,
+  "grow_events": 20,
+  "prune_events": 19,
+  "soft_prune_events": 19,
+  "state_has_soft_dyn": true,
+  "params": 366749
+ },
+ "alive_subset": {
+  "0.5": {
+   "alive_units": 48,
+   "acc": {
+    "A": 0.5,
+    "B": 0.4,
+    "C": 0.95,
+    "D": 1.0
+   }
+  },
+  "0.9": {
+   "alive_units": 48,
+   "acc": {
+    "A": 0.5,
+    "B": 0.4,
+    "C": 0.95,
+    "D": 1.0
+   }
+  },
+  "0.99": {
+   "alive_units": 48,
+   "acc": {
+    "A": 0.5,
+    "B": 0.4,
+    "C": 0.95,
+    "D": 1.0
+   }
+  }
+ },
+ "t4h_same_seed_acc": {
+  "A": 0.5,
+  "B": 0.4,
+  "C": 0.95,
+  "D": 1.0
+ },
+ "elapsed_s": 160.7
+}

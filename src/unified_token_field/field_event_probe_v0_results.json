@@ -1,0 +1,29 @@
+{
+ "note": "event readout probe; events are world feedback; no manual labels; contrastive encoder frozen; no slow loop; not L1/paper",
+ "event_counts": {
+  "blocked": 30,
+  "blocked_heavy": 30,
+  "moved": 30,
+  "moved+fall": 60,
+  "no_block": 30,
+  "pushed": 30,
+  "pushed+fall": 30
+ },
+ "results": {
+  "action_only": {
+   "name": "action_only",
+   "din": 5,
+   "test_accuracy": 0.22499999403953552
+  },
+  "image_only": {
+   "name": "image_only",
+   "din": 64,
+   "test_accuracy": 0.949999988079071
+  },
+  "both": {
+   "name": "both",
+   "din": 69,
+   "test_accuracy": 1.0
+  }
+ }
+}

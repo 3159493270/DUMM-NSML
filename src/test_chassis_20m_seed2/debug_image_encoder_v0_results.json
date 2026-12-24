@@ -1,0 +1,8 @@
+{
+ "note": "image encoder diagnostic only; 20 random states",
+ "embedding_var": 0.005545,
+ "pairwise_mse_mean": 0.000309,
+ "pairwise_mse_min": 0.0,
+ "pairwise_mse_max": 0.00095,
+ "out_norm_mean": 28.44157
+}

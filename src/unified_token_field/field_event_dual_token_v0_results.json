@@ -1,0 +1,28 @@
+{
+ "note": "dual-branch gray/RGB k-means tokens in one field; hierarchical action readout; balanced curriculum 480 / balanced 3-5 OOD 240; no slow loop; not L1/paper",
+ "field_tokens": 297,
+ "kmeans": {
+  "gray_k": 16,
+  "rgb_k": 16,
+  "gray_mse": 0.00959,
+  "rgb_mse": 0.01116
+ },
+ "test_base_accuracy": 0.7708333134651184,
+ "test_fall_accuracy": 1.0,
+ "test_combined_event_accuracy": 0.7708333333333334,
+ "per_event_recall": {
+  "moved": 0.5416666666666666,
+  "blocked": 1.0,
+  "blocked_heavy": 0.9166666666666666,
+  "pushed": 0.5833333333333334,
+  "no_block": 0.7916666666666666,
+  "moved+fall": 0.5416666666666666,
+  "blocked+fall": 1.0,
+  "blocked_heavy+fall": 0.7916666666666666,
+  "pushed+fall": 0.75,
+  "no_block+fall": 0.7916666666666666
+ },
+ "train_n": 480,
+ "test_n": 240,
+ "model_params": 257131
+}

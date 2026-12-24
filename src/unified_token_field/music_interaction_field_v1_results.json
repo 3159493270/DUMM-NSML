@@ -1,0 +1,43 @@
+{
+ "note": "music interaction field v1: raw 8 kHz sine waveform (float32, no tokenization/quantization), actions, world feedback, snapshot/restore, counterfactual replay; FIELD ONLY, not trained/相元",
+ "sample_rate_hz": 8000,
+ "n_samples": 2000,
+ "waveform_dtype": "float32",
+ "actions": [
+  "octave_up",
+  "octave_down",
+  "detune",
+  "transpose_up",
+  "beat_on",
+  "beat_off"
+ ],
+ "checks": {
+  "raw_waveform_8khz": true,
+  "octave_event": true,
+  "detune_event": true,
+  "transpose_event": true,
+  "beat_event": true,
+  "counterfactual_differs": true,
+  "snapshot_restore_exact": true
+ },
+ "evidence": {
+  "hz_base": 220.0,
+  "hz_octave_up": 440.001,
+  "hz_octave_down": 110.0,
+  "hz_detuned_20c": 222.556,
+  "hz_transposed_1st": 233.082,
+  "beat_env_std_off": 0.0,
+  "beat_env_std_on": 0.087135,
+  "counterfactual_hz_a": 440.001,
+  "counterfactual_hz_b": 222.556,
+  "events": {
+   "octave_up": "octave_up",
+   "octave_down": "octave_down",
+   "detune": "detuned",
+   "transpose_up": "transposed",
+   "beat_on": "beat_on",
+   "beat_off": "beat_off"
+  }
+ },
+ "all_checks": true
+}

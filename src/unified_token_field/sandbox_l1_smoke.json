@@ -1,0 +1,198 @@
+{
+ "note": "L1 sandbox smoke only; random policy; no model/training; no labels in obs",
+ "envs": {
+  "color": {
+   "obs_shape": [
+    48,
+    40,
+    3
+   ],
+   "actions": [
+    "up",
+    "down",
+    "left",
+    "right",
+    "pick"
+   ],
+   "random_policy_success": 3,
+   "rows": [
+    {
+     "steps": 6,
+     "success": false
+    },
+    {
+     "steps": 6,
+     "success": false
+    },
+    {
+     "steps": 1,
+     "success": false
+    },
+    {
+     "steps": 3,
+     "success": false
+    },
+    {
+     "steps": 5,
+     "success": false
+    },
+    {
+     "steps": 4,
+     "success": false
+    },
+    {
+     "steps": 4,
+     "success": false
+    },
+    {
+     "steps": 1,
+     "success": false
+    },
+    {
+     "steps": 6,
+     "success": false
+    },
+    {
+     "steps": 15,
+     "success": false
+    },
+    {
+     "steps": 5,
+     "success": false
+    },
+    {
+     "steps": 5,
+     "success": true
+    },
+    {
+     "steps": 8,
+     "success": true
+    },
+    {
+     "steps": 5,
+     "success": false
+    },
+    {
+     "steps": 1,
+     "success": false
+    },
+    {
+     "steps": 18,
+     "success": false
+    },
+    {
+     "steps": 1,
+     "success": false
+    },
+    {
+     "steps": 2,
+     "success": false
+    },
+    {
+     "steps": 9,
+     "success": true
+    },
+    {
+     "steps": 1,
+     "success": false
+    }
+   ]
+  },
+  "position": {
+   "obs_shape": [
+    48,
+    40,
+    3
+   ],
+   "actions": [
+    "up",
+    "down",
+    "left",
+    "right"
+   ],
+   "random_policy_success": 12,
+   "rows": [
+    {
+     "steps": 40,
+     "success": false
+    },
+    {
+     "steps": 34,
+     "success": true
+    },
+    {
+     "steps": 40,
+     "success": false
+    },
+    {
+     "steps": 6,
+     "success": true
+    },
+    {
+     "steps": 34,
+     "success": true
+    },
+    {
+     "steps": 13,
+     "success": true
+    },
+    {
+     "steps": 16,
+     "success": true
+    },
+    {
+     "steps": 4,
+     "success": true
+    },
+    {
+     "steps": 40,
+     "success": false
+    },
+    {
+     "steps": 37,
+     "success": true
+    },
+    {
+     "steps": 40,
+     "success": false
+    },
+    {
+     "steps": 40,
+     "success": false
+    },
+    {
+     "steps": 2,
+     "success": true
+    },
+    {
+     "steps": 23,
+     "success": true
+    },
+    {
+     "steps": 27,
+     "success": true
+    },
+    {
+     "steps": 40,
+     "success": false
+    },
+    {
+     "steps": 40,
+     "success": false
+    },
+    {
+     "steps": 40,
+     "success": false
+    },
+    {
+     "steps": 8,
+     "success": true
+    },
+    {
+     "steps": 18,
+     "success": true
+    }
+   ]
+  }
+ }
+}

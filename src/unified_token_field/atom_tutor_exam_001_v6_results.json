@@ -1,0 +1,117 @@
+{
+ "diagnostic": true,
+ "formal_exam": false,
+ "student": "atom_l1_unified_student_v6 seed 20262871",
+ "student_is_unified_field_backbone": false,
+ "student_passed_l1_preregistration": false,
+ "exam": "atom_tutor_lesson_001.md",
+ "max_administered": 12,
+ "score": 11,
+ "q12": "not administered; max total exam was 16, this run only covers 12",
+ "rows": [
+  {
+   "q": "1A",
+   "raw_kind": "sklearn 8x8 digit 4 (diagnostic, not ASCII sketch)",
+   "answer": 4,
+   "pred": 4,
+   "correct": true
+  },
+  {
+   "q": "1B",
+   "raw_kind": "operator + in holdout font Consolas",
+   "answer": 0,
+   "pred": 0,
+   "correct": true
+  },
+  {
+   "q": "2",
+   "raw_kind": "grapheme 日 in holdout font deng",
+   "answer": 10,
+   "pred": 10,
+   "correct": true,
+   "answer_text": "日"
+  },
+  {
+   "q": "3",
+   "raw_kind": "grapheme 人 in holdout font deng",
+   "answer": 7,
+   "pred": 7,
+   "correct": true,
+   "answer_text": "r"
+  },
+  {
+   "q": "4",
+   "raw_kind": "grapheme 天 in holdout font deng",
+   "answer": 6,
+   "pred": 6,
+   "correct": true,
+   "answer_text": "ian"
+  },
+  {
+   "q": "5",
+   "raw_kind": "grapheme 水 in holdout font deng",
+   "answer": 2,
+   "pred": 2,
+   "correct": true,
+   "answer_text": "3"
+  },
+  {
+   "q": "6",
+   "raw_kind": "new-seed synthetic point (diagnostic, not ASCII sketch)",
+   "answer": 0,
+   "pred": 0,
+   "correct": true,
+   "answer_text": "point"
+  },
+  {
+   "q": "7",
+   "raw_kind": "new-seed synthetic line (diagnostic, not ASCII sketch)",
+   "answer": 1,
+   "pred": 1,
+   "correct": true,
+   "answer_text": "line"
+  },
+  {
+   "q": "8",
+   "raw_kind": "new-seed synthetic curve (diagnostic, not ASCII sketch)",
+   "answer": 2,
+   "pred": 0,
+   "correct": false,
+   "answer_text": "curve"
+  },
+  {
+   "q": "9",
+   "raw_kind": "new-seed synthetic fill (diagnostic, not ASCII sketch)",
+   "answer": 3,
+   "pred": 3,
+   "correct": true,
+   "answer_text": "fill"
+  },
+  {
+   "q": "10",
+   "raw_kind": "new-seed synthetic layer (diagnostic, not ASCII sketch)",
+   "answer": 4,
+   "pred": 4,
+   "correct": true,
+   "answer_text": "layer"
+  },
+  {
+   "q": "11",
+   "raw_kind": "new-seed synthetic transform (diagnostic, not ASCII sketch)",
+   "answer": 5,
+   "pred": 5,
+   "correct": true,
+   "answer_text": "transform"
+  },
+  {
+   "q": "12A-D",
+   "raw_kind": "textual judgment",
+   "answer": null,
+   "pred": null,
+   "correct": null,
+   "note": "not answered by this visual student"
+  }
+ ],
+ "elapsed_s": 0.4,
+ "note": "Diagnostic only, not formal exam, not unified-field student, exam items are rendered equivalents; exam not used for training; no release."
+}

@@ -1,0 +1,39 @@
+{
+ "prototype": "unified_field_loop_v0 + fast/slow dynamic synapses",
+ "status": "mechanism smoke only; random init; NOT trained; NOT capability; no truth gate",
+ "single_field": true,
+ "page_table": false,
+ "nsml_pages": false,
+ "fast0_norm": 0.0,
+ "slow0_norm": 0.0,
+ "fast_after_update_norm": 0.075622,
+ "slow_after_fast_norm": 0.0,
+ "slow_after_replay_norm": 0.087492,
+ "fast_after_slow_norm": 0.075622,
+ "fast_second_update_norm": 0.152044,
+ "fast_changed": true,
+ "slow_unchanged_by_fast": true,
+ "fast_unchanged_by_slow": true,
+ "slow_changed_by_replay": true,
+ "base_params_unchanged": true,
+ "read_diff_norm": 0.060502,
+ "read_attn_sum": 1.0,
+ "commit": {
+  "written": true,
+  "token_id": 1169,
+  "gate": 0.631160318851471,
+  "confidence": 0.001446759095415473,
+  "threshold": 0.0,
+  "field_len": 202
+ },
+ "field_len_after": 202,
+ "reload_exact": true,
+ "state_dict_has_dynamic_state": [
+  "fast",
+  "slow",
+  "state.field_len",
+  "state.modality_ids",
+  "state.token_ids"
+ ],
+ "note": "Fast online update changes only fast; slow replay changes only slow; base model params unchanged; state in state_dict; random smoke, not training, no page table, no release."
+}

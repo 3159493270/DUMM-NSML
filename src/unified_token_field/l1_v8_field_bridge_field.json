@@ -1,0 +1,114 @@
+{
+ "schema": "unified-token-field-v0",
+ "single_field": true,
+ "page_table": false,
+ "vocab_size": 1792,
+ "stride": 256,
+ "modalities": [
+  "text",
+  "math",
+  "image",
+  "graphic",
+  "audio",
+  "video",
+  "xiangyuan"
+ ],
+ "tokens": [
+  {
+   "token_id": 1540,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "l1.digit",
+   "code": 4,
+   "position": 0
+  },
+  {
+   "token_id": 1546,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "l1.operator",
+   "code": 10,
+   "position": 1
+  },
+  {
+   "token_id": 1561,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "l1.grapheme",
+   "code": 25,
+   "position": 2
+  },
+  {
+   "token_id": 1578,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "l1.initial",
+   "code": 42,
+   "position": 3
+  },
+  {
+   "token_id": 1590,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "l1.final",
+   "code": 54,
+   "position": 4
+  },
+  {
+   "token_id": 1600,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "l1.tone",
+   "code": 64,
+   "position": 5
+  },
+  {
+   "token_id": 1602,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "l1.graphic",
+   "code": 66,
+   "position": 6
+  },
+  {
+   "token_id": 1603,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "l1.graphic",
+   "code": 67,
+   "position": 7
+  },
+  {
+   "token_id": 1604,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "l1.graphic",
+   "code": 68,
+   "position": 8
+  },
+  {
+   "token_id": 1605,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "l1.graphic",
+   "code": 69,
+   "position": 9
+  },
+  {
+   "token_id": 1606,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "l1.graphic",
+   "code": 70,
+   "position": 10
+  },
+  {
+   "token_id": 1607,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "l1.graphic",
+   "code": 71,
+   "position": 11
+  }
+ ]
+}

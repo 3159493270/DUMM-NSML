@@ -1,0 +1,20 @@
+{
+ "note": "binary pushed vs blocked on 3-5 block OOD-style scenes; no slow loop; not L1/paper",
+ "pair": [
+  "pushed",
+  "blocked"
+ ],
+ "train_n": 240,
+ "test_n": 60,
+ "test_accuracy": 1.0,
+ "confusion": [
+  [
+   30,
+   0
+  ],
+  [
+   0,
+   30
+  ]
+ ]
+}

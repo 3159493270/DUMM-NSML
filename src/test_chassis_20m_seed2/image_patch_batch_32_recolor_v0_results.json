@@ -1,0 +1,39 @@
+{
+ "note": "full-batch raw 16-patch + recolor-only action -> 20M field + MLP decoder; 32 states; not 相元",
+ "steps": 1000,
+ "train_mse": 1e-06,
+ "holdout_mse": 0.020042,
+ "holdout_current_frame_baseline_mse": 0.033971,
+ "holdout_no_action_mse": 0.020023,
+ "elapsed_s": 109.4,
+ "history": [
+  {
+   "step": 0,
+   "loss": 0.0525
+  },
+  {
+   "step": 1,
+   "loss": 0.05812
+  },
+  {
+   "step": 2,
+   "loss": 0.04796
+  },
+  {
+   "step": 200,
+   "loss": 0.00907
+  },
+  {
+   "step": 400,
+   "loss": 0.00133
+  },
+  {
+   "step": 600,
+   "loss": 0.00011
+  },
+  {
+   "step": 800,
+   "loss": 1e-05
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "prereg": "field_v18_preregistration.md",
+ "seeds": [
+  20262301,
+  20262302,
+  20262303
+ ],
+ "train_pairs": 80,
+ "holdout_pairs": 20,
+ "split": "fixed random seed 20262400",
+ "random_baseline": 0.1,
+ "steps": 3000,
+ "batch": 32,
+ "backbone": "FieldOperandMLP (operand positions 0,2)",
+ "criterion": "holdout acc mean >= .80 and every seed >= .70; no NaN",
+ "v17_preserved": "field_v17_results.json",
+ "runs": [
+  {
+   "seed": 20262301,
+   "nan": false,
+   "params": 823424,
+   "train_acc": 1.0,
+   "holdout_acc": 0.0,
+   "train_loss_first": 7.5492,
+   "train_loss_last": 0.0
+  },
+  {
+   "seed": 20262302,
+   "nan": false,
+   "params": 823424,
+   "train_acc": 1.0,
+   "holdout_acc": 0.0,
+   "train_loss_first": 7.5219,
+   "train_loss_last": 0.0
+  },
+  {
+   "seed": 20262303,
+   "nan": false,
+   "params": 823424,
+   "train_acc": 1.0,
+   "holdout_acc": 0.0,
+   "train_loss_first": 7.4782,
+   "train_loss_last": 0.0
+  }
+ ],
+ "passed": false,
+ "mean_holdout": 0.0,
+ "mean_train": 1.0,
+ "elapsed_s": 26.7,
+ "note": "v18 operand-position MLP for math-atom addition mod 10; toy only; not full math/T2-T5/capability; no release."
+}

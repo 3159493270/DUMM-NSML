@@ -1,0 +1,17 @@
+{
+ "note": "instance retrieval under frozen online white; query = augmented view of same field; no training; no labels; 40 keys/queries; not L1/paper",
+ "n_keys": 40,
+ "n_queries": 40,
+ "raw_top1": 0.4000000059604645,
+ "frozen_white_top1": 0.32499998807907104,
+ "raw_query_keys_mean_cos": 0.34066930413246155,
+ "frozen_white_query_keys_mean_cos": 0.11400865763425827,
+ "state_dict_keys": [
+  "fast",
+  "m2",
+  "mean",
+  "n",
+  "slow"
+ ],
+ "n": 40.0
+}

@@ -1,0 +1,23 @@
+{
+ "note": "new-seed event readout + online slow state from attention pools; model pretrained; no new training; no slow replay; not L1/paper",
+ "n_scenes": 240,
+ "field_tokens": 177,
+ "new_seed_event_accuracy": 0.9416666626930237,
+ "slow_effective_rank": 21.057231903076172,
+ "slow_stable_rank": 1.5919106006622314,
+ "slow_top5": [
+  0.36634597182273865,
+  0.24160923063755035,
+  0.06508275866508484,
+  0.056218355894088745,
+  0.052109189331531525
+ ],
+ "state_dict_keys": [
+  "fast",
+  "m2",
+  "mean",
+  "n",
+  "slow"
+ ],
+ "n_written": 240.0
+}

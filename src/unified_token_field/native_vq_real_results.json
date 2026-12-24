@@ -1,0 +1,45 @@
+{
+ "prototype": "unified_token_field_v0 + real-asset native k-means codebooks",
+ "status": "codebook/field smoke only; codebook source is REAL project CG/music; no caption; no training of encoder/decoder; no capability",
+ "image": {
+  "source": "6 CG images (G:/DSH RUN/ace-step/out/v15-two-volumes/cg); 4 train / 2 holdout; 128x128 grayscale; 4x4 patches",
+  "train_patches": 4096,
+  "holdout_patches": 2048,
+  "train_mse": 0.002309,
+  "holdout_mse": 0.002117
+ },
+ "audio": {
+  "source": "2 real music wavs (_preview/out); track1 train / track2 holdout; ~11k mono; 10ms frames",
+  "train_frames": 1017,
+  "holdout_frames": 982,
+  "train_mse": 0.088893,
+  "holdout_mse": 0.116854
+ },
+ "field": {
+  "total_tokens": 318,
+  "by_modality": {
+   "text": 21,
+   "math": 5,
+   "image": 144,
+   "graphic": 10,
+   "audio": 20,
+   "video": 0,
+   "xiangyuan": 118
+  },
+  "single_field": true,
+  "page_table": false,
+  "caption_tokens": 0,
+  "reload_exact": true,
+  "video_tokens": 0,
+  "note": "real image/audio codebook tokens + atoms + text/math/graphic; video not in this sample"
+ },
+ "model": {
+  "params": 188272,
+  "d": 48,
+  "random_loss": 7.48895,
+  "forward_ok": true,
+  "grads_finite": true
+ },
+ "elapsed_s": 0.8,
+ "note": "k-means codebooks on real CG patch/real music frame; no neural VQ/decoder; sample field only; not full T3/T4/T5; no release."
+}

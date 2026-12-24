@@ -1,0 +1,29 @@
+{
+ "note": "multi-head attention pooling K=4 + action heads; pooled vectors -> OnlineReplayState; balanced curriculum 480 / balanced OOD 240; no slow training; not L1/paper",
+ "K": 4,
+ "field_tokens": 177,
+ "n_train": 480,
+ "n_ood": 240,
+ "test_base_accuracy": 0.8708333373069763,
+ "test_fall_accuracy": 1.0,
+ "test_combined_event_accuracy": 0.8708333333333333,
+ "slow_effective_rank": 13.463705062866211,
+ "slow_stable_rank": 1.2723535299301147,
+ "slow_top5": [
+  0.5601857304573059,
+  0.2558392584323883,
+  0.10256622731685638,
+  0.04019417241215706,
+  0.03521037846803665
+ ],
+ "pruned": 2102,
+ "slow_sparsity": 0.51318359375,
+ "state_dict_keys": [
+  "fast",
+  "m2",
+  "mean",
+  "n",
+  "slow"
+ ],
+ "model_params": 258670
+}

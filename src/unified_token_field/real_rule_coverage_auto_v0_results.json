@@ -1,0 +1,278 @@
+{
+ "note": "coverage-driven feature-key targets v0; target keys generated from feature domains; generic random pool; hand-written perception; no labels; no model/training; not L1",
+ "target_keys": [
+  [
+   "push",
+   "none",
+   true
+  ],
+  [
+   "push",
+   "none",
+   false
+  ],
+  [
+   "push",
+   "light",
+   true
+  ],
+  [
+   "push",
+   "light",
+   false
+  ],
+  [
+   "push",
+   "heavy",
+   true
+  ],
+  [
+   "push",
+   "heavy",
+   false
+  ],
+  [
+   "fall",
+   "floor"
+  ],
+  [
+   "fall",
+   "agent"
+  ],
+  [
+   "fall",
+   "none"
+  ],
+  [
+   "removed",
+   "light"
+  ],
+  [
+   "removed",
+   "heavy"
+  ]
+ ],
+ "present": [
+  [
+   "push",
+   "none",
+   false
+  ],
+  [
+   "push",
+   "light",
+   true
+  ],
+  [
+   "push",
+   "light",
+   false
+  ],
+  [
+   "push",
+   "heavy",
+   true
+  ],
+  [
+   "push",
+   "heavy",
+   false
+  ],
+  [
+   "fall",
+   "floor"
+  ],
+  [
+   "fall",
+   "agent"
+  ],
+  [
+   "fall",
+   "none"
+  ],
+  [
+   "removed",
+   "light"
+  ],
+  [
+   "removed",
+   "heavy"
+  ]
+ ],
+ "missing": [
+  "('push', 'none', True)"
+ ],
+ "pool_size": 6000,
+ "pool_key_buckets": {
+  "('fall', 'agent')": 37,
+  "('fall', 'floor')": 185,
+  "('fall', 'none')": 666,
+  "('push', 'heavy', False)": 6,
+  "('push', 'heavy', True)": 13,
+  "('push', 'light', False)": 9,
+  "('push', 'light', True)": 2732,
+  "('push', 'none', False)": 641,
+  "('push', 'none', True)": 0,
+  "('removed', 'heavy')": 1397,
+  "('removed', 'light')": 1313
+ },
+ "train_n": 240,
+ "scheduler_counts": {
+  "('push', 'heavy', True)": 24,
+  "('fall', 'none')": 24,
+  "('removed', 'light')": 24,
+  "('push', 'light', True)": 24,
+  "('fall', 'agent')": 24,
+  "('fall', 'floor')": 24,
+  "('push', 'none', False)": 24,
+  "('push', 'heavy', False)": 24,
+  "('push', 'light', False)": 24,
+  "('removed', 'heavy')": 24
+ },
+ "test_n": 600,
+ "rules": [
+  {
+   "kind": "push",
+   "when": {
+    "front": "none"
+   },
+   "then": "no_block",
+   "support": 24
+  },
+  {
+   "kind": "push",
+   "when": {
+    "front": "heavy"
+   },
+   "then": "blocked_heavy",
+   "support": 48
+  },
+  {
+   "kind": "push",
+   "when": {
+    "front": "light",
+    "beyond_free": true
+   },
+   "then": "pushed",
+   "support": 72
+  },
+  {
+   "kind": "push",
+   "when": {
+    "front": "light",
+    "beyond_free": false
+   },
+   "then": "blocked",
+   "support": 24
+  },
+  {
+   "kind": "fall",
+   "when": {
+    "support": "none"
+   },
+   "then": true,
+   "support": 24
+  },
+  {
+   "kind": "fall",
+   "when": {
+    "support": "agent"
+   },
+   "then": false,
+   "support": 24
+  },
+  {
+   "kind": "fall",
+   "when": {
+    "support": "floor"
+   },
+   "then": false,
+   "support": 24
+  },
+  {
+   "kind": "fall",
+   "when": {
+    "support_removed_by_push": true
+   },
+   "then": true,
+   "support": 72
+  }
+ ],
+ "test": {
+  "push": {
+   "n": 325,
+   "acc": 1.0
+  },
+  "fall": {
+   "n": 465,
+   "acc": 0.994
+  },
+  "support_removed": {
+   "n": 261,
+   "acc": 1.0
+  }
+ },
+ "interventions": {
+  "heavy_push": {
+   "event": "blocked_heavy",
+   "blocks": [
+    [
+     4,
+     2
+    ]
+   ],
+   "passed_actual": "blocked_heavy",
+   "rule": "blocked_heavy"
+  },
+  "light_push_free": {
+   "event": "pushed",
+   "blocks": [
+    [
+     4,
+     3
+    ]
+   ],
+   "passed_actual": "pushed",
+   "rule": "pushed"
+  },
+  "no_block": {
+   "event": "no_block",
+   "blocks": [
+    [
+     4,
+     4
+    ]
+   ],
+   "passed_actual": "no_block",
+   "rule": "no_block"
+  },
+  "unsupported_fall": {
+   "block": [
+    4,
+    4
+   ],
+   "rule": true
+  },
+  "stack_support": {
+   "block": [
+    3,
+    3
+   ],
+   "rule": false
+  },
+  "push_support_removed": {
+   "event": "pushed+fall",
+   "blocks": [
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "rule": true
+  }
+ }
+}

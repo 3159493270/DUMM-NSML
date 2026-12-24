@@ -1,0 +1,5012 @@
+{
+ "note": "raw 8x8 RGB 16-patch encoder + 20M attention-pool: 8 train states x 2 actions, 12 heldout; not 相元",
+ "steps": 1000,
+ "final_loss": 0.00364,
+ "train_mse": 0.01769,
+ "train_cf_diff": 0.00997,
+ "holdout_mse": 0.02004,
+ "holdout_cf_diff": 0.01013,
+ "elapsed_s": 78.9,
+ "history": [
+  {
+   "step": 0,
+   "action": 4,
+   "loss": 0.21969
+  },
+  {
+   "step": 1,
+   "action": 1,
+   "loss": 0.16366
+  },
+  {
+   "step": 2,
+   "action": 4,
+   "loss": 0.13024
+  },
+  {
+   "step": 3,
+   "action": 1,
+   "loss": 0.09235
+  },
+  {
+   "step": 4,
+   "action": 4,
+   "loss": 0.06781
+  },
+  {
+   "step": 5,
+   "action": 1,
+   "loss": 0.05522
+  },
+  {
+   "step": 6,
+   "action": 4,
+   "loss": 0.06465
+  },
+  {
+   "step": 7,
+   "action": 1,
+   "loss": 0.03354
+  },
+  {
+   "step": 8,
+   "action": 4,
+   "loss": 0.03534
+  },
+  {
+   "step": 9,
+   "action": 1,
+   "loss": 0.02307
+  },
+  {
+   "step": 10,
+   "action": 4,
+   "loss": 0.03481
+  },
+  {
+   "step": 11,
+   "action": 1,
+   "loss": 0.02265
+  },
+  {
+   "step": 12,
+   "action": 4,
+   "loss": 0.0303
+  },
+  {
+   "step": 13,
+   "action": 1,
+   "loss": 0.02154
+  },
+  {
+   "step": 14,
+   "action": 4,
+   "loss": 0.03982
+  },
+  {
+   "step": 15,
+   "action": 1,
+   "loss": 0.017
+  },
+  {
+   "step": 16,
+   "action": 4,
+   "loss": 0.02633
+  },
+  {
+   "step": 17,
+   "action": 1,
+   "loss": 0.01554
+  },
+  {
+   "step": 18,
+   "action": 4,
+   "loss": 0.02847
+  },
+  {
+   "step": 19,
+   "action": 1,
+   "loss": 0.0171
+  },
+  {
+   "step": 20,
+   "action": 4,
+   "loss": 0.02457
+  },
+  {
+   "step": 21,
+   "action": 1,
+   "loss": 0.01679
+  },
+  {
+   "step": 22,
+   "action": 4,
+   "loss": 0.03326
+  },
+  {
+   "step": 23,
+   "action": 1,
+   "loss": 0.01266
+  },
+  {
+   "step": 24,
+   "action": 4,
+   "loss": 0.01927
+  },
+  {
+   "step": 25,
+   "action": 1,
+   "loss": 0.01121
+  },
+  {
+   "step": 26,
+   "action": 4,
+   "loss": 0.02311
+  },
+  {
+   "step": 27,
+   "action": 1,
+   "loss": 0.0126
+  },
+  {
+   "step": 28,
+   "action": 4,
+   "loss": 0.01895
+  },
+  {
+   "step": 29,
+   "action": 1,
+   "loss": 0.01235
+  },
+  {
+   "step": 30,
+   "action": 4,
+   "loss": 0.02943
+  },
+  {
+   "step": 31,
+   "action": 1,
+   "loss": 0.00906
+  },
+  {
+   "step": 32,
+   "action": 4,
+   "loss": 0.01539
+  },
+  {
+   "step": 33,
+   "action": 1,
+   "loss": 0.00855
+  },
+  {
+   "step": 34,
+   "action": 4,
+   "loss": 0.02074
+  },
+  {
+   "step": 35,
+   "action": 1,
+   "loss": 0.01055
+  },
+  {
+   "step": 36,
+   "action": 4,
+   "loss": 0.01627
+  },
+  {
+   "step": 37,
+   "action": 1,
+   "loss": 0.01008
+  },
+  {
+   "step": 38,
+   "action": 4,
+   "loss": 0.02749
+  },
+  {
+   "step": 39,
+   "action": 1,
+   "loss": 0.00735
+  },
+  {
+   "step": 40,
+   "action": 4,
+   "loss": 0.014
+  },
+  {
+   "step": 41,
+   "action": 1,
+   "loss": 0.00733
+  },
+  {
+   "step": 42,
+   "action": 4,
+   "loss": 0.01994
+  },
+  {
+   "step": 43,
+   "action": 1,
+   "loss": 0.00971
+  },
+  {
+   "step": 44,
+   "action": 4,
+   "loss": 0.01522
+  },
+  {
+   "step": 45,
+   "action": 1,
+   "loss": 0.00909
+  },
+  {
+   "step": 46,
+   "action": 4,
+   "loss": 0.02655
+  },
+  {
+   "step": 47,
+   "action": 1,
+   "loss": 0.00639
+  },
+  {
+   "step": 48,
+   "action": 4,
+   "loss": 0.01346
+  },
+  {
+   "step": 49,
+   "action": 1,
+   "loss": 0.00681
+  },
+  {
+   "step": 50,
+   "action": 4,
+   "loss": 0.01941
+  },
+  {
+   "step": 51,
+   "action": 1,
+   "loss": 0.00941
+  },
+  {
+   "step": 52,
+   "action": 4,
+   "loss": 0.01479
+  },
+  {
+   "step": 53,
+   "action": 1,
+   "loss": 0.00851
+  },
+  {
+   "step": 54,
+   "action": 4,
+   "loss": 0.0259
+  },
+  {
+   "step": 55,
+   "action": 1,
+   "loss": 0.00584
+  },
+  {
+   "step": 56,
+   "action": 4,
+   "loss": 0.01326
+  },
+  {
+   "step": 57,
+   "action": 1,
+   "loss": 0.0066
+  },
+  {
+   "step": 58,
+   "action": 4,
+   "loss": 0.01909
+  },
+  {
+   "step": 59,
+   "action": 1,
+   "loss": 0.00931
+  },
+  {
+   "step": 60,
+   "action": 4,
+   "loss": 0.01462
+  },
+  {
+   "step": 61,
+   "action": 1,
+   "loss": 0.00808
+  },
+  {
+   "step": 62,
+   "action": 4,
+   "loss": 0.0255
+  },
+  {
+   "step": 63,
+   "action": 1,
+   "loss": 0.00552
+  },
+  {
+   "step": 64,
+   "action": 4,
+   "loss": 0.0131
+  },
+  {
+   "step": 65,
+   "action": 1,
+   "loss": 0.00652
+  },
+  {
+   "step": 66,
+   "action": 4,
+   "loss": 0.01899
+  },
+  {
+   "step": 67,
+   "action": 1,
+   "loss": 0.00928
+  },
+  {
+   "step": 68,
+   "action": 4,
+   "loss": 0.01452
+  },
+  {
+   "step": 69,
+   "action": 1,
+   "loss": 0.00786
+  },
+  {
+   "step": 70,
+   "action": 4,
+   "loss": 0.02529
+  },
+  {
+   "step": 71,
+   "action": 1,
+   "loss": 0.00533
+  },
+  {
+   "step": 72,
+   "action": 4,
+   "loss": 0.01297
+  },
+  {
+   "step": 73,
+   "action": 1,
+   "loss": 0.00645
+  },
+  {
+   "step": 74,
+   "action": 4,
+   "loss": 0.01899
+  },
+  {
+   "step": 75,
+   "action": 1,
+   "loss": 0.00926
+  },
+  {
+   "step": 76,
+   "action": 4,
+   "loss": 0.01446
+  },
+  {
+   "step": 77,
+   "action": 1,
+   "loss": 0.00776
+  },
+  {
+   "step": 78,
+   "action": 4,
+   "loss": 0.02513
+  },
+  {
+   "step": 79,
+   "action": 1,
+   "loss": 0.00522
+  },
+  {
+   "step": 80,
+   "action": 4,
+   "loss": 0.01288
+  },
+  {
+   "step": 81,
+   "action": 1,
+   "loss": 0.00643
+  },
+  {
+   "step": 82,
+   "action": 4,
+   "loss": 0.01905
+  },
+  {
+   "step": 83,
+   "action": 1,
+   "loss": 0.00924
+  },
+  {
+   "step": 84,
+   "action": 4,
+   "loss": 0.01442
+  },
+  {
+   "step": 85,
+   "action": 1,
+   "loss": 0.0077
+  },
+  {
+   "step": 86,
+   "action": 4,
+   "loss": 0.02504
+  },
+  {
+   "step": 87,
+   "action": 1,
+   "loss": 0.00516
+  },
+  {
+   "step": 88,
+   "action": 4,
+   "loss": 0.01278
+  },
+  {
+   "step": 89,
+   "action": 1,
+   "loss": 0.00642
+  },
+  {
+   "step": 90,
+   "action": 4,
+   "loss": 0.01909
+  },
+  {
+   "step": 91,
+   "action": 1,
+   "loss": 0.00927
+  },
+  {
+   "step": 92,
+   "action": 4,
+   "loss": 0.0144
+  },
+  {
+   "step": 93,
+   "action": 1,
+   "loss": 0.00763
+  },
+  {
+   "step": 94,
+   "action": 4,
+   "loss": 0.02498
+  },
+  {
+   "step": 95,
+   "action": 1,
+   "loss": 0.00513
+  },
+  {
+   "step": 96,
+   "action": 4,
+   "loss": 0.01272
+  },
+  {
+   "step": 97,
+   "action": 1,
+   "loss": 0.00642
+  },
+  {
+   "step": 98,
+   "action": 4,
+   "loss": 0.01913
+  },
+  {
+   "step": 99,
+   "action": 1,
+   "loss": 0.00929
+  },
+  {
+   "step": 100,
+   "action": 4,
+   "loss": 0.01439
+  },
+  {
+   "step": 101,
+   "action": 1,
+   "loss": 0.0076
+  },
+  {
+   "step": 102,
+   "action": 4,
+   "loss": 0.02494
+  },
+  {
+   "step": 103,
+   "action": 1,
+   "loss": 0.0051
+  },
+  {
+   "step": 104,
+   "action": 4,
+   "loss": 0.01268
+  },
+  {
+   "step": 105,
+   "action": 1,
+   "loss": 0.00643
+  },
+  {
+   "step": 106,
+   "action": 4,
+   "loss": 0.01917
+  },
+  {
+   "step": 107,
+   "action": 1,
+   "loss": 0.0093
+  },
+  {
+   "step": 108,
+   "action": 4,
+   "loss": 0.01439
+  },
+  {
+   "step": 109,
+   "action": 1,
+   "loss": 0.00759
+  },
+  {
+   "step": 110,
+   "action": 4,
+   "loss": 0.0249
+  },
+  {
+   "step": 111,
+   "action": 1,
+   "loss": 0.00508
+  },
+  {
+   "step": 112,
+   "action": 4,
+   "loss": 0.01265
+  },
+  {
+   "step": 113,
+   "action": 1,
+   "loss": 0.00644
+  },
+  {
+   "step": 114,
+   "action": 4,
+   "loss": 0.0192
+  },
+  {
+   "step": 115,
+   "action": 1,
+   "loss": 0.00931
+  },
+  {
+   "step": 116,
+   "action": 4,
+   "loss": 0.01439
+  },
+  {
+   "step": 117,
+   "action": 1,
+   "loss": 0.00757
+  },
+  {
+   "step": 118,
+   "action": 4,
+   "loss": 0.02488
+  },
+  {
+   "step": 119,
+   "action": 1,
+   "loss": 0.00507
+  },
+  {
+   "step": 120,
+   "action": 4,
+   "loss": 0.01262
+  },
+  {
+   "step": 121,
+   "action": 1,
+   "loss": 0.00644
+  },
+  {
+   "step": 122,
+   "action": 4,
+   "loss": 0.01923
+  },
+  {
+   "step": 123,
+   "action": 1,
+   "loss": 0.00932
+  },
+  {
+   "step": 124,
+   "action": 4,
+   "loss": 0.01439
+  },
+  {
+   "step": 125,
+   "action": 1,
+   "loss": 0.00756
+  },
+  {
+   "step": 126,
+   "action": 4,
+   "loss": 0.02487
+  },
+  {
+   "step": 127,
+   "action": 1,
+   "loss": 0.00507
+  },
+  {
+   "step": 128,
+   "action": 4,
+   "loss": 0.0126
+  },
+  {
+   "step": 129,
+   "action": 1,
+   "loss": 0.00644
+  },
+  {
+   "step": 130,
+   "action": 4,
+   "loss": 0.01925
+  },
+  {
+   "step": 131,
+   "action": 1,
+   "loss": 0.00933
+  },
+  {
+   "step": 132,
+   "action": 4,
+   "loss": 0.0144
+  },
+  {
+   "step": 133,
+   "action": 1,
+   "loss": 0.00755
+  },
+  {
+   "step": 134,
+   "action": 4,
+   "loss": 0.02486
+  },
+  {
+   "step": 135,
+   "action": 1,
+   "loss": 0.00506
+  },
+  {
+   "step": 136,
+   "action": 4,
+   "loss": 0.01258
+  },
+  {
+   "step": 137,
+   "action": 1,
+   "loss": 0.00645
+  },
+  {
+   "step": 138,
+   "action": 4,
+   "loss": 0.01927
+  },
+  {
+   "step": 139,
+   "action": 1,
+   "loss": 0.00933
+  },
+  {
+   "step": 140,
+   "action": 4,
+   "loss": 0.0144
+  },
+  {
+   "step": 141,
+   "action": 1,
+   "loss": 0.00755
+  },
+  {
+   "step": 142,
+   "action": 4,
+   "loss": 0.02485
+  },
+  {
+   "step": 143,
+   "action": 1,
+   "loss": 0.00506
+  },
+  {
+   "step": 144,
+   "action": 4,
+   "loss": 0.01256
+  },
+  {
+   "step": 145,
+   "action": 1,
+   "loss": 0.00645
+  },
+  {
+   "step": 146,
+   "action": 4,
+   "loss": 0.01928
+  },
+  {
+   "step": 147,
+   "action": 1,
+   "loss": 0.00933
+  },
+  {
+   "step": 148,
+   "action": 4,
+   "loss": 0.0144
+  },
+  {
+   "step": 149,
+   "action": 1,
+   "loss": 0.00755
+  },
+  {
+   "step": 150,
+   "action": 4,
+   "loss": 0.02484
+  },
+  {
+   "step": 151,
+   "action": 1,
+   "loss": 0.00506
+  },
+  {
+   "step": 152,
+   "action": 4,
+   "loss": 0.01254
+  },
+  {
+   "step": 153,
+   "action": 1,
+   "loss": 0.00645
+  },
+  {
+   "step": 154,
+   "action": 4,
+   "loss": 0.0193
+  },
+  {
+   "step": 155,
+   "action": 1,
+   "loss": 0.00933
+  },
+  {
+   "step": 156,
+   "action": 4,
+   "loss": 0.0144
+  },
+  {
+   "step": 157,
+   "action": 1,
+   "loss": 0.00754
+  },
+  {
+   "step": 158,
+   "action": 4,
+   "loss": 0.02484
+  },
+  {
+   "step": 159,
+   "action": 1,
+   "loss": 0.00505
+  },
+  {
+   "step": 160,
+   "action": 4,
+   "loss": 0.01253
+  },
+  {
+   "step": 161,
+   "action": 1,
+   "loss": 0.00645
+  },
+  {
+   "step": 162,
+   "action": 4,
+   "loss": 0.0193
+  },
+  {
+   "step": 163,
+   "action": 1,
+   "loss": 0.00933
+  },
+  {
+   "step": 164,
+   "action": 4,
+   "loss": 0.0144
+  },
+  {
+   "step": 165,
+   "action": 1,
+   "loss": 0.00754
+  },
+  {
+   "step": 166,
+   "action": 4,
+   "loss": 0.02483
+  },
+  {
+   "step": 167,
+   "action": 1,
+   "loss": 0.00505
+  },
+  {
+   "step": 168,
+   "action": 4,
+   "loss": 0.01251
+  },
+  {
+   "step": 169,
+   "action": 1,
+   "loss": 0.00645
+  },
+  {
+   "step": 170,
+   "action": 4,
+   "loss": 0.01931
+  },
+  {
+   "step": 171,
+   "action": 1,
+   "loss": 0.00933
+  },
+  {
+   "step": 172,
+   "action": 4,
+   "loss": 0.0144
+  },
+  {
+   "step": 173,
+   "action": 1,
+   "loss": 0.00754
+  },
+  {
+   "step": 174,
+   "action": 4,
+   "loss": 0.02483
+  },
+  {
+   "step": 175,
+   "action": 1,
+   "loss": 0.00505
+  },
+  {
+   "step": 176,
+   "action": 4,
+   "loss": 0.01251
+  },
+  {
+   "step": 177,
+   "action": 1,
+   "loss": 0.00645
+  },
+  {
+   "step": 178,
+   "action": 4,
+   "loss": 0.01931
+  },
+  {
+   "step": 179,
+   "action": 1,
+   "loss": 0.00932
+  },
+  {
+   "step": 180,
+   "action": 4,
+   "loss": 0.0144
+  },
+  {
+   "step": 181,
+   "action": 1,
+   "loss": 0.00754
+  },
+  {
+   "step": 182,
+   "action": 4,
+   "loss": 0.02482
+  },
+  {
+   "step": 183,
+   "action": 1,
+   "loss": 0.00505
+  },
+  {
+   "step": 184,
+   "action": 4,
+   "loss": 0.0125
+  },
+  {
+   "step": 185,
+   "action": 1,
+   "loss": 0.00645
+  },
+  {
+   "step": 186,
+   "action": 4,
+   "loss": 0.01931
+  },
+  {
+   "step": 187,
+   "action": 1,
+   "loss": 0.00932
+  },
+  {
+   "step": 188,
+   "action": 4,
+   "loss": 0.0144
+  },
+  {
+   "step": 189,
+   "action": 1,
+   "loss": 0.00754
+  },
+  {
+   "step": 190,
+   "action": 4,
+   "loss": 0.02482
+  },
+  {
+   "step": 191,
+   "action": 1,
+   "loss": 0.00505
+  },
+  {
+   "step": 192,
+   "action": 4,
+   "loss": 0.01249
+  },
+  {
+   "step": 193,
+   "action": 1,
+   "loss": 0.00645
+  },
+  {
+   "step": 194,
+   "action": 4,
+   "loss": 0.01931
+  },
+  {
+   "step": 195,
+   "action": 1,
+   "loss": 0.00931
+  },
+  {
+   "step": 196,
+   "action": 4,
+   "loss": 0.0144
+  },
+  {
+   "step": 197,
+   "action": 1,
+   "loss": 0.00754
+  },
+  {
+   "step": 198,
+   "action": 4,
+   "loss": 0.02481
+  },
+  {
+   "step": 199,
+   "action": 1,
+   "loss": 0.00505
+  },
+  {
+   "step": 200,
+   "action": 4,
+   "loss": 0.01248
+  },
+  {
+   "step": 201,
+   "action": 1,
+   "loss": 0.00645
+  },
+  {
+   "step": 202,
+   "action": 4,
+   "loss": 0.01931
+  },
+  {
+   "step": 203,
+   "action": 1,
+   "loss": 0.00931
+  },
+  {
+   "step": 204,
+   "action": 4,
+   "loss": 0.0144
+  },
+  {
+   "step": 205,
+   "action": 1,
+   "loss": 0.00753
+  },
+  {
+   "step": 206,
+   "action": 4,
+   "loss": 0.02481
+  },
+  {
+   "step": 207,
+   "action": 1,
+   "loss": 0.00505
+  },
+  {
+   "step": 208,
+   "action": 4,
+   "loss": 0.01248
+  },
+  {
+   "step": 209,
+   "action": 1,
+   "loss": 0.00644
+  },
+  {
+   "step": 210,
+   "action": 4,
+   "loss": 0.01931
+  },
+  {
+   "step": 211,
+   "action": 1,
+   "loss": 0.0093
+  },
+  {
+   "step": 212,
+   "action": 4,
+   "loss": 0.0144
+  },
+  {
+   "step": 213,
+   "action": 1,
+   "loss": 0.00753
+  },
+  {
+   "step": 214,
+   "action": 4,
+   "loss": 0.0248
+  },
+  {
+   "step": 215,
+   "action": 1,
+   "loss": 0.00504
+  },
+  {
+   "step": 216,
+   "action": 4,
+   "loss": 0.01247
+  },
+  {
+   "step": 217,
+   "action": 1,
+   "loss": 0.00644
+  },
+  {
+   "step": 218,
+   "action": 4,
+   "loss": 0.0193
+  },
+  {
+   "step": 219,
+   "action": 1,
+   "loss": 0.00929
+  },
+  {
+   "step": 220,
+   "action": 4,
+   "loss": 0.0144
+  },
+  {
+   "step": 221,
+   "action": 1,
+   "loss": 0.00753
+  },
+  {
+   "step": 222,
+   "action": 4,
+   "loss": 0.0248
+  },
+  {
+   "step": 223,
+   "action": 1,
+   "loss": 0.00504
+  },
+  {
+   "step": 224,
+   "action": 4,
+   "loss": 0.01247
+  },
+  {
+   "step": 225,
+   "action": 1,
+   "loss": 0.00644
+  },
+  {
+   "step": 226,
+   "action": 4,
+   "loss": 0.0193
+  },
+  {
+   "step": 227,
+   "action": 1,
+   "loss": 0.00929
+  },
+  {
+   "step": 228,
+   "action": 4,
+   "loss": 0.0144
+  },
+  {
+   "step": 229,
+   "action": 1,
+   "loss": 0.00753
+  },
+  {
+   "step": 230,
+   "action": 4,
+   "loss": 0.02479
+  },
+  {
+   "step": 231,
+   "action": 1,
+   "loss": 0.00504
+  },
+  {
+   "step": 232,
+   "action": 4,
+   "loss": 0.01247
+  },
+  {
+   "step": 233,
+   "action": 1,
+   "loss": 0.00644
+  },
+  {
+   "step": 234,
+   "action": 4,
+   "loss": 0.0193
+  },
+  {
+   "step": 235,
+   "action": 1,
+   "loss": 0.00928
+  },
+  {
+   "step": 236,
+   "action": 4,
+   "loss": 0.01439
+  },
+  {
+   "step": 237,
+   "action": 1,
+   "loss": 0.00752
+  },
+  {
+   "step": 238,
+   "action": 4,
+   "loss": 0.02479
+  },
+  {
+   "step": 239,
+   "action": 1,
+   "loss": 0.00504
+  },
+  {
+   "step": 240,
+   "action": 4,
+   "loss": 0.01246
+  },
+  {
+   "step": 241,
+   "action": 1,
+   "loss": 0.00644
+  },
+  {
+   "step": 242,
+   "action": 4,
+   "loss": 0.01929
+  },
+  {
+   "step": 243,
+   "action": 1,
+   "loss": 0.00927
+  },
+  {
+   "step": 244,
+   "action": 4,
+   "loss": 0.01439
+  },
+  {
+   "step": 245,
+   "action": 1,
+   "loss": 0.00752
+  },
+  {
+   "step": 246,
+   "action": 4,
+   "loss": 0.02478
+  },
+  {
+   "step": 247,
+   "action": 1,
+   "loss": 0.00504
+  },
+  {
+   "step": 248,
+   "action": 4,
+   "loss": 0.01246
+  },
+  {
+   "step": 249,
+   "action": 1,
+   "loss": 0.00643
+  },
+  {
+   "step": 250,
+   "action": 4,
+   "loss": 0.01929
+  },
+  {
+   "step": 251,
+   "action": 1,
+   "loss": 0.00926
+  },
+  {
+   "step": 252,
+   "action": 4,
+   "loss": 0.01439
+  },
+  {
+   "step": 253,
+   "action": 1,
+   "loss": 0.00752
+  },
+  {
+   "step": 254,
+   "action": 4,
+   "loss": 0.02478
+  },
+  {
+   "step": 255,
+   "action": 1,
+   "loss": 0.00503
+  },
+  {
+   "step": 256,
+   "action": 4,
+   "loss": 0.01246
+  },
+  {
+   "step": 257,
+   "action": 1,
+   "loss": 0.00643
+  },
+  {
+   "step": 258,
+   "action": 4,
+   "loss": 0.01928
+  },
+  {
+   "step": 259,
+   "action": 1,
+   "loss": 0.00924
+  },
+  {
+   "step": 260,
+   "action": 4,
+   "loss": 0.01439
+  },
+  {
+   "step": 261,
+   "action": 1,
+   "loss": 0.00752
+  },
+  {
+   "step": 262,
+   "action": 4,
+   "loss": 0.02477
+  },
+  {
+   "step": 263,
+   "action": 1,
+   "loss": 0.00503
+  },
+  {
+   "step": 264,
+   "action": 4,
+   "loss": 0.01245
+  },
+  {
+   "step": 265,
+   "action": 1,
+   "loss": 0.00643
+  },
+  {
+   "step": 266,
+   "action": 4,
+   "loss": 0.01928
+  },
+  {
+   "step": 267,
+   "action": 1,
+   "loss": 0.00923
+  },
+  {
+   "step": 268,
+   "action": 4,
+   "loss": 0.01438
+  },
+  {
+   "step": 269,
+   "action": 1,
+   "loss": 0.00751
+  },
+  {
+   "step": 270,
+   "action": 4,
+   "loss": 0.02476
+  },
+  {
+   "step": 271,
+   "action": 1,
+   "loss": 0.00503
+  },
+  {
+   "step": 272,
+   "action": 4,
+   "loss": 0.01245
+  },
+  {
+   "step": 273,
+   "action": 1,
+   "loss": 0.00643
+  },
+  {
+   "step": 274,
+   "action": 4,
+   "loss": 0.01927
+  },
+  {
+   "step": 275,
+   "action": 1,
+   "loss": 0.00922
+  },
+  {
+   "step": 276,
+   "action": 4,
+   "loss": 0.01438
+  },
+  {
+   "step": 277,
+   "action": 1,
+   "loss": 0.00751
+  },
+  {
+   "step": 278,
+   "action": 4,
+   "loss": 0.02476
+  },
+  {
+   "step": 279,
+   "action": 1,
+   "loss": 0.00503
+  },
+  {
+   "step": 280,
+   "action": 4,
+   "loss": 0.01245
+  },
+  {
+   "step": 281,
+   "action": 1,
+   "loss": 0.00642
+  },
+  {
+   "step": 282,
+   "action": 4,
+   "loss": 0.01927
+  },
+  {
+   "step": 283,
+   "action": 1,
+   "loss": 0.0092
+  },
+  {
+   "step": 284,
+   "action": 4,
+   "loss": 0.01438
+  },
+  {
+   "step": 285,
+   "action": 1,
+   "loss": 0.0075
+  },
+  {
+   "step": 286,
+   "action": 4,
+   "loss": 0.02475
+  },
+  {
+   "step": 287,
+   "action": 1,
+   "loss": 0.00502
+  },
+  {
+   "step": 288,
+   "action": 4,
+   "loss": 0.01244
+  },
+  {
+   "step": 289,
+   "action": 1,
+   "loss": 0.00642
+  },
+  {
+   "step": 290,
+   "action": 4,
+   "loss": 0.01926
+  },
+  {
+   "step": 291,
+   "action": 1,
+   "loss": 0.00918
+  },
+  {
+   "step": 292,
+   "action": 4,
+   "loss": 0.01437
+  },
+  {
+   "step": 293,
+   "action": 1,
+   "loss": 0.0075
+  },
+  {
+   "step": 294,
+   "action": 4,
+   "loss": 0.02475
+  },
+  {
+   "step": 295,
+   "action": 1,
+   "loss": 0.00502
+  },
+  {
+   "step": 296,
+   "action": 4,
+   "loss": 0.01244
+  },
+  {
+   "step": 297,
+   "action": 1,
+   "loss": 0.00642
+  },
+  {
+   "step": 298,
+   "action": 4,
+   "loss": 0.01926
+  },
+  {
+   "step": 299,
+   "action": 1,
+   "loss": 0.00916
+  },
+  {
+   "step": 300,
+   "action": 4,
+   "loss": 0.01437
+  },
+  {
+   "step": 301,
+   "action": 1,
+   "loss": 0.00749
+  },
+  {
+   "step": 302,
+   "action": 4,
+   "loss": 0.02474
+  },
+  {
+   "step": 303,
+   "action": 1,
+   "loss": 0.00501
+  },
+  {
+   "step": 304,
+   "action": 4,
+   "loss": 0.01244
+  },
+  {
+   "step": 305,
+   "action": 1,
+   "loss": 0.00642
+  },
+  {
+   "step": 306,
+   "action": 4,
+   "loss": 0.01925
+  },
+  {
+   "step": 307,
+   "action": 1,
+   "loss": 0.00914
+  },
+  {
+   "step": 308,
+   "action": 4,
+   "loss": 0.01437
+  },
+  {
+   "step": 309,
+   "action": 1,
+   "loss": 0.00749
+  },
+  {
+   "step": 310,
+   "action": 4,
+   "loss": 0.02474
+  },
+  {
+   "step": 311,
+   "action": 1,
+   "loss": 0.00501
+  },
+  {
+   "step": 312,
+   "action": 4,
+   "loss": 0.01243
+  },
+  {
+   "step": 313,
+   "action": 1,
+   "loss": 0.00641
+  },
+  {
+   "step": 314,
+   "action": 4,
+   "loss": 0.01924
+  },
+  {
+   "step": 315,
+   "action": 1,
+   "loss": 0.00912
+  },
+  {
+   "step": 316,
+   "action": 4,
+   "loss": 0.01437
+  },
+  {
+   "step": 317,
+   "action": 1,
+   "loss": 0.00748
+  },
+  {
+   "step": 318,
+   "action": 4,
+   "loss": 0.02473
+  },
+  {
+   "step": 319,
+   "action": 1,
+   "loss": 0.00501
+  },
+  {
+   "step": 320,
+   "action": 4,
+   "loss": 0.01243
+  },
+  {
+   "step": 321,
+   "action": 1,
+   "loss": 0.00641
+  },
+  {
+   "step": 322,
+   "action": 4,
+   "loss": 0.01924
+  },
+  {
+   "step": 323,
+   "action": 1,
+   "loss": 0.00909
+  },
+  {
+   "step": 324,
+   "action": 4,
+   "loss": 0.01436
+  },
+  {
+   "step": 325,
+   "action": 1,
+   "loss": 0.00748
+  },
+  {
+   "step": 326,
+   "action": 4,
+   "loss": 0.02472
+  },
+  {
+   "step": 327,
+   "action": 1,
+   "loss": 0.005
+  },
+  {
+   "step": 328,
+   "action": 4,
+   "loss": 0.01243
+  },
+  {
+   "step": 329,
+   "action": 1,
+   "loss": 0.0064
+  },
+  {
+   "step": 330,
+   "action": 4,
+   "loss": 0.01923
+  },
+  {
+   "step": 331,
+   "action": 1,
+   "loss": 0.00906
+  },
+  {
+   "step": 332,
+   "action": 4,
+   "loss": 0.01436
+  },
+  {
+   "step": 333,
+   "action": 1,
+   "loss": 0.00747
+  },
+  {
+   "step": 334,
+   "action": 4,
+   "loss": 0.02472
+  },
+  {
+   "step": 335,
+   "action": 1,
+   "loss": 0.005
+  },
+  {
+   "step": 336,
+   "action": 4,
+   "loss": 0.01242
+  },
+  {
+   "step": 337,
+   "action": 1,
+   "loss": 0.0064
+  },
+  {
+   "step": 338,
+   "action": 4,
+   "loss": 0.01923
+  },
+  {
+   "step": 339,
+   "action": 1,
+   "loss": 0.00903
+  },
+  {
+   "step": 340,
+   "action": 4,
+   "loss": 0.01436
+  },
+  {
+   "step": 341,
+   "action": 1,
+   "loss": 0.00747
+  },
+  {
+   "step": 342,
+   "action": 4,
+   "loss": 0.02471
+  },
+  {
+   "step": 343,
+   "action": 1,
+   "loss": 0.00499
+  },
+  {
+   "step": 344,
+   "action": 4,
+   "loss": 0.01242
+  },
+  {
+   "step": 345,
+   "action": 1,
+   "loss": 0.0064
+  },
+  {
+   "step": 346,
+   "action": 4,
+   "loss": 0.01922
+  },
+  {
+   "step": 347,
+   "action": 1,
+   "loss": 0.00899
+  },
+  {
+   "step": 348,
+   "action": 4,
+   "loss": 0.01435
+  },
+  {
+   "step": 349,
+   "action": 1,
+   "loss": 0.00746
+  },
+  {
+   "step": 350,
+   "action": 4,
+   "loss": 0.02471
+  },
+  {
+   "step": 351,
+   "action": 1,
+   "loss": 0.00498
+  },
+  {
+   "step": 352,
+   "action": 4,
+   "loss": 0.01242
+  },
+  {
+   "step": 353,
+   "action": 1,
+   "loss": 0.00639
+  },
+  {
+   "step": 354,
+   "action": 4,
+   "loss": 0.01921
+  },
+  {
+   "step": 355,
+   "action": 1,
+   "loss": 0.00895
+  },
+  {
+   "step": 356,
+   "action": 4,
+   "loss": 0.01435
+  },
+  {
+   "step": 357,
+   "action": 1,
+   "loss": 0.00745
+  },
+  {
+   "step": 358,
+   "action": 4,
+   "loss": 0.0247
+  },
+  {
+   "step": 359,
+   "action": 1,
+   "loss": 0.00498
+  },
+  {
+   "step": 360,
+   "action": 4,
+   "loss": 0.01241
+  },
+  {
+   "step": 361,
+   "action": 1,
+   "loss": 0.00639
+  },
+  {
+   "step": 362,
+   "action": 4,
+   "loss": 0.01921
+  },
+  {
+   "step": 363,
+   "action": 1,
+   "loss": 0.00891
+  },
+  {
+   "step": 364,
+   "action": 4,
+   "loss": 0.01435
+  },
+  {
+   "step": 365,
+   "action": 1,
+   "loss": 0.00745
+  },
+  {
+   "step": 366,
+   "action": 4,
+   "loss": 0.0247
+  },
+  {
+   "step": 367,
+   "action": 1,
+   "loss": 0.00497
+  },
+  {
+   "step": 368,
+   "action": 4,
+   "loss": 0.01241
+  },
+  {
+   "step": 369,
+   "action": 1,
+   "loss": 0.00638
+  },
+  {
+   "step": 370,
+   "action": 4,
+   "loss": 0.0192
+  },
+  {
+   "step": 371,
+   "action": 1,
+   "loss": 0.00885
+  },
+  {
+   "step": 372,
+   "action": 4,
+   "loss": 0.01434
+  },
+  {
+   "step": 373,
+   "action": 1,
+   "loss": 0.00744
+  },
+  {
+   "step": 374,
+   "action": 4,
+   "loss": 0.02469
+  },
+  {
+   "step": 375,
+   "action": 1,
+   "loss": 0.00496
+  },
+  {
+   "step": 376,
+   "action": 4,
+   "loss": 0.0124
+  },
+  {
+   "step": 377,
+   "action": 1,
+   "loss": 0.00637
+  },
+  {
+   "step": 378,
+   "action": 4,
+   "loss": 0.01919
+  },
+  {
+   "step": 379,
+   "action": 1,
+   "loss": 0.00879
+  },
+  {
+   "step": 380,
+   "action": 4,
+   "loss": 0.01434
+  },
+  {
+   "step": 381,
+   "action": 1,
+   "loss": 0.00743
+  },
+  {
+   "step": 382,
+   "action": 4,
+   "loss": 0.02469
+  },
+  {
+   "step": 383,
+   "action": 1,
+   "loss": 0.00495
+  },
+  {
+   "step": 384,
+   "action": 4,
+   "loss": 0.0124
+  },
+  {
+   "step": 385,
+   "action": 1,
+   "loss": 0.00637
+  },
+  {
+   "step": 386,
+   "action": 4,
+   "loss": 0.01918
+  },
+  {
+   "step": 387,
+   "action": 1,
+   "loss": 0.00872
+  },
+  {
+   "step": 388,
+   "action": 4,
+   "loss": 0.01434
+  },
+  {
+   "step": 389,
+   "action": 1,
+   "loss": 0.00742
+  },
+  {
+   "step": 390,
+   "action": 4,
+   "loss": 0.02468
+  },
+  {
+   "step": 391,
+   "action": 1,
+   "loss": 0.00494
+  },
+  {
+   "step": 392,
+   "action": 4,
+   "loss": 0.01239
+  },
+  {
+   "step": 393,
+   "action": 1,
+   "loss": 0.00636
+  },
+  {
+   "step": 394,
+   "action": 4,
+   "loss": 0.01918
+  },
+  {
+   "step": 395,
+   "action": 1,
+   "loss": 0.00864
+  },
+  {
+   "step": 396,
+   "action": 4,
+   "loss": 0.01433
+  },
+  {
+   "step": 397,
+   "action": 1,
+   "loss": 0.0074
+  },
+  {
+   "step": 398,
+   "action": 4,
+   "loss": 0.02468
+  },
+  {
+   "step": 399,
+   "action": 1,
+   "loss": 0.00493
+  },
+  {
+   "step": 400,
+   "action": 4,
+   "loss": 0.01239
+  },
+  {
+   "step": 401,
+   "action": 1,
+   "loss": 0.00635
+  },
+  {
+   "step": 402,
+   "action": 4,
+   "loss": 0.01917
+  },
+  {
+   "step": 403,
+   "action": 1,
+   "loss": 0.00855
+  },
+  {
+   "step": 404,
+   "action": 4,
+   "loss": 0.01433
+  },
+  {
+   "step": 405,
+   "action": 1,
+   "loss": 0.00739
+  },
+  {
+   "step": 406,
+   "action": 4,
+   "loss": 0.02467
+  },
+  {
+   "step": 407,
+   "action": 1,
+   "loss": 0.00491
+  },
+  {
+   "step": 408,
+   "action": 4,
+   "loss": 0.01238
+  },
+  {
+   "step": 409,
+   "action": 1,
+   "loss": 0.00634
+  },
+  {
+   "step": 410,
+   "action": 4,
+   "loss": 0.01916
+  },
+  {
+   "step": 411,
+   "action": 1,
+   "loss": 0.00845
+  },
+  {
+   "step": 412,
+   "action": 4,
+   "loss": 0.01433
+  },
+  {
+   "step": 413,
+   "action": 1,
+   "loss": 0.00738
+  },
+  {
+   "step": 414,
+   "action": 4,
+   "loss": 0.02467
+  },
+  {
+   "step": 415,
+   "action": 1,
+   "loss": 0.00489
+  },
+  {
+   "step": 416,
+   "action": 4,
+   "loss": 0.01238
+  },
+  {
+   "step": 417,
+   "action": 1,
+   "loss": 0.00633
+  },
+  {
+   "step": 418,
+   "action": 4,
+   "loss": 0.01915
+  },
+  {
+   "step": 419,
+   "action": 1,
+   "loss": 0.00832
+  },
+  {
+   "step": 420,
+   "action": 4,
+   "loss": 0.01432
+  },
+  {
+   "step": 421,
+   "action": 1,
+   "loss": 0.00736
+  },
+  {
+   "step": 422,
+   "action": 4,
+   "loss": 0.02466
+  },
+  {
+   "step": 423,
+   "action": 1,
+   "loss": 0.00487
+  },
+  {
+   "step": 424,
+   "action": 4,
+   "loss": 0.01237
+  },
+  {
+   "step": 425,
+   "action": 1,
+   "loss": 0.00632
+  },
+  {
+   "step": 426,
+   "action": 4,
+   "loss": 0.01914
+  },
+  {
+   "step": 427,
+   "action": 1,
+   "loss": 0.00819
+  },
+  {
+   "step": 428,
+   "action": 4,
+   "loss": 0.01432
+  },
+  {
+   "step": 429,
+   "action": 1,
+   "loss": 0.00734
+  },
+  {
+   "step": 430,
+   "action": 4,
+   "loss": 0.02466
+  },
+  {
+   "step": 431,
+   "action": 1,
+   "loss": 0.00485
+  },
+  {
+   "step": 432,
+   "action": 4,
+   "loss": 0.01237
+  },
+  {
+   "step": 433,
+   "action": 1,
+   "loss": 0.00631
+  },
+  {
+   "step": 434,
+   "action": 4,
+   "loss": 0.01913
+  },
+  {
+   "step": 435,
+   "action": 1,
+   "loss": 0.00803
+  },
+  {
+   "step": 436,
+   "action": 4,
+   "loss": 0.01432
+  },
+  {
+   "step": 437,
+   "action": 1,
+   "loss": 0.00732
+  },
+  {
+   "step": 438,
+   "action": 4,
+   "loss": 0.02465
+  },
+  {
+   "step": 439,
+   "action": 1,
+   "loss": 0.00482
+  },
+  {
+   "step": 440,
+   "action": 4,
+   "loss": 0.01236
+  },
+  {
+   "step": 441,
+   "action": 1,
+   "loss": 0.00629
+  },
+  {
+   "step": 442,
+   "action": 4,
+   "loss": 0.01912
+  },
+  {
+   "step": 443,
+   "action": 1,
+   "loss": 0.00784
+  },
+  {
+   "step": 444,
+   "action": 4,
+   "loss": 0.01431
+  },
+  {
+   "step": 445,
+   "action": 1,
+   "loss": 0.0073
+  },
+  {
+   "step": 446,
+   "action": 4,
+   "loss": 0.02465
+  },
+  {
+   "step": 447,
+   "action": 1,
+   "loss": 0.00479
+  },
+  {
+   "step": 448,
+   "action": 4,
+   "loss": 0.01235
+  },
+  {
+   "step": 449,
+   "action": 1,
+   "loss": 0.00627
+  },
+  {
+   "step": 450,
+   "action": 4,
+   "loss": 0.01911
+  },
+  {
+   "step": 451,
+   "action": 1,
+   "loss": 0.00763
+  },
+  {
+   "step": 452,
+   "action": 4,
+   "loss": 0.01431
+  },
+  {
+   "step": 453,
+   "action": 1,
+   "loss": 0.00727
+  },
+  {
+   "step": 454,
+   "action": 4,
+   "loss": 0.02464
+  },
+  {
+   "step": 455,
+   "action": 1,
+   "loss": 0.00476
+  },
+  {
+   "step": 456,
+   "action": 4,
+   "loss": 0.01235
+  },
+  {
+   "step": 457,
+   "action": 1,
+   "loss": 0.00626
+  },
+  {
+   "step": 458,
+   "action": 4,
+   "loss": 0.0191
+  },
+  {
+   "step": 459,
+   "action": 1,
+   "loss": 0.0074
+  },
+  {
+   "step": 460,
+   "action": 4,
+   "loss": 0.0143
+  },
+  {
+   "step": 461,
+   "action": 1,
+   "loss": 0.00724
+  },
+  {
+   "step": 462,
+   "action": 4,
+   "loss": 0.02464
+  },
+  {
+   "step": 463,
+   "action": 1,
+   "loss": 0.00472
+  },
+  {
+   "step": 464,
+   "action": 4,
+   "loss": 0.01234
+  },
+  {
+   "step": 465,
+   "action": 1,
+   "loss": 0.00624
+  },
+  {
+   "step": 466,
+   "action": 4,
+   "loss": 0.01908
+  },
+  {
+   "step": 467,
+   "action": 1,
+   "loss": 0.00714
+  },
+  {
+   "step": 468,
+   "action": 4,
+   "loss": 0.0143
+  },
+  {
+   "step": 469,
+   "action": 1,
+   "loss": 0.00721
+  },
+  {
+   "step": 470,
+   "action": 4,
+   "loss": 0.02463
+  },
+  {
+   "step": 471,
+   "action": 1,
+   "loss": 0.00467
+  },
+  {
+   "step": 472,
+   "action": 4,
+   "loss": 0.01233
+  },
+  {
+   "step": 473,
+   "action": 1,
+   "loss": 0.00621
+  },
+  {
+   "step": 474,
+   "action": 4,
+   "loss": 0.01907
+  },
+  {
+   "step": 475,
+   "action": 1,
+   "loss": 0.00685
+  },
+  {
+   "step": 476,
+   "action": 4,
+   "loss": 0.0143
+  },
+  {
+   "step": 477,
+   "action": 1,
+   "loss": 0.00717
+  },
+  {
+   "step": 478,
+   "action": 4,
+   "loss": 0.02463
+  },
+  {
+   "step": 479,
+   "action": 1,
+   "loss": 0.00462
+  },
+  {
+   "step": 480,
+   "action": 4,
+   "loss": 0.01232
+  },
+  {
+   "step": 481,
+   "action": 1,
+   "loss": 0.00619
+  },
+  {
+   "step": 482,
+   "action": 4,
+   "loss": 0.01906
+  },
+  {
+   "step": 483,
+   "action": 1,
+   "loss": 0.00653
+  },
+  {
+   "step": 484,
+   "action": 4,
+   "loss": 0.01429
+  },
+  {
+   "step": 485,
+   "action": 1,
+   "loss": 0.00713
+  },
+  {
+   "step": 486,
+   "action": 4,
+   "loss": 0.02462
+  },
+  {
+   "step": 487,
+   "action": 1,
+   "loss": 0.00457
+  },
+  {
+   "step": 488,
+   "action": 4,
+   "loss": 0.01231
+  },
+  {
+   "step": 489,
+   "action": 1,
+   "loss": 0.00616
+  },
+  {
+   "step": 490,
+   "action": 4,
+   "loss": 0.01905
+  },
+  {
+   "step": 491,
+   "action": 1,
+   "loss": 0.00619
+  },
+  {
+   "step": 492,
+   "action": 4,
+   "loss": 0.01429
+  },
+  {
+   "step": 493,
+   "action": 1,
+   "loss": 0.00709
+  },
+  {
+   "step": 494,
+   "action": 4,
+   "loss": 0.02462
+  },
+  {
+   "step": 495,
+   "action": 1,
+   "loss": 0.00451
+  },
+  {
+   "step": 496,
+   "action": 4,
+   "loss": 0.0123
+  },
+  {
+   "step": 497,
+   "action": 1,
+   "loss": 0.00614
+  },
+  {
+   "step": 498,
+   "action": 4,
+   "loss": 0.01904
+  },
+  {
+   "step": 499,
+   "action": 1,
+   "loss": 0.00583
+  },
+  {
+   "step": 500,
+   "action": 4,
+   "loss": 0.01429
+  },
+  {
+   "step": 501,
+   "action": 1,
+   "loss": 0.00705
+  },
+  {
+   "step": 502,
+   "action": 4,
+   "loss": 0.02461
+  },
+  {
+   "step": 503,
+   "action": 1,
+   "loss": 0.00445
+  },
+  {
+   "step": 504,
+   "action": 4,
+   "loss": 0.01229
+  },
+  {
+   "step": 505,
+   "action": 1,
+   "loss": 0.00611
+  },
+  {
+   "step": 506,
+   "action": 4,
+   "loss": 0.01903
+  },
+  {
+   "step": 507,
+   "action": 1,
+   "loss": 0.00545
+  },
+  {
+   "step": 508,
+   "action": 4,
+   "loss": 0.01429
+  },
+  {
+   "step": 509,
+   "action": 1,
+   "loss": 0.00701
+  },
+  {
+   "step": 510,
+   "action": 4,
+   "loss": 0.0246
+  },
+  {
+   "step": 511,
+   "action": 1,
+   "loss": 0.00439
+  },
+  {
+   "step": 512,
+   "action": 4,
+   "loss": 0.01227
+  },
+  {
+   "step": 513,
+   "action": 1,
+   "loss": 0.00608
+  },
+  {
+   "step": 514,
+   "action": 4,
+   "loss": 0.01902
+  },
+  {
+   "step": 515,
+   "action": 1,
+   "loss": 0.00506
+  },
+  {
+   "step": 516,
+   "action": 4,
+   "loss": 0.01428
+  },
+  {
+   "step": 517,
+   "action": 1,
+   "loss": 0.00696
+  },
+  {
+   "step": 518,
+   "action": 4,
+   "loss": 0.0246
+  },
+  {
+   "step": 519,
+   "action": 1,
+   "loss": 0.00432
+  },
+  {
+   "step": 520,
+   "action": 4,
+   "loss": 0.01225
+  },
+  {
+   "step": 521,
+   "action": 1,
+   "loss": 0.00605
+  },
+  {
+   "step": 522,
+   "action": 4,
+   "loss": 0.01901
+  },
+  {
+   "step": 523,
+   "action": 1,
+   "loss": 0.00466
+  },
+  {
+   "step": 524,
+   "action": 4,
+   "loss": 0.01428
+  },
+  {
+   "step": 525,
+   "action": 1,
+   "loss": 0.00692
+  },
+  {
+   "step": 526,
+   "action": 4,
+   "loss": 0.02459
+  },
+  {
+   "step": 527,
+   "action": 1,
+   "loss": 0.00425
+  },
+  {
+   "step": 528,
+   "action": 4,
+   "loss": 0.01223
+  },
+  {
+   "step": 529,
+   "action": 1,
+   "loss": 0.00603
+  },
+  {
+   "step": 530,
+   "action": 4,
+   "loss": 0.019
+  },
+  {
+   "step": 531,
+   "action": 1,
+   "loss": 0.00426
+  },
+  {
+   "step": 532,
+   "action": 4,
+   "loss": 0.01428
+  },
+  {
+   "step": 533,
+   "action": 1,
+   "loss": 0.00688
+  },
+  {
+   "step": 534,
+   "action": 4,
+   "loss": 0.02458
+  },
+  {
+   "step": 535,
+   "action": 1,
+   "loss": 0.00419
+  },
+  {
+   "step": 536,
+   "action": 4,
+   "loss": 0.01221
+  },
+  {
+   "step": 537,
+   "action": 1,
+   "loss": 0.006
+  },
+  {
+   "step": 538,
+   "action": 4,
+   "loss": 0.019
+  },
+  {
+   "step": 539,
+   "action": 1,
+   "loss": 0.00386
+  },
+  {
+   "step": 540,
+   "action": 4,
+   "loss": 0.01428
+  },
+  {
+   "step": 541,
+   "action": 1,
+   "loss": 0.00684
+  },
+  {
+   "step": 542,
+   "action": 4,
+   "loss": 0.02457
+  },
+  {
+   "step": 543,
+   "action": 1,
+   "loss": 0.00412
+  },
+  {
+   "step": 544,
+   "action": 4,
+   "loss": 0.01218
+  },
+  {
+   "step": 545,
+   "action": 1,
+   "loss": 0.00597
+  },
+  {
+   "step": 546,
+   "action": 4,
+   "loss": 0.01899
+  },
+  {
+   "step": 547,
+   "action": 1,
+   "loss": 0.00347
+  },
+  {
+   "step": 548,
+   "action": 4,
+   "loss": 0.01428
+  },
+  {
+   "step": 549,
+   "action": 1,
+   "loss": 0.0068
+  },
+  {
+   "step": 550,
+   "action": 4,
+   "loss": 0.02457
+  },
+  {
+   "step": 551,
+   "action": 1,
+   "loss": 0.00405
+  },
+  {
+   "step": 552,
+   "action": 4,
+   "loss": 0.01215
+  },
+  {
+   "step": 553,
+   "action": 1,
+   "loss": 0.00595
+  },
+  {
+   "step": 554,
+   "action": 4,
+   "loss": 0.01898
+  },
+  {
+   "step": 555,
+   "action": 1,
+   "loss": 0.0031
+  },
+  {
+   "step": 556,
+   "action": 4,
+   "loss": 0.01428
+  },
+  {
+   "step": 557,
+   "action": 1,
+   "loss": 0.00676
+  },
+  {
+   "step": 558,
+   "action": 4,
+   "loss": 0.02456
+  },
+  {
+   "step": 559,
+   "action": 1,
+   "loss": 0.00398
+  },
+  {
+   "step": 560,
+   "action": 4,
+   "loss": 0.01212
+  },
+  {
+   "step": 561,
+   "action": 1,
+   "loss": 0.00593
+  },
+  {
+   "step": 562,
+   "action": 4,
+   "loss": 0.01897
+  },
+  {
+   "step": 563,
+   "action": 1,
+   "loss": 0.00275
+  },
+  {
+   "step": 564,
+   "action": 4,
+   "loss": 0.01428
+  },
+  {
+   "step": 565,
+   "action": 1,
+   "loss": 0.00673
+  },
+  {
+   "step": 566,
+   "action": 4,
+   "loss": 0.02455
+  },
+  {
+   "step": 567,
+   "action": 1,
+   "loss": 0.00391
+  },
+  {
+   "step": 568,
+   "action": 4,
+   "loss": 0.01208
+  },
+  {
+   "step": 569,
+   "action": 1,
+   "loss": 0.00591
+  },
+  {
+   "step": 570,
+   "action": 4,
+   "loss": 0.01897
+  },
+  {
+   "step": 571,
+   "action": 1,
+   "loss": 0.00242
+  },
+  {
+   "step": 572,
+   "action": 4,
+   "loss": 0.01428
+  },
+  {
+   "step": 573,
+   "action": 1,
+   "loss": 0.0067
+  },
+  {
+   "step": 574,
+   "action": 4,
+   "loss": 0.02453
+  },
+  {
+   "step": 575,
+   "action": 1,
+   "loss": 0.00385
+  },
+  {
+   "step": 576,
+   "action": 4,
+   "loss": 0.01203
+  },
+  {
+   "step": 577,
+   "action": 1,
+   "loss": 0.00589
+  },
+  {
+   "step": 578,
+   "action": 4,
+   "loss": 0.01896
+  },
+  {
+   "step": 579,
+   "action": 1,
+   "loss": 0.00212
+  },
+  {
+   "step": 580,
+   "action": 4,
+   "loss": 0.01428
+  },
+  {
+   "step": 581,
+   "action": 1,
+   "loss": 0.00668
+  },
+  {
+   "step": 582,
+   "action": 4,
+   "loss": 0.02452
+  },
+  {
+   "step": 583,
+   "action": 1,
+   "loss": 0.00379
+  },
+  {
+   "step": 584,
+   "action": 4,
+   "loss": 0.01197
+  },
+  {
+   "step": 585,
+   "action": 1,
+   "loss": 0.00587
+  },
+  {
+   "step": 586,
+   "action": 4,
+   "loss": 0.01895
+  },
+  {
+   "step": 587,
+   "action": 1,
+   "loss": 0.00185
+  },
+  {
+   "step": 588,
+   "action": 4,
+   "loss": 0.01428
+  },
+  {
+   "step": 589,
+   "action": 1,
+   "loss": 0.00666
+  },
+  {
+   "step": 590,
+   "action": 4,
+   "loss": 0.02451
+  },
+  {
+   "step": 591,
+   "action": 1,
+   "loss": 0.00373
+  },
+  {
+   "step": 592,
+   "action": 4,
+   "loss": 0.0119
+  },
+  {
+   "step": 593,
+   "action": 1,
+   "loss": 0.00586
+  },
+  {
+   "step": 594,
+   "action": 4,
+   "loss": 0.01894
+  },
+  {
+   "step": 595,
+   "action": 1,
+   "loss": 0.0016
+  },
+  {
+   "step": 596,
+   "action": 4,
+   "loss": 0.01428
+  },
+  {
+   "step": 597,
+   "action": 1,
+   "loss": 0.00664
+  },
+  {
+   "step": 598,
+   "action": 4,
+   "loss": 0.02449
+  },
+  {
+   "step": 599,
+   "action": 1,
+   "loss": 0.00368
+  },
+  {
+   "step": 600,
+   "action": 4,
+   "loss": 0.01183
+  },
+  {
+   "step": 601,
+   "action": 1,
+   "loss": 0.00585
+  },
+  {
+   "step": 602,
+   "action": 4,
+   "loss": 0.01892
+  },
+  {
+   "step": 603,
+   "action": 1,
+   "loss": 0.00139
+  },
+  {
+   "step": 604,
+   "action": 4,
+   "loss": 0.01428
+  },
+  {
+   "step": 605,
+   "action": 1,
+   "loss": 0.00663
+  },
+  {
+   "step": 606,
+   "action": 4,
+   "loss": 0.02448
+  },
+  {
+   "step": 607,
+   "action": 1,
+   "loss": 0.00364
+  },
+  {
+   "step": 608,
+   "action": 4,
+   "loss": 0.01174
+  },
+  {
+   "step": 609,
+   "action": 1,
+   "loss": 0.00583
+  },
+  {
+   "step": 610,
+   "action": 4,
+   "loss": 0.01891
+  },
+  {
+   "step": 611,
+   "action": 1,
+   "loss": 0.0012
+  },
+  {
+   "step": 612,
+   "action": 4,
+   "loss": 0.01428
+  },
+  {
+   "step": 613,
+   "action": 1,
+   "loss": 0.00662
+  },
+  {
+   "step": 614,
+   "action": 4,
+   "loss": 0.02446
+  },
+  {
+   "step": 615,
+   "action": 1,
+   "loss": 0.0036
+  },
+  {
+   "step": 616,
+   "action": 4,
+   "loss": 0.01164
+  },
+  {
+   "step": 617,
+   "action": 1,
+   "loss": 0.00582
+  },
+  {
+   "step": 618,
+   "action": 4,
+   "loss": 0.01889
+  },
+  {
+   "step": 619,
+   "action": 1,
+   "loss": 0.00103
+  },
+  {
+   "step": 620,
+   "action": 4,
+   "loss": 0.01428
+  },
+  {
+   "step": 621,
+   "action": 1,
+   "loss": 0.00662
+  },
+  {
+   "step": 622,
+   "action": 4,
+   "loss": 0.02445
+  },
+  {
+   "step": 623,
+   "action": 1,
+   "loss": 0.00356
+  },
+  {
+   "step": 624,
+   "action": 4,
+   "loss": 0.01153
+  },
+  {
+   "step": 625,
+   "action": 1,
+   "loss": 0.00581
+  },
+  {
+   "step": 626,
+   "action": 4,
+   "loss": 0.01887
+  },
+  {
+   "step": 627,
+   "action": 1,
+   "loss": 0.00089
+  },
+  {
+   "step": 628,
+   "action": 4,
+   "loss": 0.01428
+  },
+  {
+   "step": 629,
+   "action": 1,
+   "loss": 0.00662
+  },
+  {
+   "step": 630,
+   "action": 4,
+   "loss": 0.02443
+  },
+  {
+   "step": 631,
+   "action": 1,
+   "loss": 0.00353
+  },
+  {
+   "step": 632,
+   "action": 4,
+   "loss": 0.01141
+  },
+  {
+   "step": 633,
+   "action": 1,
+   "loss": 0.0058
+  },
+  {
+   "step": 634,
+   "action": 4,
+   "loss": 0.01885
+  },
+  {
+   "step": 635,
+   "action": 1,
+   "loss": 0.00078
+  },
+  {
+   "step": 636,
+   "action": 4,
+   "loss": 0.01428
+  },
+  {
+   "step": 637,
+   "action": 1,
+   "loss": 0.00662
+  },
+  {
+   "step": 638,
+   "action": 4,
+   "loss": 0.02441
+  },
+  {
+   "step": 639,
+   "action": 1,
+   "loss": 0.0035
+  },
+  {
+   "step": 640,
+   "action": 4,
+   "loss": 0.01128
+  },
+  {
+   "step": 641,
+   "action": 1,
+   "loss": 0.00579
+  },
+  {
+   "step": 642,
+   "action": 4,
+   "loss": 0.01882
+  },
+  {
+   "step": 643,
+   "action": 1,
+   "loss": 0.00068
+  },
+  {
+   "step": 644,
+   "action": 4,
+   "loss": 0.01428
+  },
+  {
+   "step": 645,
+   "action": 1,
+   "loss": 0.00663
+  },
+  {
+   "step": 646,
+   "action": 4,
+   "loss": 0.02439
+  },
+  {
+   "step": 647,
+   "action": 1,
+   "loss": 0.00348
+  },
+  {
+   "step": 648,
+   "action": 4,
+   "loss": 0.01115
+  },
+  {
+   "step": 649,
+   "action": 1,
+   "loss": 0.00578
+  },
+  {
+   "step": 650,
+   "action": 4,
+   "loss": 0.0188
+  },
+  {
+   "step": 651,
+   "action": 1,
+   "loss": 0.0006
+  },
+  {
+   "step": 652,
+   "action": 4,
+   "loss": 0.01428
+  },
+  {
+   "step": 653,
+   "action": 1,
+   "loss": 0.00663
+  },
+  {
+   "step": 654,
+   "action": 4,
+   "loss": 0.02436
+  },
+  {
+   "step": 655,
+   "action": 1,
+   "loss": 0.00347
+  },
+  {
+   "step": 656,
+   "action": 4,
+   "loss": 0.01101
+  },
+  {
+   "step": 657,
+   "action": 1,
+   "loss": 0.00577
+  },
+  {
+   "step": 658,
+   "action": 4,
+   "loss": 0.01877
+  },
+  {
+   "step": 659,
+   "action": 1,
+   "loss": 0.00053
+  },
+  {
+   "step": 660,
+   "action": 4,
+   "loss": 0.01428
+  },
+  {
+   "step": 661,
+   "action": 1,
+   "loss": 0.00664
+  },
+  {
+   "step": 662,
+   "action": 4,
+   "loss": 0.02433
+  },
+  {
+   "step": 663,
+   "action": 1,
+   "loss": 0.00345
+  },
+  {
+   "step": 664,
+   "action": 4,
+   "loss": 0.01086
+  },
+  {
+   "step": 665,
+   "action": 1,
+   "loss": 0.00576
+  },
+  {
+   "step": 666,
+   "action": 4,
+   "loss": 0.01875
+  },
+  {
+   "step": 667,
+   "action": 1,
+   "loss": 0.00048
+  },
+  {
+   "step": 668,
+   "action": 4,
+   "loss": 0.01429
+  },
+  {
+   "step": 669,
+   "action": 1,
+   "loss": 0.00665
+  },
+  {
+   "step": 670,
+   "action": 4,
+   "loss": 0.0243
+  },
+  {
+   "step": 671,
+   "action": 1,
+   "loss": 0.00344
+  },
+  {
+   "step": 672,
+   "action": 4,
+   "loss": 0.0107
+  },
+  {
+   "step": 673,
+   "action": 1,
+   "loss": 0.00575
+  },
+  {
+   "step": 674,
+   "action": 4,
+   "loss": 0.01872
+  },
+  {
+   "step": 675,
+   "action": 1,
+   "loss": 0.00044
+  },
+  {
+   "step": 676,
+   "action": 4,
+   "loss": 0.01429
+  },
+  {
+   "step": 677,
+   "action": 1,
+   "loss": 0.00665
+  },
+  {
+   "step": 678,
+   "action": 4,
+   "loss": 0.02427
+  },
+  {
+   "step": 679,
+   "action": 1,
+   "loss": 0.00344
+  },
+  {
+   "step": 680,
+   "action": 4,
+   "loss": 0.01054
+  },
+  {
+   "step": 681,
+   "action": 1,
+   "loss": 0.00575
+  },
+  {
+   "step": 682,
+   "action": 4,
+   "loss": 0.01868
+  },
+  {
+   "step": 683,
+   "action": 1,
+   "loss": 0.00041
+  },
+  {
+   "step": 684,
+   "action": 4,
+   "loss": 0.01429
+  },
+  {
+   "step": 685,
+   "action": 1,
+   "loss": 0.00666
+  },
+  {
+   "step": 686,
+   "action": 4,
+   "loss": 0.02423
+  },
+  {
+   "step": 687,
+   "action": 1,
+   "loss": 0.00344
+  },
+  {
+   "step": 688,
+   "action": 4,
+   "loss": 0.01038
+  },
+  {
+   "step": 689,
+   "action": 1,
+   "loss": 0.00574
+  },
+  {
+   "step": 690,
+   "action": 4,
+   "loss": 0.01865
+  },
+  {
+   "step": 691,
+   "action": 1,
+   "loss": 0.0004
+  },
+  {
+   "step": 692,
+   "action": 4,
+   "loss": 0.01429
+  },
+  {
+   "step": 693,
+   "action": 1,
+   "loss": 0.00667
+  },
+  {
+   "step": 694,
+   "action": 4,
+   "loss": 0.02419
+  },
+  {
+   "step": 695,
+   "action": 1,
+   "loss": 0.00343
+  },
+  {
+   "step": 696,
+   "action": 4,
+   "loss": 0.0102
+  },
+  {
+   "step": 697,
+   "action": 1,
+   "loss": 0.00573
+  },
+  {
+   "step": 698,
+   "action": 4,
+   "loss": 0.0186
+  },
+  {
+   "step": 699,
+   "action": 1,
+   "loss": 0.00039
+  },
+  {
+   "step": 700,
+   "action": 4,
+   "loss": 0.01429
+  },
+  {
+   "step": 701,
+   "action": 1,
+   "loss": 0.00668
+  },
+  {
+   "step": 702,
+   "action": 4,
+   "loss": 0.02414
+  },
+  {
+   "step": 703,
+   "action": 1,
+   "loss": 0.00344
+  },
+  {
+   "step": 704,
+   "action": 4,
+   "loss": 0.01002
+  },
+  {
+   "step": 705,
+   "action": 1,
+   "loss": 0.00572
+  },
+  {
+   "step": 706,
+   "action": 4,
+   "loss": 0.01856
+  },
+  {
+   "step": 707,
+   "action": 1,
+   "loss": 0.0004
+  },
+  {
+   "step": 708,
+   "action": 4,
+   "loss": 0.01429
+  },
+  {
+   "step": 709,
+   "action": 1,
+   "loss": 0.00669
+  },
+  {
+   "step": 710,
+   "action": 4,
+   "loss": 0.0241
+  },
+  {
+   "step": 711,
+   "action": 1,
+   "loss": 0.00344
+  },
+  {
+   "step": 712,
+   "action": 4,
+   "loss": 0.00983
+  },
+  {
+   "step": 713,
+   "action": 1,
+   "loss": 0.00571
+  },
+  {
+   "step": 714,
+   "action": 4,
+   "loss": 0.01852
+  },
+  {
+   "step": 715,
+   "action": 1,
+   "loss": 0.00041
+  },
+  {
+   "step": 716,
+   "action": 4,
+   "loss": 0.0143
+  },
+  {
+   "step": 717,
+   "action": 1,
+   "loss": 0.0067
+  },
+  {
+   "step": 718,
+   "action": 4,
+   "loss": 0.02405
+  },
+  {
+   "step": 719,
+   "action": 1,
+   "loss": 0.00346
+  },
+  {
+   "step": 720,
+   "action": 4,
+   "loss": 0.00962
+  },
+  {
+   "step": 721,
+   "action": 1,
+   "loss": 0.0057
+  },
+  {
+   "step": 722,
+   "action": 4,
+   "loss": 0.01847
+  },
+  {
+   "step": 723,
+   "action": 1,
+   "loss": 0.00044
+  },
+  {
+   "step": 724,
+   "action": 4,
+   "loss": 0.0143
+  },
+  {
+   "step": 725,
+   "action": 1,
+   "loss": 0.00672
+  },
+  {
+   "step": 726,
+   "action": 4,
+   "loss": 0.024
+  },
+  {
+   "step": 727,
+   "action": 1,
+   "loss": 0.00347
+  },
+  {
+   "step": 728,
+   "action": 4,
+   "loss": 0.0094
+  },
+  {
+   "step": 729,
+   "action": 1,
+   "loss": 0.0057
+  },
+  {
+   "step": 730,
+   "action": 4,
+   "loss": 0.01844
+  },
+  {
+   "step": 731,
+   "action": 1,
+   "loss": 0.00047
+  },
+  {
+   "step": 732,
+   "action": 4,
+   "loss": 0.01431
+  },
+  {
+   "step": 733,
+   "action": 1,
+   "loss": 0.00674
+  },
+  {
+   "step": 734,
+   "action": 4,
+   "loss": 0.02395
+  },
+  {
+   "step": 735,
+   "action": 1,
+   "loss": 0.00348
+  },
+  {
+   "step": 736,
+   "action": 4,
+   "loss": 0.00916
+  },
+  {
+   "step": 737,
+   "action": 1,
+   "loss": 0.00568
+  },
+  {
+   "step": 738,
+   "action": 4,
+   "loss": 0.0184
+  },
+  {
+   "step": 739,
+   "action": 1,
+   "loss": 0.00051
+  },
+  {
+   "step": 740,
+   "action": 4,
+   "loss": 0.01431
+  },
+  {
+   "step": 741,
+   "action": 1,
+   "loss": 0.00676
+  },
+  {
+   "step": 742,
+   "action": 4,
+   "loss": 0.02388
+  },
+  {
+   "step": 743,
+   "action": 1,
+   "loss": 0.00348
+  },
+  {
+   "step": 744,
+   "action": 4,
+   "loss": 0.00893
+  },
+  {
+   "step": 745,
+   "action": 1,
+   "loss": 0.00567
+  },
+  {
+   "step": 746,
+   "action": 4,
+   "loss": 0.01836
+  },
+  {
+   "step": 747,
+   "action": 1,
+   "loss": 0.00056
+  },
+  {
+   "step": 748,
+   "action": 4,
+   "loss": 0.01432
+  },
+  {
+   "step": 749,
+   "action": 1,
+   "loss": 0.00677
+  },
+  {
+   "step": 750,
+   "action": 4,
+   "loss": 0.0238
+  },
+  {
+   "step": 751,
+   "action": 1,
+   "loss": 0.00348
+  },
+  {
+   "step": 752,
+   "action": 4,
+   "loss": 0.0087
+  },
+  {
+   "step": 753,
+   "action": 1,
+   "loss": 0.00567
+  },
+  {
+   "step": 754,
+   "action": 4,
+   "loss": 0.01832
+  },
+  {
+   "step": 755,
+   "action": 1,
+   "loss": 0.00062
+  },
+  {
+   "step": 756,
+   "action": 4,
+   "loss": 0.01432
+  },
+  {
+   "step": 757,
+   "action": 1,
+   "loss": 0.00678
+  },
+  {
+   "step": 758,
+   "action": 4,
+   "loss": 0.02372
+  },
+  {
+   "step": 759,
+   "action": 1,
+   "loss": 0.00349
+  },
+  {
+   "step": 760,
+   "action": 4,
+   "loss": 0.00847
+  },
+  {
+   "step": 761,
+   "action": 1,
+   "loss": 0.00568
+  },
+  {
+   "step": 762,
+   "action": 4,
+   "loss": 0.01827
+  },
+  {
+   "step": 763,
+   "action": 1,
+   "loss": 0.00068
+  },
+  {
+   "step": 764,
+   "action": 4,
+   "loss": 0.01431
+  },
+  {
+   "step": 765,
+   "action": 1,
+   "loss": 0.00679
+  },
+  {
+   "step": 766,
+   "action": 4,
+   "loss": 0.02365
+  },
+  {
+   "step": 767,
+   "action": 1,
+   "loss": 0.00349
+  },
+  {
+   "step": 768,
+   "action": 4,
+   "loss": 0.00822
+  },
+  {
+   "step": 769,
+   "action": 1,
+   "loss": 0.00568
+  },
+  {
+   "step": 770,
+   "action": 4,
+   "loss": 0.01821
+  },
+  {
+   "step": 771,
+   "action": 1,
+   "loss": 0.00074
+  },
+  {
+   "step": 772,
+   "action": 4,
+   "loss": 0.01431
+  },
+  {
+   "step": 773,
+   "action": 1,
+   "loss": 0.00678
+  },
+  {
+   "step": 774,
+   "action": 4,
+   "loss": 0.02356
+  },
+  {
+   "step": 775,
+   "action": 1,
+   "loss": 0.00351
+  },
+  {
+   "step": 776,
+   "action": 4,
+   "loss": 0.00796
+  },
+  {
+   "step": 777,
+   "action": 1,
+   "loss": 0.00568
+  },
+  {
+   "step": 778,
+   "action": 4,
+   "loss": 0.01814
+  },
+  {
+   "step": 779,
+   "action": 1,
+   "loss": 0.00081
+  },
+  {
+   "step": 780,
+   "action": 4,
+   "loss": 0.01431
+  },
+  {
+   "step": 781,
+   "action": 1,
+   "loss": 0.00679
+  },
+  {
+   "step": 782,
+   "action": 4,
+   "loss": 0.02348
+  },
+  {
+   "step": 783,
+   "action": 1,
+   "loss": 0.00352
+  },
+  {
+   "step": 784,
+   "action": 4,
+   "loss": 0.0077
+  },
+  {
+   "step": 785,
+   "action": 1,
+   "loss": 0.00568
+  },
+  {
+   "step": 786,
+   "action": 4,
+   "loss": 0.01807
+  },
+  {
+   "step": 787,
+   "action": 1,
+   "loss": 0.00089
+  },
+  {
+   "step": 788,
+   "action": 4,
+   "loss": 0.01431
+  },
+  {
+   "step": 789,
+   "action": 1,
+   "loss": 0.0068
+  },
+  {
+   "step": 790,
+   "action": 4,
+   "loss": 0.02339
+  },
+  {
+   "step": 791,
+   "action": 1,
+   "loss": 0.00355
+  },
+  {
+   "step": 792,
+   "action": 4,
+   "loss": 0.00742
+  },
+  {
+   "step": 793,
+   "action": 1,
+   "loss": 0.00567
+  },
+  {
+   "step": 794,
+   "action": 4,
+   "loss": 0.01798
+  },
+  {
+   "step": 795,
+   "action": 1,
+   "loss": 0.00096
+  },
+  {
+   "step": 796,
+   "action": 4,
+   "loss": 0.01433
+  },
+  {
+   "step": 797,
+   "action": 1,
+   "loss": 0.00681
+  },
+  {
+   "step": 798,
+   "action": 4,
+   "loss": 0.02331
+  },
+  {
+   "step": 799,
+   "action": 1,
+   "loss": 0.00357
+  },
+  {
+   "step": 800,
+   "action": 4,
+   "loss": 0.00712
+  },
+  {
+   "step": 801,
+   "action": 1,
+   "loss": 0.00566
+  },
+  {
+   "step": 802,
+   "action": 4,
+   "loss": 0.01789
+  },
+  {
+   "step": 803,
+   "action": 1,
+   "loss": 0.00104
+  },
+  {
+   "step": 804,
+   "action": 4,
+   "loss": 0.01435
+  },
+  {
+   "step": 805,
+   "action": 1,
+   "loss": 0.00684
+  },
+  {
+   "step": 806,
+   "action": 4,
+   "loss": 0.02322
+  },
+  {
+   "step": 807,
+   "action": 1,
+   "loss": 0.0036
+  },
+  {
+   "step": 808,
+   "action": 4,
+   "loss": 0.00681
+  },
+  {
+   "step": 809,
+   "action": 1,
+   "loss": 0.00564
+  },
+  {
+   "step": 810,
+   "action": 4,
+   "loss": 0.01779
+  },
+  {
+   "step": 811,
+   "action": 1,
+   "loss": 0.00113
+  },
+  {
+   "step": 812,
+   "action": 4,
+   "loss": 0.01437
+  },
+  {
+   "step": 813,
+   "action": 1,
+   "loss": 0.00688
+  },
+  {
+   "step": 814,
+   "action": 4,
+   "loss": 0.02314
+  },
+  {
+   "step": 815,
+   "action": 1,
+   "loss": 0.00363
+  },
+  {
+   "step": 816,
+   "action": 4,
+   "loss": 0.00648
+  },
+  {
+   "step": 817,
+   "action": 1,
+   "loss": 0.00563
+  },
+  {
+   "step": 818,
+   "action": 4,
+   "loss": 0.01769
+  },
+  {
+   "step": 819,
+   "action": 1,
+   "loss": 0.00121
+  },
+  {
+   "step": 820,
+   "action": 4,
+   "loss": 0.01439
+  },
+  {
+   "step": 821,
+   "action": 1,
+   "loss": 0.00692
+  },
+  {
+   "step": 822,
+   "action": 4,
+   "loss": 0.02305
+  },
+  {
+   "step": 823,
+   "action": 1,
+   "loss": 0.00366
+  },
+  {
+   "step": 824,
+   "action": 4,
+   "loss": 0.00613
+  },
+  {
+   "step": 825,
+   "action": 1,
+   "loss": 0.00562
+  },
+  {
+   "step": 826,
+   "action": 4,
+   "loss": 0.01759
+  },
+  {
+   "step": 827,
+   "action": 1,
+   "loss": 0.00129
+  },
+  {
+   "step": 828,
+   "action": 4,
+   "loss": 0.01441
+  },
+  {
+   "step": 829,
+   "action": 1,
+   "loss": 0.00696
+  },
+  {
+   "step": 830,
+   "action": 4,
+   "loss": 0.02295
+  },
+  {
+   "step": 831,
+   "action": 1,
+   "loss": 0.0037
+  },
+  {
+   "step": 832,
+   "action": 4,
+   "loss": 0.00578
+  },
+  {
+   "step": 833,
+   "action": 1,
+   "loss": 0.00562
+  },
+  {
+   "step": 834,
+   "action": 4,
+   "loss": 0.01749
+  },
+  {
+   "step": 835,
+   "action": 1,
+   "loss": 0.00138
+  },
+  {
+   "step": 836,
+   "action": 4,
+   "loss": 0.01444
+  },
+  {
+   "step": 837,
+   "action": 1,
+   "loss": 0.00703
+  },
+  {
+   "step": 838,
+   "action": 4,
+   "loss": 0.02283
+  },
+  {
+   "step": 839,
+   "action": 1,
+   "loss": 0.00373
+  },
+  {
+   "step": 840,
+   "action": 4,
+   "loss": 0.00542
+  },
+  {
+   "step": 841,
+   "action": 1,
+   "loss": 0.00563
+  },
+  {
+   "step": 842,
+   "action": 4,
+   "loss": 0.01741
+  },
+  {
+   "step": 843,
+   "action": 1,
+   "loss": 0.00147
+  },
+  {
+   "step": 844,
+   "action": 4,
+   "loss": 0.01448
+  },
+  {
+   "step": 845,
+   "action": 1,
+   "loss": 0.00712
+  },
+  {
+   "step": 846,
+   "action": 4,
+   "loss": 0.02269
+  },
+  {
+   "step": 847,
+   "action": 1,
+   "loss": 0.00375
+  },
+  {
+   "step": 848,
+   "action": 4,
+   "loss": 0.00507
+  },
+  {
+   "step": 849,
+   "action": 1,
+   "loss": 0.00568
+  },
+  {
+   "step": 850,
+   "action": 4,
+   "loss": 0.0174
+  },
+  {
+   "step": 851,
+   "action": 1,
+   "loss": 0.00155
+  },
+  {
+   "step": 852,
+   "action": 4,
+   "loss": 0.01451
+  },
+  {
+   "step": 853,
+   "action": 1,
+   "loss": 0.00725
+  },
+  {
+   "step": 854,
+   "action": 4,
+   "loss": 0.02251
+  },
+  {
+   "step": 855,
+   "action": 1,
+   "loss": 0.00374
+  },
+  {
+   "step": 856,
+   "action": 4,
+   "loss": 0.00472
+  },
+  {
+   "step": 857,
+   "action": 1,
+   "loss": 0.00577
+  },
+  {
+   "step": 858,
+   "action": 4,
+   "loss": 0.01752
+  },
+  {
+   "step": 859,
+   "action": 1,
+   "loss": 0.00163
+  },
+  {
+   "step": 860,
+   "action": 4,
+   "loss": 0.01448
+  },
+  {
+   "step": 861,
+   "action": 1,
+   "loss": 0.00733
+  },
+  {
+   "step": 862,
+   "action": 4,
+   "loss": 0.02229
+  },
+  {
+   "step": 863,
+   "action": 1,
+   "loss": 0.00371
+  },
+  {
+   "step": 864,
+   "action": 4,
+   "loss": 0.00441
+  },
+  {
+   "step": 865,
+   "action": 1,
+   "loss": 0.00586
+  },
+  {
+   "step": 866,
+   "action": 4,
+   "loss": 0.01774
+  },
+  {
+   "step": 867,
+   "action": 1,
+   "loss": 0.00172
+  },
+  {
+   "step": 868,
+   "action": 4,
+   "loss": 0.01434
+  },
+  {
+   "step": 869,
+   "action": 1,
+   "loss": 0.00718
+  },
+  {
+   "step": 870,
+   "action": 4,
+   "loss": 0.02201
+  },
+  {
+   "step": 871,
+   "action": 1,
+   "loss": 0.00374
+  },
+  {
+   "step": 872,
+   "action": 4,
+   "loss": 0.00428
+  },
+  {
+   "step": 873,
+   "action": 1,
+   "loss": 0.00581
+  },
+  {
+   "step": 874,
+   "action": 4,
+   "loss": 0.01778
+  },
+  {
+   "step": 875,
+   "action": 1,
+   "loss": 0.00182
+  },
+  {
+   "step": 876,
+   "action": 4,
+   "loss": 0.01426
+  },
+  {
+   "step": 877,
+   "action": 1,
+   "loss": 0.00686
+  },
+  {
+   "step": 878,
+   "action": 4,
+   "loss": 0.02165
+  },
+  {
+   "step": 879,
+   "action": 1,
+   "loss": 0.00382
+  },
+  {
+   "step": 880,
+   "action": 4,
+   "loss": 0.00448
+  },
+  {
+   "step": 881,
+   "action": 1,
+   "loss": 0.00576
+  },
+  {
+   "step": 882,
+   "action": 4,
+   "loss": 0.01748
+  },
+  {
+   "step": 883,
+   "action": 1,
+   "loss": 0.0019
+  },
+  {
+   "step": 884,
+   "action": 4,
+   "loss": 0.0144
+  },
+  {
+   "step": 885,
+   "action": 1,
+   "loss": 0.00685
+  },
+  {
+   "step": 886,
+   "action": 4,
+   "loss": 0.02149
+  },
+  {
+   "step": 887,
+   "action": 1,
+   "loss": 0.00377
+  },
+  {
+   "step": 888,
+   "action": 4,
+   "loss": 0.00472
+  },
+  {
+   "step": 889,
+   "action": 1,
+   "loss": 0.00595
+  },
+  {
+   "step": 890,
+   "action": 4,
+   "loss": 0.01727
+  },
+  {
+   "step": 891,
+   "action": 1,
+   "loss": 0.00186
+  },
+  {
+   "step": 892,
+   "action": 4,
+   "loss": 0.01449
+  },
+  {
+   "step": 893,
+   "action": 1,
+   "loss": 0.00713
+  },
+  {
+   "step": 894,
+   "action": 4,
+   "loss": 0.02218
+  },
+  {
+   "step": 895,
+   "action": 1,
+   "loss": 0.00368
+  },
+  {
+   "step": 896,
+   "action": 4,
+   "loss": 0.00457
+  },
+  {
+   "step": 897,
+   "action": 1,
+   "loss": 0.0063
+  },
+  {
+   "step": 898,
+   "action": 4,
+   "loss": 0.01743
+  },
+  {
+   "step": 899,
+   "action": 1,
+   "loss": 0.00178
+  },
+  {
+   "step": 900,
+   "action": 4,
+   "loss": 0.01433
+  },
+  {
+   "step": 901,
+   "action": 1,
+   "loss": 0.0071
+  },
+  {
+   "step": 902,
+   "action": 4,
+   "loss": 0.02355
+  },
+  {
+   "step": 903,
+   "action": 1,
+   "loss": 0.0039
+  },
+  {
+   "step": 904,
+   "action": 4,
+   "loss": 0.00361
+  },
+  {
+   "step": 905,
+   "action": 1,
+   "loss": 0.006
+  },
+  {
+   "step": 906,
+   "action": 4,
+   "loss": 0.01696
+  },
+  {
+   "step": 907,
+   "action": 1,
+   "loss": 0.00193
+  },
+  {
+   "step": 908,
+   "action": 4,
+   "loss": 0.01495
+  },
+  {
+   "step": 909,
+   "action": 1,
+   "loss": 0.00693
+  },
+  {
+   "step": 910,
+   "action": 4,
+   "loss": 0.02322
+  },
+  {
+   "step": 911,
+   "action": 1,
+   "loss": 0.00437
+  },
+  {
+   "step": 912,
+   "action": 4,
+   "loss": 0.00284
+  },
+  {
+   "step": 913,
+   "action": 1,
+   "loss": 0.00561
+  },
+  {
+   "step": 914,
+   "action": 4,
+   "loss": 0.01589
+  },
+  {
+   "step": 915,
+   "action": 1,
+   "loss": 0.00181
+  },
+  {
+   "step": 916,
+   "action": 4,
+   "loss": 0.01551
+  },
+  {
+   "step": 917,
+   "action": 1,
+   "loss": 0.00782
+  },
+  {
+   "step": 918,
+   "action": 4,
+   "loss": 0.02198
+  },
+  {
+   "step": 919,
+   "action": 1,
+   "loss": 0.00388
+  },
+  {
+   "step": 920,
+   "action": 4,
+   "loss": 0.00249
+  },
+  {
+   "step": 921,
+   "action": 1,
+   "loss": 0.00606
+  },
+  {
+   "step": 922,
+   "action": 4,
+   "loss": 0.01691
+  },
+  {
+   "step": 923,
+   "action": 1,
+   "loss": 0.0018
+  },
+  {
+   "step": 924,
+   "action": 4,
+   "loss": 0.01467
+  },
+  {
+   "step": 925,
+   "action": 1,
+   "loss": 0.00818
+  },
+  {
+   "step": 926,
+   "action": 4,
+   "loss": 0.02169
+  },
+  {
+   "step": 927,
+   "action": 1,
+   "loss": 0.00379
+  },
+  {
+   "step": 928,
+   "action": 4,
+   "loss": 0.00257
+  },
+  {
+   "step": 929,
+   "action": 1,
+   "loss": 0.00585
+  },
+  {
+   "step": 930,
+   "action": 4,
+   "loss": 0.01683
+  },
+  {
+   "step": 931,
+   "action": 1,
+   "loss": 0.00184
+  },
+  {
+   "step": 932,
+   "action": 4,
+   "loss": 0.01414
+  },
+  {
+   "step": 933,
+   "action": 1,
+   "loss": 0.00739
+  },
+  {
+   "step": 934,
+   "action": 4,
+   "loss": 0.0212
+  },
+  {
+   "step": 935,
+   "action": 1,
+   "loss": 0.0037
+  },
+  {
+   "step": 936,
+   "action": 4,
+   "loss": 0.00274
+  },
+  {
+   "step": 937,
+   "action": 1,
+   "loss": 0.00583
+  },
+  {
+   "step": 938,
+   "action": 4,
+   "loss": 0.0162
+  },
+  {
+   "step": 939,
+   "action": 1,
+   "loss": 0.00169
+  },
+  {
+   "step": 940,
+   "action": 4,
+   "loss": 0.01406
+  },
+  {
+   "step": 941,
+   "action": 1,
+   "loss": 0.00723
+  },
+  {
+   "step": 942,
+   "action": 4,
+   "loss": 0.02098
+  },
+  {
+   "step": 943,
+   "action": 1,
+   "loss": 0.00377
+  },
+  {
+   "step": 944,
+   "action": 4,
+   "loss": 0.00221
+  },
+  {
+   "step": 945,
+   "action": 1,
+   "loss": 0.00569
+  },
+  {
+   "step": 946,
+   "action": 4,
+   "loss": 0.0161
+  },
+  {
+   "step": 947,
+   "action": 1,
+   "loss": 0.0017
+  },
+  {
+   "step": 948,
+   "action": 4,
+   "loss": 0.01411
+  },
+  {
+   "step": 949,
+   "action": 1,
+   "loss": 0.00705
+  },
+  {
+   "step": 950,
+   "action": 4,
+   "loss": 0.02055
+  },
+  {
+   "step": 951,
+   "action": 1,
+   "loss": 0.0038
+  },
+  {
+   "step": 952,
+   "action": 4,
+   "loss": 0.00194
+  },
+  {
+   "step": 953,
+   "action": 1,
+   "loss": 0.0056
+  },
+  {
+   "step": 954,
+   "action": 4,
+   "loss": 0.01593
+  },
+  {
+   "step": 955,
+   "action": 1,
+   "loss": 0.0016
+  },
+  {
+   "step": 956,
+   "action": 4,
+   "loss": 0.01398
+  },
+  {
+   "step": 957,
+   "action": 1,
+   "loss": 0.00698
+  },
+  {
+   "step": 958,
+   "action": 4,
+   "loss": 0.02026
+  },
+  {
+   "step": 959,
+   "action": 1,
+   "loss": 0.00368
+  },
+  {
+   "step": 960,
+   "action": 4,
+   "loss": 0.00185
+  },
+  {
+   "step": 961,
+   "action": 1,
+   "loss": 0.00558
+  },
+  {
+   "step": 962,
+   "action": 4,
+   "loss": 0.01576
+  },
+  {
+   "step": 963,
+   "action": 1,
+   "loss": 0.00148
+  },
+  {
+   "step": 964,
+   "action": 4,
+   "loss": 0.01377
+  },
+  {
+   "step": 965,
+   "action": 1,
+   "loss": 0.0069
+  },
+  {
+   "step": 966,
+   "action": 4,
+   "loss": 0.02026
+  },
+  {
+   "step": 967,
+   "action": 1,
+   "loss": 0.00359
+  },
+  {
+   "step": 968,
+   "action": 4,
+   "loss": 0.00172
+  },
+  {
+   "step": 969,
+   "action": 1,
+   "loss": 0.00559
+  },
+  {
+   "step": 970,
+   "action": 4,
+   "loss": 0.01569
+  },
+  {
+   "step": 971,
+   "action": 1,
+   "loss": 0.00134
+  },
+  {
+   "step": 972,
+   "action": 4,
+   "loss": 0.01361
+  },
+  {
+   "step": 973,
+   "action": 1,
+   "loss": 0.00678
+  },
+  {
+   "step": 974,
+   "action": 4,
+   "loss": 0.02055
+  },
+  {
+   "step": 975,
+   "action": 1,
+   "loss": 0.00358
+  },
+  {
+   "step": 976,
+   "action": 4,
+   "loss": 0.0016
+  },
+  {
+   "step": 977,
+   "action": 1,
+   "loss": 0.00559
+  },
+  {
+   "step": 978,
+   "action": 4,
+   "loss": 0.01554
+  },
+  {
+   "step": 979,
+   "action": 1,
+   "loss": 0.00117
+  },
+  {
+   "step": 980,
+   "action": 4,
+   "loss": 0.0136
+  },
+  {
+   "step": 981,
+   "action": 1,
+   "loss": 0.0067
+  },
+  {
+   "step": 982,
+   "action": 4,
+   "loss": 0.02094
+  },
+  {
+   "step": 983,
+   "action": 1,
+   "loss": 0.00361
+  },
+  {
+   "step": 984,
+   "action": 4,
+   "loss": 0.00151
+  },
+  {
+   "step": 985,
+   "action": 1,
+   "loss": 0.00558
+  },
+  {
+   "step": 986,
+   "action": 4,
+   "loss": 0.01499
+  },
+  {
+   "step": 987,
+   "action": 1,
+   "loss": 0.00103
+  },
+  {
+   "step": 988,
+   "action": 4,
+   "loss": 0.01385
+  },
+  {
+   "step": 989,
+   "action": 1,
+   "loss": 0.0068
+  },
+  {
+   "step": 990,
+   "action": 4,
+   "loss": 0.02104
+  },
+  {
+   "step": 991,
+   "action": 1,
+   "loss": 0.00367
+  },
+  {
+   "step": 992,
+   "action": 4,
+   "loss": 0.0015
+  },
+  {
+   "step": 993,
+   "action": 1,
+   "loss": 0.00566
+  },
+  {
+   "step": 994,
+   "action": 4,
+   "loss": 0.01439
+  },
+  {
+   "step": 995,
+   "action": 1,
+   "loss": 0.00095
+  },
+  {
+   "step": 996,
+   "action": 4,
+   "loss": 0.01408
+  },
+  {
+   "step": 997,
+   "action": 1,
+   "loss": 0.00729
+  },
+  {
+   "step": 998,
+   "action": 4,
+   "loss": 0.02065
+  },
+  {
+   "step": 999,
+   "action": 1,
+   "loss": 0.00364
+  }
+ ]
+}

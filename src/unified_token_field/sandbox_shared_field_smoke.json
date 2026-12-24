@@ -1,0 +1,312 @@
+{
+ "note": "shared-field forward smoke only; no training; no labels in obs",
+ "model": "SharedFieldAgent d=48; 30 patch tokens; one policy head",
+ "envs": {
+  "color": {
+   "rows": [
+    {
+     "steps": 40,
+     "reward": -0.4,
+     "field_shape": [
+      1,
+      30,
+      48
+     ],
+     "policy_shape": [
+      1,
+      5
+     ],
+     "action_dim": 5
+    },
+    {
+     "steps": 40,
+     "reward": -0.4,
+     "field_shape": [
+      1,
+      30,
+      48
+     ],
+     "policy_shape": [
+      1,
+      5
+     ],
+     "action_dim": 5
+    },
+    {
+     "steps": 40,
+     "reward": -0.4,
+     "field_shape": [
+      1,
+      30,
+      48
+     ],
+     "policy_shape": [
+      1,
+      5
+     ],
+     "action_dim": 5
+    },
+    {
+     "steps": 40,
+     "reward": -0.4,
+     "field_shape": [
+      1,
+      30,
+      48
+     ],
+     "policy_shape": [
+      1,
+      5
+     ],
+     "action_dim": 5
+    },
+    {
+     "steps": 40,
+     "reward": -0.4,
+     "field_shape": [
+      1,
+      30,
+      48
+     ],
+     "policy_shape": [
+      1,
+      5
+     ],
+     "action_dim": 5
+    },
+    {
+     "steps": 40,
+     "reward": -0.4,
+     "field_shape": [
+      1,
+      30,
+      48
+     ],
+     "policy_shape": [
+      1,
+      5
+     ],
+     "action_dim": 5
+    },
+    {
+     "steps": 40,
+     "reward": -0.4,
+     "field_shape": [
+      1,
+      30,
+      48
+     ],
+     "policy_shape": [
+      1,
+      5
+     ],
+     "action_dim": 5
+    },
+    {
+     "steps": 40,
+     "reward": -0.4,
+     "field_shape": [
+      1,
+      30,
+      48
+     ],
+     "policy_shape": [
+      1,
+      5
+     ],
+     "action_dim": 5
+    },
+    {
+     "steps": 40,
+     "reward": -0.4,
+     "field_shape": [
+      1,
+      30,
+      48
+     ],
+     "policy_shape": [
+      1,
+      5
+     ],
+     "action_dim": 5
+    },
+    {
+     "steps": 40,
+     "reward": -0.4,
+     "field_shape": [
+      1,
+      30,
+      48
+     ],
+     "policy_shape": [
+      1,
+      5
+     ],
+     "action_dim": 5
+    }
+   ],
+   "field_shape": [
+    1,
+    30,
+    48
+   ],
+   "policy_shape": [
+    1,
+    5
+   ]
+  },
+  "position": {
+   "rows": [
+    {
+     "steps": 40,
+     "reward": -0.4,
+     "field_shape": [
+      1,
+      30,
+      48
+     ],
+     "policy_shape": [
+      1,
+      4
+     ],
+     "action_dim": 4
+    },
+    {
+     "steps": 40,
+     "reward": -0.4,
+     "field_shape": [
+      1,
+      30,
+      48
+     ],
+     "policy_shape": [
+      1,
+      4
+     ],
+     "action_dim": 4
+    },
+    {
+     "steps": 40,
+     "reward": -0.4,
+     "field_shape": [
+      1,
+      30,
+      48
+     ],
+     "policy_shape": [
+      1,
+      4
+     ],
+     "action_dim": 4
+    },
+    {
+     "steps": 40,
+     "reward": -0.4,
+     "field_shape": [
+      1,
+      30,
+      48
+     ],
+     "policy_shape": [
+      1,
+      4
+     ],
+     "action_dim": 4
+    },
+    {
+     "steps": 40,
+     "reward": -0.4,
+     "field_shape": [
+      1,
+      30,
+      48
+     ],
+     "policy_shape": [
+      1,
+      4
+     ],
+     "action_dim": 4
+    },
+    {
+     "steps": 40,
+     "reward": -0.4,
+     "field_shape": [
+      1,
+      30,
+      48
+     ],
+     "policy_shape": [
+      1,
+      4
+     ],
+     "action_dim": 4
+    },
+    {
+     "steps": 2,
+     "reward": 0.99,
+     "field_shape": [
+      1,
+      30,
+      48
+     ],
+     "policy_shape": [
+      1,
+      4
+     ],
+     "action_dim": 4
+    },
+    {
+     "steps": 40,
+     "reward": -0.4,
+     "field_shape": [
+      1,
+      30,
+      48
+     ],
+     "policy_shape": [
+      1,
+      4
+     ],
+     "action_dim": 4
+    },
+    {
+     "steps": 40,
+     "reward": -0.4,
+     "field_shape": [
+      1,
+      30,
+      48
+     ],
+     "policy_shape": [
+      1,
+      4
+     ],
+     "action_dim": 4
+    },
+    {
+     "steps": 40,
+     "reward": -0.4,
+     "field_shape": [
+      1,
+      30,
+      48
+     ],
+     "policy_shape": [
+      1,
+      4
+     ],
+     "action_dim": 4
+    }
+   ],
+   "field_shape": [
+    1,
+    30,
+    48
+   ],
+   "policy_shape": [
+    1,
+    4
+   ]
+  }
+ }
+}

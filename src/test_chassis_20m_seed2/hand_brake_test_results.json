@@ -1,0 +1,30 @@
+{
+ "chassis": "test_chassis_20m_seed2",
+ "count_before": 650,
+ "gate_full": {
+  "gate": 0.7589,
+  "pass": false,
+  "mem_conf": 0.9998,
+  "class_conf": 0.7589
+ },
+ "gate_no_memory": {
+  "gate": 0.3737,
+  "pass": false,
+  "mem_conf": 0.3737,
+  "class_conf": 0.7589
+ },
+ "gate_corrupt": {
+  "gate": 0.7589,
+  "pass": false,
+  "mem_conf": 0.9998,
+  "class_conf": 0.7589
+ },
+ "hand_write": {
+  "count_before": 650,
+  "count_after": 651,
+  "written_page": 650,
+  "mem_pred": 463
+ },
+ "count_after": 651,
+ "note": "Prototype hand/brake smoke: confidence gate NOT truth verifier; not factory/true interaction; no release"
+}

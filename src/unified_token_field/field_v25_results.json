@@ -1,0 +1,46 @@
+{
+ "prereg": "field_v25_preregistration.md",
+ "seeds": [
+  20262201,
+  20262202,
+  20262203
+ ],
+ "episodes_per_seed": 20,
+ "criterion": "next-turn read >= .95 over 60 written; reload exact; no NaN",
+ "runs": [
+  {
+   "seed": 20262201,
+   "written": 20,
+   "next_turn_correct": 20,
+   "next_turn_acc": 1.0,
+   "reloaded_correct": 20,
+   "reloaded_acc": 1.0
+  },
+  {
+   "seed": 20262202,
+   "written": 20,
+   "next_turn_correct": 20,
+   "next_turn_acc": 1.0,
+   "reloaded_correct": 20,
+   "reloaded_acc": 1.0
+  },
+  {
+   "seed": 20262203,
+   "written": 20,
+   "next_turn_correct": 20,
+   "next_turn_acc": 1.0,
+   "reloaded_correct": 20,
+   "reloaded_acc": 1.0
+  }
+ ],
+ "passed": true,
+ "total": 60,
+ "next_turn_correct": 60,
+ "next_turn_acc": 1.0,
+ "reloaded_correct": 60,
+ "reloaded_acc": 1.0,
+ "reload_bad": 0,
+ "reload_exact": true,
+ "elapsed_s": 11.0,
+ "note": "v25 v15.1 mixed model + field token state in one state_dict; fresh reload; next-turn read; 4-pair mixed real toy; no caption/teacher/page table; not full T2/T3/T4/T5/capability; no release."
+}

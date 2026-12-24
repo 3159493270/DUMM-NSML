@@ -1,0 +1,122 @@
+{
+ "schema": "unified-token-field-v0",
+ "single_field": true,
+ "page_table": false,
+ "vocab_size": 1792,
+ "stride": 256,
+ "modalities": [
+  "text",
+  "math",
+  "image",
+  "graphic",
+  "audio",
+  "video",
+  "xiangyuan"
+ ],
+ "tokens": [
+  {
+   "token_id": 1538,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "field",
+   "code": 2,
+   "position": 0
+  },
+  {
+   "token_id": 1546,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "field",
+   "code": 10,
+   "position": 1
+  },
+  {
+   "token_id": 1541,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "field",
+   "code": 5,
+   "position": 2
+  },
+  {
+   "token_id": 1553,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "field",
+   "code": 17,
+   "position": 3
+  },
+  {
+   "token_id": 1540,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "field",
+   "code": 4,
+   "position": 4
+  },
+  {
+   "token_id": 1548,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "field",
+   "code": 12,
+   "position": 5
+  },
+  {
+   "token_id": 1537,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "field",
+   "code": 1,
+   "position": 6
+  },
+  {
+   "token_id": 1552,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "field",
+   "code": 16,
+   "position": 7
+  },
+  {
+   "token_id": 63,
+   "modality": "text",
+   "modality_id": 0,
+   "kind": "field",
+   "code": 63,
+   "position": 8
+  },
+  {
+   "token_id": 1537,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "field",
+   "code": 1,
+   "position": 9
+  },
+  {
+   "token_id": 1552,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "writeback",
+   "code": 16,
+   "position": 10
+  },
+  {
+   "token_id": 63,
+   "modality": "text",
+   "modality_id": 0,
+   "kind": "byte",
+   "code": 63,
+   "position": 11
+  },
+  {
+   "token_id": 1538,
+   "modality": "xiangyuan",
+   "modality_id": 6,
+   "kind": "query_key",
+   "code": 2,
+   "position": 12
+  }
+ ]
+}

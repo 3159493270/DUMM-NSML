@@ -1,0 +1,47 @@
+{
+ "note": "all-six action-pair counterfactual trained model; fresh-field heldout; target per-token next-observation embedding; not 相元",
+ "per_project": {
+  "image": {
+   "n_states": 12,
+   "model_mse": 0.006767,
+   "baseline_current_embedding_mse": 3.8e-05,
+   "no_action_mse": 0.00705,
+   "two_action_pred_diff": 0.00046
+  },
+  "music": {
+   "n_states": 12,
+   "model_mse": 0.00607,
+   "baseline_current_embedding_mse": 0.00029,
+   "no_action_mse": 0.006008,
+   "two_action_pred_diff": 0.001032
+  },
+  "math": {
+   "n_states": 12,
+   "model_mse": 0.505957,
+   "baseline_current_embedding_mse": 0.633062,
+   "no_action_mse": 0.511323,
+   "two_action_pred_diff": 0.004002
+  },
+  "language": {
+   "n_states": 12,
+   "model_mse": 0.731962,
+   "baseline_current_embedding_mse": 0.253137,
+   "no_action_mse": 0.731941,
+   "two_action_pred_diff": 0.002813
+  },
+  "video": {
+   "n_states": 12,
+   "model_mse": 0.008477,
+   "baseline_current_embedding_mse": 8e-06,
+   "no_action_mse": 0.007556,
+   "two_action_pred_diff": 0.00299
+  },
+  "programming": {
+   "n_states": 12,
+   "model_mse": 0.003025,
+   "baseline_current_embedding_mse": 0.0,
+   "no_action_mse": 0.00195,
+   "two_action_pred_diff": 0.001596
+  }
+ }
+}

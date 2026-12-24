@@ -1,0 +1,219 @@
+{
+ "prereg": "sandbox_shared_field_rl_prereg.md",
+ "config": {
+  "episodes_per_env": 300,
+  "eval_every": 50,
+  "seed": 20260705,
+  "lr": 0.001,
+  "gamma": 0.99,
+  "entropy": 0.01,
+  "max_steps": 40,
+  "model": "SharedFieldAgent d=48"
+ },
+ "note": "REINFORCE shared-field smoke; rewards only; no labels; not L1/paper",
+ "evals": [
+  {
+   "train_episodes_per_env": 0,
+   "elapsed_s": 1.5,
+   "color": {
+    "success": 0,
+    "episodes": 20,
+    "success_rate": 0.0,
+    "mean_reward": -0.25,
+    "mean_steps": 1.0
+   },
+   "position": {
+    "success": 0,
+    "episodes": 20,
+    "success_rate": 0.0,
+    "mean_reward": -0.4,
+    "mean_steps": 40.0
+   }
+  },
+  {
+   "train_episodes_per_env": 50,
+   "elapsed_s": 9.6,
+   "color": {
+    "success": 0,
+    "episodes": 20,
+    "success_rate": 0.0,
+    "mean_reward": -0.4,
+    "mean_steps": 40.0
+   },
+   "position": {
+    "success": 3,
+    "episodes": 20,
+    "success_rate": 0.15,
+    "mean_reward": -0.1925,
+    "mean_steps": 34.4
+   }
+  },
+  {
+   "train_episodes_per_env": 100,
+   "elapsed_s": 19.2,
+   "color": {
+    "success": 0,
+    "episodes": 20,
+    "success_rate": 0.0,
+    "mean_reward": -0.4,
+    "mean_steps": 40.0
+   },
+   "position": {
+    "success": 2,
+    "episodes": 20,
+    "success_rate": 0.1,
+    "mean_reward": -0.26,
+    "mean_steps": 36.1
+   }
+  },
+  {
+   "train_episodes_per_env": 150,
+   "elapsed_s": 31.3,
+   "color": {
+    "success": 0,
+    "episodes": 20,
+    "success_rate": 0.0,
+    "mean_reward": -0.4,
+    "mean_steps": 40.0
+   },
+   "position": {
+    "success": 1,
+    "episodes": 20,
+    "success_rate": 0.05,
+    "mean_reward": -0.33,
+    "mean_steps": 38.05
+   }
+  },
+  {
+   "train_episodes_per_env": 200,
+   "elapsed_s": 44.2,
+   "color": {
+    "success": 0,
+    "episodes": 20,
+    "success_rate": 0.0,
+    "mean_reward": -0.4,
+    "mean_steps": 40.0
+   },
+   "position": {
+    "success": 2,
+    "episodes": 20,
+    "success_rate": 0.1,
+    "mean_reward": -0.261,
+    "mean_steps": 36.2
+   }
+  },
+  {
+   "train_episodes_per_env": 250,
+   "elapsed_s": 56.9,
+   "color": {
+    "success": 0,
+    "episodes": 20,
+    "success_rate": 0.0,
+    "mean_reward": -0.4,
+    "mean_steps": 40.0
+   },
+   "position": {
+    "success": 1,
+    "episodes": 20,
+    "success_rate": 0.05,
+    "mean_reward": -0.331,
+    "mean_steps": 38.15
+   }
+  },
+  {
+   "train_episodes_per_env": 300,
+   "elapsed_s": 71.2,
+   "color": {
+    "success": 0,
+    "episodes": 20,
+    "success_rate": 0.0,
+    "mean_reward": -0.4,
+    "mean_steps": 40.0
+   },
+   "position": {
+    "success": 1,
+    "episodes": 20,
+    "success_rate": 0.05,
+    "mean_reward": -0.331,
+    "mean_steps": 38.15
+   }
+  }
+ ],
+ "train_tail": {
+  "color": [
+   {
+    "ep": 50,
+    "mean_return": -0.308
+   },
+   {
+    "ep": 100,
+    "mean_return": -0.3908
+   },
+   {
+    "ep": 150,
+    "mean_return": -0.3542
+   },
+   {
+    "ep": 200,
+    "mean_return": -0.4086
+   },
+   {
+    "ep": 250,
+    "mean_return": -0.3718
+   },
+   {
+    "ep": 300,
+    "mean_return": -0.409
+   }
+  ],
+  "position": [
+   {
+    "ep": 50,
+    "mean_return": 0.1782
+   },
+   {
+    "ep": 100,
+    "mean_return": 0.31
+   },
+   {
+    "ep": 150,
+    "mean_return": 0.0722
+   },
+   {
+    "ep": 200,
+    "mean_return": 0.3956
+   },
+   {
+    "ep": 250,
+    "mean_return": 0.2728
+   },
+   {
+    "ep": 300,
+    "mean_return": 0.1018
+   }
+  ]
+ },
+ "final": {
+  "train_episodes_per_env": 300,
+  "elapsed_s": 71.2,
+  "color": {
+   "success": 0,
+   "episodes": 20,
+   "success_rate": 0.0,
+   "mean_reward": -0.4,
+   "mean_steps": 40.0
+  },
+  "position": {
+   "success": 1,
+   "episodes": 20,
+   "success_rate": 0.05,
+   "mean_reward": -0.331,
+   "mean_steps": 38.15
+  }
+ },
+ "train_return_last50": {
+  "color": -0.409,
+  "position": 0.1018
+ },
+ "elapsed_s": 72.1
+}

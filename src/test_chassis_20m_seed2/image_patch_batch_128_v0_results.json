@@ -1,0 +1,59 @@
+{
+ "note": "full-batch raw 16-patch + one-hot action -> 20M field + MLP decoder; 128 states x 2 actions; not 相元",
+ "steps": 1500,
+ "train_mse": 0.000298,
+ "holdout_mse": 0.003522,
+ "holdout_current_frame_baseline_mse": 0.02415,
+ "holdout_counterfactual_pred_diff": 0.012751,
+ "holdout_action_shuffled_mse": 0.014328,
+ "holdout_no_action_mse": 0.00897,
+ "holdout_all_recolor_mse": 0.009859,
+ "holdout_all_occlude_mse": 0.007991,
+ "holdout_action4_mse": 0.006794,
+ "holdout_action1_mse": 0.000249,
+ "holdout_current_baseline_action4": 0.03135,
+ "holdout_current_baseline_action1": 0.016951,
+ "elapsed_s": 227.3,
+ "history": [
+  {
+   "step": 0,
+   "loss": 0.03777
+  },
+  {
+   "step": 1,
+   "loss": 0.04203
+  },
+  {
+   "step": 2,
+   "loss": 0.03321
+  },
+  {
+   "step": 200,
+   "loss": 0.0084
+  },
+  {
+   "step": 400,
+   "loss": 0.00352
+  },
+  {
+   "step": 600,
+   "loss": 0.00186
+  },
+  {
+   "step": 800,
+   "loss": 0.00115
+  },
+  {
+   "step": 1000,
+   "loss": 0.00074
+  },
+  {
+   "step": 1200,
+   "loss": 0.00053
+  },
+  {
+   "step": 1400,
+   "loss": 0.00035
+  }
+ ]
+}

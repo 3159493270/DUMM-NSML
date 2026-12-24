@@ -1,0 +1,21 @@
+{
+ "note": "hierarchical base/fall with explicit action one-hot; balanced curriculum 480 / balanced 3-5 block OOD 240; no slow loop; not L1/paper",
+ "test_base_accuracy": 0.8708333373069763,
+ "test_fall_accuracy": 1.0,
+ "test_combined_event_accuracy": 0.8708333333333333,
+ "per_event_recall": {
+  "moved": 0.9166666666666666,
+  "blocked": 1.0,
+  "blocked_heavy": 0.8333333333333334,
+  "pushed": 0.7083333333333334,
+  "no_block": 0.7916666666666666,
+  "moved+fall": 1.0,
+  "blocked+fall": 1.0,
+  "blocked_heavy+fall": 0.9166666666666666,
+  "pushed+fall": 0.75,
+  "no_block+fall": 0.7916666666666666
+ },
+ "train_n": 480,
+ "test_n": 240,
+ "model_params": 257131
+}

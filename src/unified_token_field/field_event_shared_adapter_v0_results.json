@@ -1,0 +1,24 @@
+{
+ "note": "shared FieldModel/attention + task-specific adapters; balanced curriculum 480 / OOD 240; 3 seeds; no slow loop; not L1/paper",
+ "seeds": {
+  "31": {
+   "base_acc": 0.824999988079071,
+   "fall_acc": 0.9375,
+   "event_acc": 0.7958333333333333
+  },
+  "32": {
+   "base_acc": 0.8541666865348816,
+   "fall_acc": 0.6041666865348816,
+   "event_acc": 0.5125
+  },
+  "33": {
+   "base_acc": 0.762499988079071,
+   "fall_acc": 0.9833333492279053,
+   "event_acc": 0.7625
+  }
+ },
+ "mean_base": 0.8138888875643412,
+ "mean_fall": 0.8416666785875956,
+ "mean_event": 0.6902777777777777,
+ "model_params": 265451
+}

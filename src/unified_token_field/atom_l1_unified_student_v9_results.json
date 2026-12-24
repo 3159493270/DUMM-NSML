@@ -1,0 +1,62 @@
+{
+ "prereg": "atom_l1_unified_student_v9_preregistration.md",
+ "seeds": [
+  20262871,
+  20262872,
+  20262873
+ ],
+ "model": "L1UnifiedStudent shared CNN + 7 heads (standalone; not unified field)",
+ "epochs": 600,
+ "extra_tasks": "v8 (4 extra graphic + 1 tone) + 1 extra language four-head",
+ "graphic_data": "400/class, 2400 total, 1680 train / 720 holdout",
+ "criterion": "digit>=.90, operators>=.90, grapheme/initial/final/tone>=.85, graphic>=.90; every seed; no NaN",
+ "v8_preserved": "atom_l1_unified_student_v8_results.json",
+ "runs": [
+  {
+   "seed": 20262871,
+   "params": 276360,
+   "digit": 0.987,
+   "operators": 0.9875,
+   "grapheme": 0.915,
+   "initial": 0.9317,
+   "final": 0.8975,
+   "tone": 0.9217,
+   "graphic": 0.9444
+  },
+  {
+   "seed": 20262872,
+   "params": 276360,
+   "digit": 0.987,
+   "operators": 0.995,
+   "grapheme": 0.9108,
+   "initial": 0.9175,
+   "final": 0.905,
+   "tone": 0.9025,
+   "graphic": 0.9472
+  },
+  {
+   "seed": 20262873,
+   "params": 276360,
+   "digit": 0.9833,
+   "operators": 0.99,
+   "grapheme": 0.9208,
+   "initial": 0.91,
+   "final": 0.8942,
+   "tone": 0.8692,
+   "graphic": 0.9347
+  }
+ ],
+ "passed": true,
+ "params": 276360,
+ "mean": {
+  "digit": 0.9858,
+  "operators": 0.9908,
+  "grapheme": 0.9155,
+  "initial": 0.9197,
+  "final": 0.8989,
+  "tone": 0.8978,
+  "graphic": 0.9421
+ },
+ "elapsed_s": 79.3,
+ "note": "L1 unified shared-CNN student v9, 600 epochs, extra language update; standalone L1 student, not unified-field backbone, not full L1; exam not used for training; no release."
+}

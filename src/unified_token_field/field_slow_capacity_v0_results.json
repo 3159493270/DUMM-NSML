@@ -1,0 +1,93 @@
+{
+ "note": "slow capacity v0; pretrained contrastive v1 encoder; same codebook; no new training; no labels; not L1/paper",
+ "n_fields": 40,
+ "field_tokens": 176,
+ "scales": {
+  "3": {
+   "mean_offdiag_cosine": 0.395181804895401,
+   "fast_norm": 0.3470328152179718,
+   "slow_before": 0.04077937826514244,
+   "slow_after": 0.13414983451366425,
+   "delta_norm": 0.32251155376434326,
+   "slow_top5_singular_values": [
+    0.12007416039705276,
+    0.057886164635419846,
+    0.015085160732269287,
+    2.9610776053345944e-08,
+    2.202998139466672e-08
+   ],
+   "slow_effective_rank": 2.353076219558716,
+   "pruned": 3986,
+   "sparsity_after_prune": 0.97314453125
+  },
+  "5": {
+   "mean_offdiag_cosine": 0.5615025758743286,
+   "fast_norm": 0.493020623922348,
+   "slow_before": 0.06837789714336395,
+   "slow_after": 0.2145778089761734,
+   "delta_norm": 0.38738295435905457,
+   "slow_top5_singular_values": [
+    0.20312204957008362,
+    0.06440338492393494,
+    0.023444755002856255,
+    0.009356852620840073,
+    0.0002362477098358795
+   ],
+   "slow_effective_rank": 2.478224039077759,
+   "pruned": 3565,
+   "sparsity_after_prune": 0.870361328125
+  },
+  "10": {
+   "mean_offdiag_cosine": 0.6136146783828735,
+   "fast_norm": 0.634250819683075,
+   "slow_before": 0.1273043304681778,
+   "slow_after": 0.35632312297821045,
+   "delta_norm": 0.3495141565799713,
+   "slow_top5_singular_values": [
+    0.3395080864429474,
+    0.08919600397348404,
+    0.059111982583999634,
+    0.013952351175248623,
+    0.007373207248747349
+   ],
+   "slow_effective_rank": 2.738290309906006,
+   "pruned": 2764,
+   "sparsity_after_prune": 0.6748046875
+  },
+  "20": {
+   "mean_offdiag_cosine": 0.5413669943809509,
+   "fast_norm": 0.6300157904624939,
+   "slow_before": 0.21218165755271912,
+   "slow_after": 0.48381227254867554,
+   "delta_norm": 0.2519117295742035,
+   "slow_top5_singular_values": [
+    0.4471512734889984,
+    0.1531074196100235,
+    0.09477289766073227,
+    0.036332808434963226,
+    0.01893662102520466
+   ],
+   "slow_effective_rank": 3.3634839057922363,
+   "pruned": 2509,
+   "sparsity_after_prune": 0.612548828125
+  },
+  "40": {
+   "mean_offdiag_cosine": 0.4554145336151123,
+   "fast_norm": 0.5678490996360779,
+   "slow_before": 0.32923397421836853,
+   "slow_after": 0.5535303950309753,
+   "delta_norm": 0.21778154373168945,
+   "slow_top5_singular_values": [
+    0.4696699380874634,
+    0.23983299732208252,
+    0.16261249780654907,
+    0.04019246622920036,
+    0.012722049839794636
+   ],
+   "slow_effective_rank": 3.6726603507995605,
+   "pruned": 2293,
+   "sparsity_after_prune": 0.559814453125
+  }
+ },
+ "state_dict_roundtrip_exact": true
+}

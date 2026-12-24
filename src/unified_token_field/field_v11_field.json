@@ -1,0 +1,186 @@
+{
+ "schema": "unified-token-field-v0",
+ "single_field": true,
+ "page_table": false,
+ "vocab_size": 1792,
+ "stride": 256,
+ "modalities": [
+  "text",
+  "math",
+  "image",
+  "graphic",
+  "audio",
+  "video",
+  "xiangyuan"
+ ],
+ "tokens": [
+  {
+   "token_id": 1293,
+   "modality": "video",
+   "modality_id": 5,
+   "kind": "field",
+   "code": 13,
+   "position": 0
+  },
+  {
+   "token_id": 1034,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "field",
+   "code": 10,
+   "position": 1
+  },
+  {
+   "token_id": 1295,
+   "modality": "video",
+   "modality_id": 5,
+   "kind": "field",
+   "code": 15,
+   "position": 2
+  },
+  {
+   "token_id": 1028,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "field",
+   "code": 4,
+   "position": 3
+  },
+  {
+   "token_id": 1289,
+   "modality": "video",
+   "modality_id": 5,
+   "kind": "field",
+   "code": 9,
+   "position": 4
+  },
+  {
+   "token_id": 1031,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "field",
+   "code": 7,
+   "position": 5
+  },
+  {
+   "token_id": 1286,
+   "modality": "video",
+   "modality_id": 5,
+   "kind": "field",
+   "code": 6,
+   "position": 6
+  },
+  {
+   "token_id": 1028,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "field",
+   "code": 4,
+   "position": 7
+  },
+  {
+   "token_id": 1284,
+   "modality": "video",
+   "modality_id": 5,
+   "kind": "field",
+   "code": 4,
+   "position": 8
+  },
+  {
+   "token_id": 1028,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "field",
+   "code": 4,
+   "position": 9
+  },
+  {
+   "token_id": 1294,
+   "modality": "video",
+   "modality_id": 5,
+   "kind": "field",
+   "code": 14,
+   "position": 10
+  },
+  {
+   "token_id": 1039,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "field",
+   "code": 15,
+   "position": 11
+  },
+  {
+   "token_id": 1281,
+   "modality": "video",
+   "modality_id": 5,
+   "kind": "field",
+   "code": 1,
+   "position": 12
+  },
+  {
+   "token_id": 1034,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "field",
+   "code": 10,
+   "position": 13
+  },
+  {
+   "token_id": 1288,
+   "modality": "video",
+   "modality_id": 5,
+   "kind": "field",
+   "code": 8,
+   "position": 14
+  },
+  {
+   "token_id": 1028,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "field",
+   "code": 4,
+   "position": 15
+  },
+  {
+   "token_id": 63,
+   "modality": "text",
+   "modality_id": 0,
+   "kind": "field",
+   "code": 63,
+   "position": 16
+  },
+  {
+   "token_id": 1289,
+   "modality": "video",
+   "modality_id": 5,
+   "kind": "field",
+   "code": 9,
+   "position": 17
+  },
+  {
+   "token_id": 1031,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "writeback",
+   "code": 7,
+   "position": 18
+  },
+  {
+   "token_id": 63,
+   "modality": "text",
+   "modality_id": 0,
+   "kind": "byte",
+   "code": 63,
+   "position": 19
+  },
+  {
+   "token_id": 1286,
+   "modality": "video",
+   "modality_id": 5,
+   "kind": "query_key",
+   "code": 6,
+   "position": 20
+  }
+ ]
+}

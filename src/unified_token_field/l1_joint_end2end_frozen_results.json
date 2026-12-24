@@ -1,0 +1,39 @@
+{
+ "prereg": "l1_joint_end2end_frozen_preregistration.md",
+ "seeds": [
+  20263101,
+  20263102,
+  20263103
+ ],
+ "criterion": "read/write mean>=.80 & each>=.70; loss finite; reload exact",
+ "scope": "diagnostic: frozen v10 student + trainable field read/write via soft atom tokens; N=4 digits/graphics; NOT L1/full/unified-field backbone; NOT paper evidence",
+ "runs": [
+  {
+   "seed": 20263101,
+   "params": 559160,
+   "read_acc": 0.425,
+   "write_acc": 0.37,
+   "loss_finite": true
+  },
+  {
+   "seed": 20263102,
+   "params": 559160,
+   "read_acc": 0.235,
+   "write_acc": 0.21,
+   "loss_finite": true
+  },
+  {
+   "seed": 20263103,
+   "params": 559160,
+   "read_acc": 0.24,
+   "write_acc": 0.21,
+   "loss_finite": true
+  }
+ ],
+ "passed": false,
+ "mean_read": 0.3,
+ "mean_write": 0.2633,
+ "reload_exact": true,
+ "elapsed_s": 25.7,
+ "note": "v5 minimal end-to-end toy; trainable v10 student + field read/write; soft atom tokens; N=4; NOT L1 full, NOT unified-field backbone, NOT paper evidence; no release."
+}

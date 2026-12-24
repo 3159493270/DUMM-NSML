@@ -1,0 +1,82 @@
+{
+ "note": "T4s soft-gate exploratory; seeds 20261401-03; seed 1 prereg, seeds 2-3 added post-hoc; not full T4",
+ "rows": [
+  {
+   "seed": 20261401,
+   "soft": {
+    "A": 0.15,
+    "B": 0.2,
+    "C": 0.55,
+    "D": 1.0
+   },
+   "hard": {
+    "A": 0.2,
+    "B": 0.0,
+    "C": 0.35,
+    "D": 1.0
+   },
+   "gate_mean": 0.918154776096344,
+   "bank_size": 42,
+   "grow_events": 10,
+   "soft_prune_events": 20,
+   "params": 364189,
+   "state_has_soft_dyn": true
+  },
+  {
+   "seed": 20261402,
+   "soft": {
+    "A": 0.5,
+    "B": 0.4,
+    "C": 0.95,
+    "D": 1.0
+   },
+   "hard": {
+    "A": 0.5,
+    "B": 0.4,
+    "C": 0.95,
+    "D": 1.0
+   },
+   "gate_mean": 0.9375,
+   "bank_size": 52,
+   "grow_events": 20,
+   "soft_prune_events": 19,
+   "params": 366749,
+   "state_has_soft_dyn": true
+  },
+  {
+   "seed": 20261403,
+   "soft": {
+    "A": 0.1,
+    "B": 0.25,
+    "C": 0.6,
+    "D": 1.0
+   },
+   "hard": {
+    "A": 0.05,
+    "B": 0.1,
+    "C": 0.65,
+    "D": 1.0
+   },
+   "gate_mean": 0.9125000238418579,
+   "bank_size": 50,
+   "grow_events": 18,
+   "soft_prune_events": 20,
+   "params": 366237,
+   "state_has_soft_dyn": true
+  }
+ ],
+ "mean_soft": {
+  "A": 0.25,
+  "B": 0.2833,
+  "C": 0.7,
+  "D": 1.0
+ },
+ "mean_hard": {
+  "A": 0.25,
+  "B": 0.1667,
+  "C": 0.65,
+  "D": 1.0
+ },
+ "mean_soft_all": 0.5583,
+ "mean_hard_all": 0.5167
+}

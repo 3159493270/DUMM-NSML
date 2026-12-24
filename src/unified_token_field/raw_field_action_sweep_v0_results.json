@@ -1,0 +1,28 @@
+{
+ "note": "raw-field action-sweep; same scene x 5 actions; no vocab/rules; toy; not L1/相元",
+ "n_train": 600,
+ "n_test": 1200,
+ "seeds": {
+  "31": {
+   "full": 0.7566666603088379,
+   "no_image": 0.3608333468437195,
+   "no_action": 0.4958333373069763,
+   "params": 63499
+  },
+  "32": {
+   "full": 0.6933333277702332,
+   "no_image": 0.3408333361148834,
+   "no_action": 0.24416667222976685,
+   "params": 63499
+  },
+  "33": {
+   "full": 0.7250000238418579,
+   "no_image": 0.3608333468437195,
+   "no_action": 0.24416667222976685,
+   "params": 63499
+  }
+ },
+ "mean_full": 0.725000003973643,
+ "mean_no_image": 0.3541666766007741,
+ "mean_no_action": 0.32805556058883667
+}

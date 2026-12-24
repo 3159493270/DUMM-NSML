@@ -1,0 +1,30 @@
+{
+ "note": "one flat field: image patch tokens + math digit token -> (digit+math)%10; shared FieldModel only; controls; toy, not L1/相元/paper evidence",
+ "seeds": {
+  "31": {
+   "full": 0.8552188277244568,
+   "no_image": 0.07744107395410538,
+   "no_math": 0.06397306174039841,
+   "wrong_image": 0.1111111119389534,
+   "params": 257291
+  },
+  "32": {
+   "full": 0.868686854839325,
+   "no_image": 0.08417508751153946,
+   "no_math": 0.08417508751153946,
+   "wrong_image": 0.1111111119389534,
+   "params": 257291
+  },
+  "33": {
+   "full": 0.8619528412818909,
+   "no_image": 0.1111111119389534,
+   "no_math": 0.09427609294652939,
+   "wrong_image": 0.06397306174039841,
+   "params": 257291
+  }
+ },
+ "mean_full": 0.8619528412818909,
+ "mean_no_image": 0.09090909113486607,
+ "mean_no_math": 0.08080808073282242,
+ "mean_wrong_image": 0.09539842853943507
+}

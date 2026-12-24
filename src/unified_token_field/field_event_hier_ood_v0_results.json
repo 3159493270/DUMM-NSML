@@ -1,0 +1,19 @@
+{
+ "note": "hierarchical base+fall model trained on balanced curriculum, tested on random 3-5 block OOD scenes; no feedback token in input; no slow replay; not L1/paper",
+ "n_train": 480,
+ "n_test": 240,
+ "field_tokens": 177,
+ "test_base_accuracy": 0.25,
+ "test_fall_accuracy": 0.8916666507720947,
+ "test_combined_event_accuracy": 0.22083333333333333,
+ "ood_event_counts": {
+  "moved+fall": 125,
+  "blocked+fall": 74,
+  "no_block+fall": 33,
+  "blocked_heavy+fall": 4,
+  "pushed+fall": 2,
+  "moved": 1,
+  "blocked": 1
+ },
+ "model_params": 257096
+}

@@ -1,0 +1,103 @@
+{
+ "prereg": "l1_joint_multitask_lang_preregistration.md",
+ "seeds": [
+  20263101,
+  20263102,
+  20263103
+ ],
+ "criterion": "each task read/write mean>=.80 & each seed>=.70; loss finite; reload exact",
+ "scope": "multi-task joint toy: one v10 + one field; grapheme keys, value=graphic/tone/initial/final; N=4; NOT L1/full/unified-field backbone; NOT paper evidence",
+ "runs": [
+  {
+   "seed": 20263101,
+   "params": 559160,
+   "per_task": {
+    "graphic": {
+     "read": 1.0,
+     "write": 1.0
+    },
+    "tone": {
+     "read": 1.0,
+     "write": 1.0
+    },
+    "initial": {
+     "read": 1.0,
+     "write": 1.0
+    },
+    "final": {
+     "read": 1.0,
+     "write": 1.0
+    }
+   },
+   "loss_finite": true
+  },
+  {
+   "seed": 20263102,
+   "params": 559160,
+   "per_task": {
+    "graphic": {
+     "read": 1.0,
+     "write": 1.0
+    },
+    "tone": {
+     "read": 1.0,
+     "write": 1.0
+    },
+    "initial": {
+     "read": 1.0,
+     "write": 1.0
+    },
+    "final": {
+     "read": 1.0,
+     "write": 1.0
+    }
+   },
+   "loss_finite": true
+  },
+  {
+   "seed": 20263103,
+   "params": 559160,
+   "per_task": {
+    "graphic": {
+     "read": 1.0,
+     "write": 1.0
+    },
+    "tone": {
+     "read": 1.0,
+     "write": 1.0
+    },
+    "initial": {
+     "read": 1.0,
+     "write": 1.0
+    },
+    "final": {
+     "read": 1.0,
+     "write": 1.0
+    }
+   },
+   "loss_finite": true
+  }
+ ],
+ "passed": true,
+ "per_task": {
+  "graphic": {
+   "read": 1.0,
+   "write": 1.0
+  },
+  "tone": {
+   "read": 1.0,
+   "write": 1.0
+  },
+  "initial": {
+   "read": 1.0,
+   "write": 1.0
+  },
+  "final": {
+   "read": 1.0,
+   "write": 1.0
+  }
+ },
+ "reload_exact": true,
+ "elapsed_s": 139.1,
+ "note": "multi-task joint toy: one v10 + one field, grapheme->graphic/tone/initial/final; freeze 600/unfreeze 600; NOT L1 full, NOT unified-field backbone, NOT paper evidence; no release."
+}

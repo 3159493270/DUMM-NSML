@@ -1,0 +1,33 @@
+{
+ "note": "self-supervised next-token FieldModel smoke; no labels/reward; k-means image tokens; candidate symbols not atoms; no slow loop/writeback; not L1/paper",
+ "field_tokens": 176,
+ "n_train_fields": 200,
+ "n_test_fields": 40,
+ "kmeans": {
+  "patch": 4,
+  "k": 16,
+  "mse": 0.00497
+ },
+ "train_loss_by_epoch": [
+  5.41850492477417,
+  2.6807738018035887,
+  1.5118477296829225
+ ],
+ "test_next_token_loss": 1.257689356803894,
+ "mean_pairwise_cosine_before": 0.9998838901519775,
+ "mean_pairwise_cosine_after": 0.999996542930603,
+ "slice_cosine_before": {
+  "all": 0.9998838901519775,
+  "image": 0.9998959898948669,
+  "xiangyuan": 1.0,
+  "last": 1.0
+ },
+ "slice_cosine_after": {
+  "all": 0.999996542930603,
+  "image": 0.999995231628418,
+  "xiangyuan": 1.0,
+  "last": 1.0
+ },
+ "model_params": 256576,
+ "state_dict_saved": true
+}

@@ -1,0 +1,20 @@
+{
+ "note": "two-head shared field z, train OnlineReplayState, kNN retrieval raw vs slow-bilinear; curriculum 480 / OOD 240; no slow training; not L1/paper",
+ "knn_event_raw": 0.8208333333333333,
+ "knn_event_slow": 0.2,
+ "knn_base_raw": 0.8208333333333333,
+ "knn_base_slow": 0.30416666666666664,
+ "knn_fall_raw": 1.0,
+ "knn_fall_slow": 0.8916666666666667,
+ "slow_effective_rank": 7.75847053527832,
+ "slow_stable_rank": 1.026828646659851,
+ "slow_top5": [
+  0.7968311905860901,
+  0.07599516212940216,
+  0.0659123957157135,
+  0.04752935469150543,
+  0.026792513206601143
+ ],
+ "pruned": 1666,
+ "slow_sparsity": 0.40673828125
+}

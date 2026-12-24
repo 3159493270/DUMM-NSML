@@ -1,0 +1,20 @@
+{
+ "note": "music native VQ token entry smoke in one UnifiedTokenField; no rule learning/training; not L1/相元",
+ "cards_total": 72,
+ "card_id": "mus-0-0",
+ "source": "G:\\DSH RUN\\ace-step\\out\\v15-two-volumes\\correct-20min\\final\\vol1-inst-600s.wav",
+ "music_tokens": 56,
+ "token_min": 0,
+ "token_max": 7,
+ "field_tokens": 56,
+ "single_field": true,
+ "modalities_present": [
+  "audio"
+ ],
+ "reload_exact": true,
+ "forward_finite": true,
+ "all_grads_finite": true,
+ "params": 256576,
+ "saved_field": "music_field_forward_v0_field.json",
+ "boundary": "music native token can enter field; music rules not modeled/learned; not 相元"
+}

@@ -1,0 +1,41 @@
+{
+ "prototype": "unified_token_field_v0 + native_vq_tokenizer (k-means codebooks)",
+ "status": "protocol/smoke only; NOT neural VQ; NOT trained decoder; NOT capability",
+ "codebook": {
+  "image_k": 16,
+  "audio_k": 16,
+  "image_train_patches": 576,
+  "image_holdout_patches": 192,
+  "audio_train_frames": 576,
+  "audio_holdout_frames": 192,
+  "image_train_mse": 0.024294,
+  "image_holdout_mse": 0.028469,
+  "audio_train_mse": 0.179971,
+  "audio_holdout_mse": 0.1903,
+  "learned_from": "raw synthetic image patches / raw synthetic audio frames; k-means only; no text captions"
+ },
+ "token_counts": {
+  "text": 21,
+  "math": 5,
+  "image": 9,
+  "graphic": 17,
+  "audio": 12,
+  "video": 19
+ },
+ "atom_tokens": 118,
+ "total_tokens": 201,
+ "single_field": true,
+ "page_table": false,
+ "nsml_pages": false,
+ "caption_tokens": 0,
+ "reload_exact": true,
+ "model": {
+  "name": "FieldModel(1-layer GRU, shared token embedding + modality embedding)",
+  "params": 188272,
+  "d": 48,
+  "forward_ok": true,
+  "random_loss": 7.492916107177734,
+  "backward_grads_finite": true
+ },
+ "note": "Data-learned k-means codebooks replace hand quantizers for image/audio; all tokens still in one flat field; no training, no capability, no release."
+}

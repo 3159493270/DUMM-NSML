@@ -1,0 +1,22 @@
+{
+ "note": "balanced 3-5 block OOD test with floor distractors; hierarchical model trained on balanced curriculum; no slow loop; not L1/paper",
+ "n_train": 480,
+ "n_test": 240,
+ "mismatch_count": 0,
+ "mismatch_head": [],
+ "test_base_accuracy": 0.8541666865348816,
+ "test_fall_accuracy": 0.824999988079071,
+ "test_combined_event_accuracy": 0.7333333333333333,
+ "test_event_counts": {
+  "moved": 24,
+  "blocked": 24,
+  "blocked_heavy": 24,
+  "pushed": 24,
+  "no_block": 24,
+  "moved+fall": 24,
+  "blocked+fall": 24,
+  "blocked_heavy+fall": 24,
+  "pushed+fall": 24,
+  "no_block+fall": 24
+ }
+}

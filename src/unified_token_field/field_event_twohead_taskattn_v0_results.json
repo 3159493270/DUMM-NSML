@@ -1,0 +1,24 @@
+{
+ "note": "shared FieldModel + two task-specific attention heads (base 5 + fall 2); balanced curriculum 480 / OOD 240; 3 seeds; no slow loop; not L1/paper",
+ "seeds": {
+  "31": {
+   "base_acc": 0.862500011920929,
+   "fall_acc": 1.0,
+   "event_acc": 0.8625
+  },
+  "32": {
+   "base_acc": 0.8374999761581421,
+   "fall_acc": 1.0,
+   "event_acc": 0.8375
+  },
+  "33": {
+   "base_acc": 0.862500011920929,
+   "fall_acc": 1.0,
+   "event_acc": 0.8625
+  }
+ },
+ "mean_base": 0.8541666666666666,
+ "mean_fall": 1.0,
+ "mean_event": 0.8541666666666666,
+ "model_params": 257196
+}

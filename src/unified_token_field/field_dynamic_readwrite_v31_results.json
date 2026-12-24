@@ -1,0 +1,77 @@
+{
+ "prereg": "field_dynamic_readwrite_v31_preregistration.md",
+ "seeds": [
+  20261271,
+  20261272,
+  20261273
+ ],
+ "steps": 800,
+ "batch": 32,
+ "eval_n": 200,
+ "random_baseline": 0.125,
+ "criterion": "read/write mean >= .90 and every seed >= .80; finite check",
+ "v3_negative_preserved": {
+  "file": "field_dynamic_readwrite_results.json",
+  "note": "v3 fast/slow NaN; read/write 0; passed false"
+ },
+ "v2_preserved": {
+  "file": "field_readwrite_results.json",
+  "read": 1.0,
+  "write": 1.0
+ },
+ "runs": [
+  {
+   "seed": 20261271,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "write_conf_mean": 0.99951,
+   "fast_norm": 0.381214,
+   "slow_norm": 0.032886,
+   "nan_seen": false,
+   "steps_completed": 800,
+   "train_loss_first": 14.9271,
+   "train_loss_last": 0.0011,
+   "params": 370944
+  },
+  {
+   "seed": 20261272,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "write_conf_mean": 0.99963,
+   "fast_norm": 0.375809,
+   "slow_norm": 0.034249,
+   "nan_seen": false,
+   "steps_completed": 800,
+   "train_loss_first": 14.9546,
+   "train_loss_last": 0.0008,
+   "params": 370944
+  },
+  {
+   "seed": 20261273,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "write_conf_mean": 0.99974,
+   "fast_norm": 0.352976,
+   "slow_norm": 0.031418,
+   "nan_seen": false,
+   "steps_completed": 800,
+   "train_loss_first": 15.1612,
+   "train_loss_last": 0.0005,
+   "params": 370944
+  }
+ ],
+ "writeback": {
+  "episodes_tested": 40,
+  "written": 40,
+  "next_turn_correct": 40,
+  "next_turn_acc": 1.0,
+  "threshold": 0.9,
+  "field_saved": "field_dynamic_readwrite_v31_field.json"
+ },
+ "reload_exact": true,
+ "mean_read_acc": 1.0,
+ "mean_write_acc": 1.0,
+ "passed": true,
+ "elapsed_s": 22.3,
+ "note": "v3.1 normalized fast/slow Hebbian (unit h, matrix norm <=1) + v2 read/write on ONE flat field; toy only; v3 NaN failure preserved; no page table/captions/teacher; no release."
+}

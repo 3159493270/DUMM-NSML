@@ -1,0 +1,29 @@
+{
+ "note": "raw sine octave-equivalence field v1; 1600 train / 80 epochs; comparison features; no token vocab; toy; not L1/相元",
+ "n_train": 1600,
+ "n_test": 400,
+ "test_f_range": "55-880 Hz (train 110-440); labels are ratio 0.5/1/2 vs non-octave",
+ "seeds": {
+  "31": {
+   "full": 0.8450000286102295,
+   "zero_audio": 0.5299999713897705,
+   "shuffled_second_tone": 0.47749999165534973,
+   "params": 64578
+  },
+  "32": {
+   "full": 0.8675000071525574,
+   "zero_audio": 0.5299999713897705,
+   "shuffled_second_tone": 0.4675000011920929,
+   "params": 64578
+  },
+  "33": {
+   "full": 0.8600000143051147,
+   "zero_audio": 0.5299999713897705,
+   "shuffled_second_tone": 0.4749999940395355,
+   "params": 64578
+  }
+ },
+ "mean_full": 0.8575000166893005,
+ "mean_zero_audio": 0.5299999713897705,
+ "mean_shuffled_second_tone": 0.47333332896232605
+}

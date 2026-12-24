@@ -1,0 +1,39 @@
+{
+ "bridge": "v9 all seeds -> actual atom indexes in one UnifiedTokenField",
+ "student_is_unified_field_backbone": false,
+ "atom_table_total": 235,
+ "seeds": [
+  {
+   "seed": 20262871,
+   "n_tokens": 12,
+   "score": 11,
+   "wrong": [
+    {
+     "atom_id": "graphic.primitive.fill",
+     "atom_index": 157,
+     "answer": 5,
+     "pred": 3,
+     "correct": false,
+     "raw_kind": "graphic transform"
+    }
+   ],
+   "reload_exact": true
+  },
+  {
+   "seed": 20262872,
+   "n_tokens": 12,
+   "score": 12,
+   "wrong": [],
+   "reload_exact": true
+  },
+  {
+   "seed": 20262873,
+   "n_tokens": 12,
+   "score": 12,
+   "wrong": [],
+   "reload_exact": true
+  }
+ ],
+ "note": "diagnostic bridge only; standalone student; not end-to-end; not L1 full; no release",
+ "elapsed_s": 0.5
+}

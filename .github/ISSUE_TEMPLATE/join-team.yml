@@ -1,0 +1,63 @@
+name: Join the team
+description: 申请加入 DUMM 公开研究团队（先过 Gate 1，再提交 Gate 2）
+title: "[JOIN] "
+labels: ["join-team"]
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请先读 [JOIN_TEAM.md](https://github.com/3159493270/DUMM-NSML/blob/main/JOIN_TEAM.md)。
+        不要在这里贴 token、私钥、密码或未公开的考试 key。
+  - type: input
+    id: handle
+    attributes:
+      label: GitHub handle
+      placeholder: "@your-handle"
+    validations:
+      required: true
+  - type: input
+    id: commit
+    attributes:
+      label: Gate 1 commit SHA
+      placeholder: "git rev-parse HEAD"
+    validations:
+      required: true
+  - type: textarea
+    id: gate1
+    attributes:
+      label: Gate 1 结果
+      description: 贴 `python verify/run_gate.py` 的 PASS 输出，或 gate_report.json 的关键字段/summary（不要上传整个仓库）。
+      render: shell
+    validations:
+      required: true
+  - type: dropdown
+    id: gate2
+    attributes:
+      label: Gate 2 类型
+      options:
+        - A 独立复现
+        - B 反例/审计
+        - C 新验证任务
+        - D 开放问题方案
+        - 还没想好，想先讨论
+    validations:
+      required: true
+  - type: textarea
+    id: plan
+    attributes:
+      label: 研究门计划/产出
+      description: 问题、判据、命令、边界、PR/附件链接。负结果也写清。
+    validations:
+      required: true
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: 确认
+      options:
+        - label: 我承诺不伪造日志、不抄答案、不绕验证、不提交凭据/隐私数据。
+          required: true
+        - label: 我同意代码按 Apache-2.0、论文/文档按 CC BY 4.0 许可。
+          required: true
+        - label: 我知道本仓库主线已冻结，社区实验会按外部实验标注。
+          required: true

@@ -1,0 +1,113 @@
+{
+ "bridge": "v8 all seeds -> actual atom indexes in one UnifiedTokenField",
+ "student_is_unified_field_backbone": false,
+ "atom_table_total": 235,
+ "seeds": [
+  {
+   "seed": 20262871,
+   "n_tokens": 12,
+   "score": 10,
+   "wrong": [
+    {
+     "atom_id": "lang.phoneme.final.i",
+     "atom_index": 192,
+     "answer": 6,
+     "pred": 5,
+     "correct": false,
+     "raw_kind": "final 日"
+    },
+    {
+     "atom_id": "lang.phoneme.tone.4",
+     "atom_index": 230,
+     "answer": 2,
+     "pred": 3,
+     "correct": false,
+     "raw_kind": "tone 日"
+    }
+   ],
+   "reload_exact": true
+  },
+  {
+   "seed": 20262872,
+   "n_tokens": 12,
+   "score": 9,
+   "wrong": [
+    {
+     "atom_id": "lang.phoneme.final.i",
+     "atom_index": 192,
+     "answer": 6,
+     "pred": 5,
+     "correct": false,
+     "raw_kind": "final 日"
+    },
+    {
+     "atom_id": "lang.phoneme.tone.4",
+     "atom_index": 230,
+     "answer": 2,
+     "pred": 3,
+     "correct": false,
+     "raw_kind": "tone 日"
+    },
+    {
+     "atom_id": "graphic.primitive.curve",
+     "atom_index": 156,
+     "answer": 1,
+     "pred": 2,
+     "correct": false,
+     "raw_kind": "graphic line"
+    }
+   ],
+   "reload_exact": true
+  },
+  {
+   "seed": 20262873,
+   "n_tokens": 12,
+   "score": 7,
+   "wrong": [
+    {
+     "atom_id": "lang.grapheme.6708",
+     "atom_index": 130,
+     "answer": 10,
+     "pred": 11,
+     "correct": false,
+     "raw_kind": "grapheme 日"
+    },
+    {
+     "atom_id": "lang.phoneme.initial.y",
+     "atom_index": 169,
+     "answer": 7,
+     "pred": 12,
+     "correct": false,
+     "raw_kind": "initial 日"
+    },
+    {
+     "atom_id": "lang.phoneme.final.i",
+     "atom_index": 192,
+     "answer": 6,
+     "pred": 5,
+     "correct": false,
+     "raw_kind": "final 日"
+    },
+    {
+     "atom_id": "lang.phoneme.tone.4",
+     "atom_index": 230,
+     "answer": 2,
+     "pred": 3,
+     "correct": false,
+     "raw_kind": "tone 日"
+    },
+    {
+     "atom_id": "graphic.primitive.fill",
+     "atom_index": 157,
+     "answer": 5,
+     "pred": 3,
+     "correct": false,
+     "raw_kind": "graphic transform"
+    }
+   ],
+   "reload_exact": true
+  }
+ ],
+ "note": "diagnostic bridge only; standalone student; not end-to-end; not L1 full; no release",
+ "elapsed_s": 0.4
+}

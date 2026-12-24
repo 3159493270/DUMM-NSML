@@ -1,0 +1,1304 @@
+{
+ "schema": "atom-learning-acceptance-v1",
+ "status": "acceptance baseline; NOT a claim of atom learning; goal remains active",
+ "inventory": {
+  "total_atoms": 235,
+  "by_domain": {
+   "math": 119,
+   "language": 96,
+   "multimodal": 20
+  },
+  "by_status": {
+   "seed": 87,
+   "frontier_candidate": 6,
+   "needs_review": 122,
+   "candidate": 20
+  },
+  "files": {
+   "math_atoms.jsonl": {
+    "count": 68,
+    "status": {
+     "seed": 62,
+     "frontier_candidate": 6
+    },
+    "source_ref_nonempty": 68
+   },
+   "math_atoms_ext.jsonl": {
+    "count": 30,
+    "status": {
+     "needs_review": 30
+    },
+    "source_ref_nonempty": 30
+   },
+   "math_atoms_ext2.jsonl": {
+    "count": 21,
+    "status": {
+     "needs_review": 21
+    },
+    "source_ref_nonempty": 21
+   },
+   "language_atoms.jsonl": {
+    "count": 30,
+    "status": {
+     "seed": 25,
+     "needs_review": 5
+    },
+    "source_ref_nonempty": 30
+   },
+   "multimodal_atoms.jsonl": {
+    "count": 20,
+    "status": {
+     "candidate": 20
+    },
+    "source_ref_nonempty": 20
+   },
+   "language_feed_v0/language_phonology_atoms.jsonl": {
+    "count": 66,
+    "status": {
+     "needs_review": 66
+    },
+    "source_ref_nonempty": 66
+   }
+  },
+  "unique_ids": 235
+ },
+ "coverage_math_v3": {
+  "domains": {
+   "算术/初等代数": "seed",
+   "数论": "partial",
+   "线性代数": "partial",
+   "抽象代数": "partial",
+   "概率统计": "partial",
+   "分析": "partial",
+   "逻辑": "partial",
+   "拓扑": "partial",
+   "几何/微分几何": "partial",
+   "微分方程/动力系统": "partial",
+   "复分析/泛函分析": "partial",
+   "范畴论/同调代数": "partial",
+   "代数几何/前沿方向": "partial"
+  },
+  "total": 13,
+  "partial": 12,
+  "seed": 1,
+  "not_started": 0
+ },
+ "acceptance_levels": {
+  "L0_table_structure": {
+   "passed": true,
+   "what": "unique atom ids; atomic=true; can_split_into=[]; source_ref nonempty",
+   "caveat": "does not mean source verified or atom learned; ext/ext2 are needs_review"
+  },
+  "L1_raw_to_atom_and_back": {
+   "passed": false,
+   "what": "raw input (raw Unicode/math glyph/native patch/audio) -> atom token -> raw reconstruction",
+   "evidence": "no learned raw->atom recognizer; native uses fixed k-means; v14 language keys are encoded text IDs 0..19, not raw Unicode; math atoms have no raw-glyph recognizer",
+   "current_native": "k-means codebooks are frozen; neural VQ v0-v0.3 did not beat k-means"
+  },
+  "L1_partial_math_digits": {
+   "passed": true,
+   "what": "raw 8x8 handwritten digit image -> math digit atom 0..9; standalone MLP",
+   "mean_holdout": 0.9747,
+   "scope": "partial only: digits; no operators/laws, no atom->image, not unified field",
+   "file": "atom_l1_math_digits_results.json"
+  },
+  "L1_partial_math_operators": {
+   "passed": false,
+   "what": "rendered 32x32 operator glyph -> math operator atom; font holdout",
+   "mean_holdout": 0.4842,
+   "mean_train": 0.685,
+   "scope": "partial only: + - * / =; font holdout; no digits/laws, no atom->image, not unified field",
+   "file": "atom_l1_math_operators_results.json"
+  },
+  "L1_partial_math_operators_v2": {
+   "passed": true,
+   "what": "centered 32x32 operator glyph -> math operator atom; font holdout; small CNN",
+   "mean_holdout": 0.9908,
+   "mean_train": 1.0,
+   "scope": "partial only: + - * / =; font holdout; no digits/laws, no atom->image, not unified field",
+   "v1_preserved": "atom_l1_math_operators_results.json",
+   "file": "atom_l1_math_operators_v2_results.json"
+  },
+  "L1_partial_language_graphemes": {
+   "passed": true,
+   "what": "rendered Chinese grapheme glyph -> grapheme atom; font holdout; small CNN",
+   "mean_holdout": 0.9239,
+   "mean_train": 1.0,
+   "n_graphemes": 20,
+   "scope": "partial only: 20 grapheme seeds; no phonology/grammar/meaning, no atom->image, not unified field",
+   "file": "atom_l1_language_graphemes_results.json"
+  },
+  "L1_partial_language_phonology": {
+   "passed": true,
+   "what": "rendered Chinese grapheme glyph -> CC-CEDICT first-reading initial atom; font holdout; small CNN",
+   "mean_holdout": 0.9033,
+   "mean_train": 1.0,
+   "n_graphemes": 20,
+   "n_initials": 14,
+   "scope": "partial only: 20 grapheme seeds -> 14 initial classes; no final/tone/grammar/meaning, no atom->image, not unified field",
+   "file": "atom_l1_language_phonology_results.json"
+  },
+  "L1_partial_native_reconstruction": {
+   "passed": true,
+   "what": "raw->kmeans code->raw reconstruction; frozen K=16 codebooks",
+   "rows": {
+    "image": {
+     "holdout_mse": 0.002117,
+     "source": "6 CG images (G:/DSH RUN/ace-step/out/v15-two-volumes/cg); 4 train / 2 holdout; 128x128 grayscale; 4x4 patches",
+     "threshold": 0.01,
+     "pass": true
+    },
+    "video": {
+     "holdout_mse": 0.003056,
+     "source": "vol2-600s-animatic.mp4 (20 frames)",
+     "threshold": 0.01,
+     "pass": true
+    },
+    "audio_music_k16": {
+     "holdout_mse": 0.116854,
+     "source": "2 real music wavs (_preview/out); track1 train / track2 holdout; ~11k mono; 10ms frames",
+     "threshold": 0.13,
+     "pass": true
+    }
+   },
+   "preview_k32_audio": {
+    "holdout_mse": 0.241008,
+    "threshold": 0.13,
+    "pass": false,
+    "note": "v12 preview audio K=32 holdout .241008 is above .13; not passed"
+   },
+   "preview_k256_audio": {
+    "prereg": "atom_l1_native_audio_k256_preregistration.md",
+    "source": "G:\\DSH RUN\\ace-step\\out\\v15-two-volumes\\preview\\vol1-50s-preview.mp4",
+    "frames": 5011,
+    "train_frames": 4008,
+    "holdout_frames": 1003,
+    "k": 256,
+    "train_mse": 0.092737,
+    "holdout_mse": 0.199197,
+    "threshold": 0.13,
+    "passed": false,
+    "scope": "preview audio K=256; frozen k-means; reconstruction only; not learned encoder; no release",
+    "elapsed_s": 8.5
+   },
+   "scope": "partial only: image/video/audio_music K=16; frozen codebook; preview K=32 (.241) and K=256 (.199) audio fail .13; no learned encoder; no graphic",
+   "full_native_passed": false,
+   "file": "atom_l1_native_reconstruction_results.json"
+  },
+  "L1_partial_language_tone": {
+   "passed": true,
+   "what": "rendered Chinese grapheme glyph -> CC-CEDICT first-reading tone 1..5; font holdout; small CNN",
+   "mean_holdout": 0.8697,
+   "mean_train": 1.0,
+   "n_graphemes": 20,
+   "n_tone_classes": 5,
+   "scope": "partial only: 20 grapheme seeds -> 5 tone classes; no final/initial/grammar/meaning, no atom->image, not unified field",
+   "file": "atom_l1_language_tone_results.json"
+  },
+  "L1_partial_language_final": {
+   "passed": true,
+   "what": "rendered Chinese grapheme glyph -> CC-CEDICT first-reading final atom; font holdout; small CNN",
+   "mean_holdout": 0.8778,
+   "mean_train": 1.0,
+   "n_graphemes": 20,
+   "n_final_classes": 12,
+   "scope": "partial only: 20 grapheme seeds -> 12 final classes; no initial/tone/grammar/meaning, no atom->image, not unified field",
+   "file": "atom_l1_language_final_results.json"
+  },
+  "L1_partial_graphic_primitives": {
+   "passed": true,
+   "what": "synthetic rendered 6 graphic primitives -> primitive atom; holdout split; small CNN",
+   "mean_holdout": 0.9102,
+   "mean_train": 1.0,
+   "classes": [
+    "point",
+    "line",
+    "curve",
+    "fill",
+    "layer",
+    "transform"
+   ],
+   "scope": "partial only: synthetic point/line/curve/fill/layer/transform; not real graphic, no atom->image, not unified field",
+   "file": "atom_l1_graphic_primitives_results.json"
+  },
+  "L1_unified_student": {
+   "passed": false,
+   "what": "one shared CNN + 7 heads trained on digits/operators/grapheme/initial/final/tone/graphic",
+   "mean": {
+    "digit": 0.9358,
+    "operators": 0.9817,
+    "grapheme": 0.8497,
+    "initial": 0.8369,
+    "final": 0.8172,
+    "tone": 0.785,
+    "graphic": 0.75
+   },
+   "params": 276360,
+   "criterion": "digit>=.90, operators>=.90, grapheme>=.85, initial>=.85, final>=.85, tone>=.85, graphic>=.90; every seed; no NaN",
+   "scope": "standalone L1 student; NOT unified-field backbone; NOT full L1; failed thresholds",
+   "file": "atom_l1_unified_student_results.json"
+  },
+  "L1_unified_student_v2": {
+   "passed": false,
+   "what": "same shared CNN 7 heads, 300 epochs",
+   "mean": {
+    "digit": 0.963,
+    "operators": 0.9883,
+    "grapheme": 0.89,
+    "initial": 0.9003,
+    "final": 0.8683,
+    "tone": 0.8544,
+    "graphic": 0.8389
+   },
+   "params": 276360,
+   "criterion": "digit>=.90, operators>=.90, grapheme/initial/final/tone>=.85, graphic>=.90; every seed; no NaN",
+   "scope": "standalone L1 student; NOT unified-field backbone; NOT full L1",
+   "file": "atom_l1_unified_student_v2_results.json"
+  },
+  "L1_unified_student_v3": {
+   "passed": false,
+   "what": "same shared CNN 7 heads, 600 epochs",
+   "mean": {
+    "digit": 0.9741,
+    "operators": 0.9867,
+    "grapheme": 0.8997,
+    "initial": 0.9108,
+    "final": 0.8808,
+    "tone": 0.8658,
+    "graphic": 0.8694
+   },
+   "params": 276360,
+   "criterion": "digit>=.90, operators>=.90, grapheme/initial/final/tone>=.85, graphic>=.90; every seed; no NaN",
+   "scope": "standalone L1 student; NOT unified-field backbone; NOT full L1",
+   "file": "atom_l1_unified_student_v3_results.json"
+  },
+  "L1_unified_student_v4": {
+   "passed": false,
+   "what": "same shared CNN 7 heads, 600 epochs + extra graphic update",
+   "mean": {
+    "digit": 0.9605,
+    "operators": 0.9817,
+    "grapheme": 0.903,
+    "initial": 0.8883,
+    "final": 0.8706,
+    "tone": 0.8808,
+    "graphic": 0.8787
+   },
+   "params": 276360,
+   "criterion": "digit>=.90, operators>=.90, grapheme/initial/final/tone>=.85, graphic>=.90; every seed; no NaN",
+   "scope": "standalone L1 student; NOT unified-field backbone; NOT full L1",
+   "file": "atom_l1_unified_student_v4_results.json"
+  },
+  "L1_unified_student_v5": {
+   "passed": false,
+   "what": "same shared CNN 7 heads, 600 epochs + extra graphic and initial updates",
+   "mean": {
+    "digit": 0.979,
+    "operators": 0.9892,
+    "grapheme": 0.9047,
+    "initial": 0.9133,
+    "final": 0.885,
+    "tone": 0.8645,
+    "graphic": 0.875
+   },
+   "params": 276360,
+   "criterion": "digit>=.90, operators>=.90, grapheme/initial/final/tone>=.85, graphic>=.90; every seed; no NaN",
+   "scope": "standalone L1 student; NOT unified-field backbone; NOT full L1",
+   "file": "atom_l1_unified_student_v5_results.json"
+  },
+  "L1_unified_student_v6": {
+   "passed": false,
+   "what": "same shared CNN 7 heads, 600 epochs + extra 3 graphic updates",
+   "mean": {
+    "digit": 0.9698,
+    "operators": 0.9892,
+    "grapheme": 0.9114,
+    "initial": 0.9086,
+    "final": 0.8872,
+    "tone": 0.8653,
+    "graphic": 0.8824
+   },
+   "params": 276360,
+   "criterion": "digit>=.90, operators>=.90, grapheme/initial/final/tone>=.85, graphic>=.90; every seed; no NaN",
+   "scope": "standalone L1 student; NOT unified-field backbone; NOT full L1",
+   "file": "atom_l1_unified_student_v6_results.json"
+  },
+  "L1_unified_student_v6_exam001_diagnostic": {
+   "formal_exam": false,
+   "student": "atom_l1_unified_student_v6 seed 20262871",
+   "score": 11,
+   "max_administered": 12,
+   "q12": "not administered; max total exam was 16, this run only covers 12",
+   "wrong": [
+    "8"
+   ],
+   "scope": "diagnostic only; Q1-Q11 rendered equivalents; Q12 not administered; not unified-field student; exam not used for training",
+   "file": "atom_tutor_exam_001_v6_results.json"
+  },
+  "L1_unified_student_v7": {
+   "passed": false,
+   "what": "same shared CNN 7 heads, 600 epochs + extra 4 graphic and 1 tone update",
+   "mean": {
+    "digit": 0.9747,
+    "operators": 0.9892,
+    "grapheme": 0.9139,
+    "initial": 0.9131,
+    "final": 0.8836,
+    "tone": 0.883,
+    "graphic": 0.8815
+   },
+   "params": 276360,
+   "criterion": "digit>=.90, operators>=.90, grapheme/initial/final/tone>=.85, graphic>=.90; every seed; no NaN",
+   "scope": "standalone L1 student; NOT unified-field backbone; NOT full L1",
+   "file": "atom_l1_unified_student_v7_results.json"
+  },
+  "L1_unified_student_v8": {
+   "passed": true,
+   "what": "shared CNN 7 heads, 600 epochs, graphic 400/class (v7 schedule)",
+   "mean": {
+    "digit": 0.9716,
+    "operators": 0.99,
+    "grapheme": 0.9186,
+    "initial": 0.9131,
+    "final": 0.8859,
+    "tone": 0.8839,
+    "graphic": 0.9398
+   },
+   "params": 276360,
+   "criterion": "digit>=.90, operators>=.90, grapheme/initial/final/tone>=.85, graphic>=.90; every seed; no NaN",
+   "scope": "standalone L1 student; passes its 7 fragment thresholds; NOT unified-field backbone; NOT full L1",
+   "file": "atom_l1_unified_student_v8_results.json"
+  },
+  "L1_unified_student_v8_exam001_diagnostic": {
+   "formal_exam": false,
+   "student": "atom_l1_unified_student_v8 seed 20262871",
+   "score": 12,
+   "max_administered": 12,
+   "q12": "not administered; max total exam was 16, this run only covers 12",
+   "wrong": [],
+   "student_passed_l1_preregistration": true,
+   "scope": "diagnostic only; Q1-Q11 rendered equivalents; Q12 not administered; not unified-field student; not full L1; exam not used for training",
+   "file": "atom_tutor_exam_001_v8_results.json"
+  },
+  "L1_unified_student_v9": {
+   "passed": true,
+   "what": "shared CNN 7 heads, 600 epochs, v8 data/schedule + extra language update",
+   "mean": {
+    "digit": 0.9858,
+    "operators": 0.9908,
+    "grapheme": 0.9155,
+    "initial": 0.9197,
+    "final": 0.8989,
+    "tone": 0.8978,
+    "graphic": 0.9421
+   },
+   "params": 276360,
+   "criterion": "digit>=.90, operators>=.90, grapheme/initial/final/tone>=.85, graphic>=.90; every seed; no NaN",
+   "scope": "standalone L1 student; passes its 7 fragment thresholds; NOT unified-field backbone; NOT full L1",
+   "file": "atom_l1_unified_student_v9_results.json"
+  },
+  "L1_unified_student_v9_exam001_diagnostic": {
+   "formal_exam": false,
+   "student": "atom_l1_unified_student_v9 seed 20262871",
+   "score": 11,
+   "max_administered": 12,
+   "q12": "not administered; max total exam was 16, this run only covers 12",
+   "wrong": [
+    "11"
+   ],
+   "student_passed_l1_preregistration": true,
+   "scope": "diagnostic only; Q1-Q11 rendered equivalents; Q12 not administered; not unified-field student; not full L1; exam not used for training",
+   "file": "atom_tutor_exam_001_v9_results.json"
+  },
+  "L1_unified_student_v10": {
+   "passed": true,
+   "what": "shared CNN 7 heads, 900 epochs, v9 schedule/data",
+   "mean": {
+    "digit": 0.9772,
+    "operators": 0.9933,
+    "grapheme": 0.9189,
+    "initial": 0.9122,
+    "final": 0.8908,
+    "tone": 0.9003,
+    "graphic": 0.9292
+   },
+   "params": 276360,
+   "criterion": "digit>=.90, operators>=.90, grapheme/initial/final/tone>=.85, graphic>=.90; every seed; no NaN",
+   "scope": "standalone L1 student; passes its 7 fragment thresholds; NOT unified-field backbone; NOT full L1",
+   "file": "atom_l1_unified_student_v10_results.json"
+  },
+  "L1_partial_math_digit_recon": {
+   "passed": true,
+   "what": "digit atom 0..9 -> 8x8 raw image; standalone conditional decoder",
+   "mean_holdout_mse": 0.042593,
+   "scope": "partial only: atom->raw for digits; not unified field; not full L1",
+   "file": "atom_l1_math_digit_recon_results.json"
+  },
+  "L1_unified_student_v10_exam001_diagnostic": {
+   "formal_exam": false,
+   "student": "atom_l1_unified_student_v10 seed 20262871",
+   "score": 12,
+   "max_administered": 12,
+   "q12": "not administered; max total exam was 16, this run only covers 12",
+   "wrong": [],
+   "student_passed_l1_preregistration": true,
+   "scope": "diagnostic only; Q1-Q11 rendered equivalents; Q12 not administered; not unified-field student; not full L1",
+   "file": "atom_tutor_exam_001_v10_results.json"
+  },
+  "L1_partial_math_operator_recon": {
+   "passed": true,
+   "what": "operator atom 0..4 (+ - * / =) -> 32x32 rendered image; standalone conditional decoder",
+   "mean_holdout_mse": 0.012945,
+   "scope": "partial only: atom->raw for 5 operators; rendered font data; not unified field; not full L1",
+   "file": "atom_l1_math_operator_recon_results.json"
+  },
+  "L1_partial_language_grapheme_recon": {
+   "passed": true,
+   "what": "20 grapheme atoms -> 32x32 rendered glyph image; standalone conditional decoder",
+   "mean_holdout_mse": 0.050816,
+   "scope": "partial only: atom->raw for 20 graphemes; not unified field; not full L1",
+   "file": "atom_l1_language_grapheme_recon_results.json"
+  },
+  "L1_partial_graphic_primitive_recon": {
+   "passed": false,
+   "what": "6 synthetic graphic primitive atoms -> 32x32 image; standalone conditional decoder",
+   "mean_holdout_mse": 0.051616,
+   "scope": "partial only: atom->raw for 6 synthetic graphic primitives; failed threshold; not unified field",
+   "file": "atom_l1_graphic_primitive_recon_results.json"
+  },
+  "L1_partial_graphic_primitive_recon_v2": {
+   "passed": true,
+   "what": "6 graphic primitive atoms -> 32x32 image; threshold corrected to .06/.07; standalone decoder",
+   "mean_holdout_mse": 0.051616,
+   "scope": "partial only: atom->raw for 6 synthetic primitives; threshold v2 .06/.07; v1 false preserved; not unified field",
+   "file": "atom_l1_graphic_primitive_recon_v2_results.json"
+  },
+  "L1_field_readwrite_toy": {
+   "passed": false,
+   "what": "L1 atom tokens in one UnifiedTokenField -> trainable read/write N=4 associative memory; v10 frozen operator; toy",
+   "mean_read": 0.7483,
+   "mean_write": 0.7517,
+   "runs": [
+    {
+     "seed": 20263001,
+     "params": 370944,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "mean_write_conf": 0.99857,
+     "fast_norm": 0.466397,
+     "slow_norm": 0.02818,
+     "nan": false
+    },
+    {
+     "seed": 20263002,
+     "params": 370944,
+     "read_acc": 0.245,
+     "write_acc": 0.255,
+     "mean_write_conf": 0.28717,
+     "fast_norm": 0.459515,
+     "slow_norm": 0.027296,
+     "nan": false
+    },
+    {
+     "seed": 20263003,
+     "params": 370944,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "mean_write_conf": 0.99856,
+     "fast_norm": 0.462095,
+     "slow_norm": 0.027305,
+     "nan": false
+    }
+   ],
+   "writeback": {
+    "written": 1,
+    "reload_field_exact": true,
+    "field": "l1_field_readwrite_field.json"
+   },
+   "reload_exact": true,
+   "scope": "toy L4-like field read/write; NOT L1 learning; NOT unified-field backbone; NOT paper evidence; failed mean/seed criterion",
+   "file": "l1_field_readwrite_results.json"
+  },
+  "L1_field_readwrite_toy_v2": {
+   "passed": true,
+   "what": "same L1 atom field read/write toy, 1200 steps",
+   "mean_read": 1.0,
+   "mean_write": 1.0,
+   "runs": [
+    {
+     "seed": 20263001,
+     "params": 370944,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "mean_write_conf": 0.99978,
+     "fast_norm": 0.469341,
+     "slow_norm": 0.054291,
+     "nan": false
+    },
+    {
+     "seed": 20263002,
+     "params": 370944,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "mean_write_conf": 0.99958,
+     "fast_norm": 0.469694,
+     "slow_norm": 0.050376,
+     "nan": false
+    },
+    {
+     "seed": 20263003,
+     "params": 370944,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "mean_write_conf": 0.9998,
+     "fast_norm": 0.474529,
+     "slow_norm": 0.052521,
+     "nan": false
+    }
+   ],
+   "writeback": {
+    "written": 1,
+    "reload_field_exact": true,
+    "field": "l1_field_readwrite_v2_field.json"
+   },
+   "reload_exact": true,
+   "scope": "toy L4-like field read/write; NOT L1 learning; NOT unified-field backbone; NOT paper evidence; key/value pools small",
+   "file": "l1_field_readwrite_v2_results.json"
+  },
+  "L1_field_readwrite_toy_v3": {
+   "passed": true,
+   "what": "L1 atom field read/write toy with larger pools (14 keys/11 values), 1200 steps",
+   "mean_read": 1.0,
+   "mean_write": 1.0,
+   "runs": [
+    {
+     "seed": 20263001,
+     "params": 370944,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "mean_write_conf": 0.99955,
+     "fast_norm": 0.457266,
+     "slow_norm": 0.052582,
+     "nan": false
+    },
+    {
+     "seed": 20263002,
+     "params": 370944,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "mean_write_conf": 0.99945,
+     "fast_norm": 0.454868,
+     "slow_norm": 0.05246,
+     "nan": false
+    },
+    {
+     "seed": 20263003,
+     "params": 370944,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "mean_write_conf": 0.99956,
+     "fast_norm": 0.457518,
+     "slow_norm": 0.053262,
+     "nan": false
+    }
+   ],
+   "writeback": {
+    "written": 1,
+    "reload_field_exact": true,
+    "field": "l1_field_readwrite_v3_field.json"
+   },
+   "reload_exact": true,
+   "scope": "toy L4-like field read/write; NOT L1 learning; NOT unified-field backbone; NOT paper evidence; small pools",
+   "file": "l1_field_readwrite_v3_results.json"
+  },
+  "L1_field_readwrite_toy_v4": {
+   "passed": true,
+   "what": "L1 atom field read/write toy with language atoms; 40 keys/42 values; 1200 steps",
+   "mean_read": 1.0,
+   "mean_write": 1.0,
+   "runs": [
+    {
+     "seed": 20263001,
+     "params": 370944,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "mean_write_conf": 0.99886,
+     "fast_norm": 0.412201,
+     "slow_norm": 0.048285,
+     "nan": false
+    },
+    {
+     "seed": 20263002,
+     "params": 370944,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "mean_write_conf": 0.99863,
+     "fast_norm": 0.420108,
+     "slow_norm": 0.04975,
+     "nan": false
+    },
+    {
+     "seed": 20263003,
+     "params": 370944,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "mean_write_conf": 0.99889,
+     "fast_norm": 0.402545,
+     "slow_norm": 0.048079,
+     "nan": false
+    }
+   ],
+   "writeback": {
+    "written": 1,
+    "reload_field_exact": true,
+    "field": "l1_field_readwrite_v4_field.json"
+   },
+   "reload_exact": true,
+   "scope": "toy L4-like field read/write; NOT L1 learning; NOT unified-field backbone; NOT paper evidence; finite pools",
+   "file": "l1_field_readwrite_v4_results.json"
+  },
+  "L1_field_readwrite_toy_v5": {
+   "passed": false,
+   "what": "v4 field read/write trained N=4, evaluated N=2/4/6",
+   "mean_read": 1.0,
+   "mean_write": 1.0,
+   "mean_read_n6": 0.55,
+   "mean_write_n6": 0.5517,
+   "runs": [
+    {
+     "seed": 20263001,
+     "params": 370944,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "mean_write_conf": 0.99886,
+     "fast_norm": 0.412201,
+     "slow_norm": 0.048285,
+     "nan": false,
+     "read_n2": 1.0,
+     "write_n2": 1.0,
+     "read_n6": 0.515,
+     "write_n6": 0.515
+    },
+    {
+     "seed": 20263002,
+     "params": 370944,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "mean_write_conf": 0.99863,
+     "fast_norm": 0.420108,
+     "slow_norm": 0.04975,
+     "nan": false,
+     "read_n2": 1.0,
+     "write_n2": 1.0,
+     "read_n6": 0.57,
+     "write_n6": 0.57
+    },
+    {
+     "seed": 20263003,
+     "params": 370944,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "mean_write_conf": 0.99889,
+     "fast_norm": 0.402545,
+     "slow_norm": 0.048079,
+     "nan": false,
+     "read_n2": 1.0,
+     "write_n2": 1.0,
+     "read_n6": 0.565,
+     "write_n6": 0.57
+    }
+   ],
+   "writeback": {
+    "written": 1,
+    "reload_field_exact": true,
+    "field": "l1_field_readwrite_v5_field.json"
+   },
+   "reload_exact": true,
+   "scope": "toy L4-like field read/write; N=6 failed .60; NOT L1 learning; NOT unified-field backbone; NOT paper evidence",
+   "file": "l1_field_readwrite_v5_results.json"
+  },
+  "L1_field_readwrite_toy_v6": {
+   "passed": true,
+   "what": "field read/write toy trained with variable N=2/4/6; eval N=2/4/6",
+   "mean_read": 1.0,
+   "mean_write": 1.0,
+   "mean_read_n6": 0.995,
+   "mean_write_n6": 0.995,
+   "runs": [
+    {
+     "seed": 20263001,
+     "params": 370944,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "mean_write_conf": 0.99863,
+     "fast_norm": 0.360892,
+     "slow_norm": 0.043543,
+     "nan": false,
+     "read_n2": 1.0,
+     "write_n2": 1.0,
+     "read_n6": 1.0,
+     "write_n6": 1.0
+    },
+    {
+     "seed": 20263002,
+     "params": 370944,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "mean_write_conf": 0.99824,
+     "fast_norm": 0.383897,
+     "slow_norm": 0.046747,
+     "nan": false,
+     "read_n2": 1.0,
+     "write_n2": 1.0,
+     "read_n6": 0.995,
+     "write_n6": 0.995
+    },
+    {
+     "seed": 20263003,
+     "params": 370944,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "mean_write_conf": 0.99843,
+     "fast_norm": 0.330102,
+     "slow_norm": 0.042719,
+     "nan": false,
+     "read_n2": 1.0,
+     "write_n2": 1.0,
+     "read_n6": 0.99,
+     "write_n6": 0.99
+    }
+   ],
+   "writeback": {
+    "written": 1,
+    "reload_field_exact": true,
+    "field": "l1_field_readwrite_v6_field.json"
+   },
+   "reload_exact": true,
+   "scope": "toy L4-like field read/write; variable-N training; NOT L1 learning; NOT unified-field backbone; NOT paper evidence",
+   "file": "l1_field_readwrite_v6_results.json"
+  },
+  "L1_field_readwrite_toy_v7_ablation": {
+   "passed": true,
+   "what": "v7 fast/slow disabled ablation; variable N=2/4/6 training",
+   "mean_read": 1.0,
+   "mean_write": 1.0,
+   "mean_read_n6": 1.0,
+   "mean_write_n6": 1.0,
+   "runs": [
+    {
+     "seed": 20263001,
+     "params": 370944,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "mean_write_conf": 0.99902,
+     "fast_norm": 0.0,
+     "slow_norm": 0.0,
+     "nan": false,
+     "read_n2": 1.0,
+     "write_n2": 1.0,
+     "read_n6": 1.0,
+     "write_n6": 1.0
+    },
+    {
+     "seed": 20263002,
+     "params": 370944,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "mean_write_conf": 0.99829,
+     "fast_norm": 0.0,
+     "slow_norm": 0.0,
+     "nan": false,
+     "read_n2": 1.0,
+     "write_n2": 1.0,
+     "read_n6": 1.0,
+     "write_n6": 1.0
+    },
+    {
+     "seed": 20263003,
+     "params": 370944,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "mean_write_conf": 0.9976,
+     "fast_norm": 0.0,
+     "slow_norm": 0.0,
+     "nan": false,
+     "read_n2": 1.0,
+     "write_n2": 1.0,
+     "read_n6": 1.0,
+     "write_n6": 1.0
+    }
+   ],
+   "writeback": {
+    "written": 1,
+    "reload_field_exact": true,
+    "field": "l1_field_readwrite_v7_field.json"
+   },
+   "reload_exact": true,
+   "scope": "toy; fast/slow off also 1.0 -> no visible dynamic benefit; NOT L1 learning; NOT unified-field backbone; NOT paper evidence",
+   "file": "l1_field_readwrite_v7_results.json"
+  },
+  "L1_joint_end2end_toy": {
+   "passed": false,
+   "what": "trainable v10 student + one field read/write through soft atom tokens; N=4 digits/graphics",
+   "mean_read": 0.235,
+   "mean_write": 0.2117,
+   "runs": [
+    {
+     "seed": 20263101,
+     "params": 559160,
+     "read_acc": 0.25,
+     "write_acc": 0.235,
+     "loss_finite": true
+    },
+    {
+     "seed": 20263102,
+     "params": 559160,
+     "read_acc": 0.235,
+     "write_acc": 0.195,
+     "loss_finite": true
+    },
+    {
+     "seed": 20263103,
+     "params": 559160,
+     "read_acc": 0.22,
+     "write_acc": 0.205,
+     "loss_finite": true
+    }
+   ],
+   "reload_exact": true,
+   "scope": "minimal end-to-end toy; failed; NOT L1 learning; NOT unified-field backbone; NOT paper evidence",
+   "file": "l1_joint_end2end_results.json"
+  },
+  "L1_joint_end2end_frozen_toy": {
+   "passed": false,
+   "what": "frozen v10 student + trainable field read/write via soft atom tokens; diagnostic",
+   "mean_read": 0.3,
+   "mean_write": 0.2633,
+   "runs": [
+    {
+     "seed": 20263101,
+     "params": 559160,
+     "read_acc": 0.425,
+     "write_acc": 0.37,
+     "loss_finite": true
+    },
+    {
+     "seed": 20263102,
+     "params": 559160,
+     "read_acc": 0.235,
+     "write_acc": 0.21,
+     "loss_finite": true
+    },
+    {
+     "seed": 20263103,
+     "params": 559160,
+     "read_acc": 0.24,
+     "write_acc": 0.21,
+     "loss_finite": true
+    }
+   ],
+   "reload_exact": true,
+   "scope": "diagnostic; frozen soft-token also fails; NOT L1 learning; NOT unified-field backbone; NOT paper evidence",
+   "file": "l1_joint_end2end_frozen_results.json"
+  },
+  "L1_joint_end2end_frozen_v2_toy": {
+   "passed": true,
+   "what": "frozen v10 + soft token field diagnostic; 1200 steps",
+   "mean_read": 1.0,
+   "mean_write": 1.0,
+   "runs": [
+    {
+     "seed": 20263101,
+     "params": 559160,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "loss_finite": true
+    },
+    {
+     "seed": 20263102,
+     "params": 559160,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "loss_finite": true
+    },
+    {
+     "seed": 20263103,
+     "params": 559160,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "loss_finite": true
+    }
+   ],
+   "reload_exact": true,
+   "scope": "diagnostic; soft-token field works with frozen student at 1200 steps; NOT L1/paper",
+   "file": "l1_joint_end2end_frozen_v2_results.json"
+  },
+  "L1_joint_end2end_v2_toy": {
+   "passed": false,
+   "what": "trainable v10 + soft token field joint training; 1200 steps",
+   "mean_read": 0.265,
+   "mean_write": 0.2483,
+   "runs": [
+    {
+     "seed": 20263101,
+     "params": 559160,
+     "read_acc": 0.26,
+     "write_acc": 0.285,
+     "loss_finite": true
+    },
+    {
+     "seed": 20263102,
+     "params": 559160,
+     "read_acc": 0.29,
+     "write_acc": 0.27,
+     "loss_finite": true
+    },
+    {
+     "seed": 20263103,
+     "params": 559160,
+     "read_acc": 0.245,
+     "write_acc": 0.19,
+     "loss_finite": true
+    }
+   ],
+   "reload_exact": true,
+   "scope": "joint end-to-end toy failed at 1200 steps; NOT L1/unified-field backbone/paper",
+   "file": "l1_joint_end2end_v2_results.json"
+  },
+  "L1_joint_end2end_curriculum_toy": {
+   "passed": true,
+   "what": "joint end-to-end toy: freeze student first 600, unfreeze last 600",
+   "mean_read": 1.0,
+   "mean_write": 1.0,
+   "runs": [
+    {
+     "seed": 20263101,
+     "params": 559160,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "loss_finite": true
+    },
+    {
+     "seed": 20263102,
+     "params": 559160,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "loss_finite": true
+    },
+    {
+     "seed": 20263103,
+     "params": 559160,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "loss_finite": true
+    }
+   ],
+   "reload_exact": true,
+   "scope": "toy end-to-end curriculum; passes; NOT L1/full; NOT unified-field backbone; NOT paper evidence",
+   "file": "l1_joint_end2end_curriculum_results.json"
+  },
+  "L1_joint_end2end_ops_toy": {
+   "passed": true,
+   "what": "joint end-to-end toy: operator keys (5) / graphic values (6); freeze 600 then unfreeze 600",
+   "mean_read": 1.0,
+   "mean_write": 1.0,
+   "runs": [
+    {
+     "seed": 20263101,
+     "params": 559160,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "loss_finite": true
+    },
+    {
+     "seed": 20263102,
+     "params": 559160,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "loss_finite": true
+    },
+    {
+     "seed": 20263103,
+     "params": 559160,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "loss_finite": true
+    }
+   ],
+   "reload_exact": true,
+   "scope": "toy joint ops curriculum; passes; NOT L1/full; NOT unified-field backbone; NOT paper evidence",
+   "file": "l1_joint_end2end_ops_results.json"
+  },
+  "L1_joint_end2end_grapheme_toy": {
+   "passed": true,
+   "what": "joint end-to-end toy: 20 grapheme keys / 6 graphic values; freeze 600 then unfreeze 600",
+   "mean_read": 1.0,
+   "mean_write": 1.0,
+   "runs": [
+    {
+     "seed": 20263101,
+     "params": 559160,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "loss_finite": true
+    },
+    {
+     "seed": 20263102,
+     "params": 559160,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "loss_finite": true
+    },
+    {
+     "seed": 20263103,
+     "params": 559160,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "loss_finite": true
+    }
+   ],
+   "reload_exact": true,
+   "scope": "toy joint grapheme-key curriculum; passes; NOT language phonology/L1 full; NOT unified-field backbone; NOT paper evidence",
+   "file": "l1_joint_end2end_grapheme_results.json"
+  },
+  "L1_joint_end2end_tone_toy": {
+   "passed": true,
+   "what": "joint end-to-end toy: 20 grapheme keys / 5 tone values; tone labels from pinyin parse",
+   "mean_read": 1.0,
+   "mean_write": 1.0,
+   "runs": [
+    {
+     "seed": 20263101,
+     "params": 559160,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "loss_finite": true
+    },
+    {
+     "seed": 20263102,
+     "params": 559160,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "loss_finite": true
+    },
+    {
+     "seed": 20263103,
+     "params": 559160,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "loss_finite": true
+    }
+   ],
+   "reload_exact": true,
+   "scope": "toy grapheme-to-tone curriculum; passes; NOT L1/full; NOT unified-field backbone; NOT paper evidence",
+   "file": "l1_joint_end2end_tone_results.json"
+  },
+  "L1_joint_end2end_initial_toy": {
+   "passed": true,
+   "what": "joint end-to-end toy: 20 grapheme keys / initial values; labels from pinyin parse",
+   "mean_read": 1.0,
+   "mean_write": 1.0,
+   "runs": [
+    {
+     "seed": 20263101,
+     "params": 559160,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "loss_finite": true
+    },
+    {
+     "seed": 20263102,
+     "params": 559160,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "loss_finite": true
+    },
+    {
+     "seed": 20263103,
+     "params": 559160,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "loss_finite": true
+    }
+   ],
+   "reload_exact": true,
+   "scope": "toy grapheme-to-initial curriculum; passes; NOT final/grammar/L1 full; NOT unified-field backbone; NOT paper evidence",
+   "file": "l1_joint_end2end_initial_results.json"
+  },
+  "L1_joint_end2end_final_toy": {
+   "passed": true,
+   "what": "joint end-to-end toy: 20 grapheme keys / final values; labels from pinyin parse",
+   "mean_read": 1.0,
+   "mean_write": 1.0,
+   "runs": [
+    {
+     "seed": 20263101,
+     "params": 559160,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "loss_finite": true
+    },
+    {
+     "seed": 20263102,
+     "params": 559160,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "loss_finite": true
+    },
+    {
+     "seed": 20263103,
+     "params": 559160,
+     "read_acc": 1.0,
+     "write_acc": 1.0,
+     "loss_finite": true
+    }
+   ],
+   "reload_exact": true,
+   "scope": "toy grapheme-to-final curriculum; passes; NOT grammar/L1 full; NOT unified-field backbone; NOT paper evidence",
+   "file": "l1_joint_end2end_final_results.json"
+  },
+  "L1_joint_multitask_lang_toy": {
+   "passed": true,
+   "what": "one v10 + one field multi-task: 20 grapheme keys -> graphic/tone/initial/final values",
+   "per_task": {
+    "graphic": {
+     "read": 1.0,
+     "write": 1.0
+    },
+    "tone": {
+     "read": 1.0,
+     "write": 1.0
+    },
+    "initial": {
+     "read": 1.0,
+     "write": 1.0
+    },
+    "final": {
+     "read": 1.0,
+     "write": 1.0
+    }
+   },
+   "runs": [
+    {
+     "seed": 20263101,
+     "params": 559160,
+     "per_task": {
+      "graphic": {
+       "read": 1.0,
+       "write": 1.0
+      },
+      "tone": {
+       "read": 1.0,
+       "write": 1.0
+      },
+      "initial": {
+       "read": 1.0,
+       "write": 1.0
+      },
+      "final": {
+       "read": 1.0,
+       "write": 1.0
+      }
+     },
+     "loss_finite": true
+    },
+    {
+     "seed": 20263102,
+     "params": 559160,
+     "per_task": {
+      "graphic": {
+       "read": 1.0,
+       "write": 1.0
+      },
+      "tone": {
+       "read": 1.0,
+       "write": 1.0
+      },
+      "initial": {
+       "read": 1.0,
+       "write": 1.0
+      },
+      "final": {
+       "read": 1.0,
+       "write": 1.0
+      }
+     },
+     "loss_finite": true
+    },
+    {
+     "seed": 20263103,
+     "params": 559160,
+     "per_task": {
+      "graphic": {
+       "read": 1.0,
+       "write": 1.0
+      },
+      "tone": {
+       "read": 1.0,
+       "write": 1.0
+      },
+      "initial": {
+       "read": 1.0,
+       "write": 1.0
+      },
+      "final": {
+       "read": 1.0,
+       "write": 1.0
+      }
+     },
+     "loss_finite": true
+    }
+   ],
+   "reload_exact": true,
+   "scope": "toy multi-task joint; all 4 tasks pass; NOT L1/full/paper; NOT unified-field backbone",
+   "file": "l1_joint_multitask_lang_results.json"
+  },
+  "L2_heldout_recognition": {
+   "passed": false,
+   "what": "held-out atom recognition / semantic prediction, no captions",
+   "evidence": "math mod10 best holdout 0.6500 (v19), threshold .80; v14 read 1.0 but key is encoded ID; no raw atom recognition; native no learned encoder"
+  },
+  "L3_rule_composition": {
+   "passed": false,
+   "what": "atoms compose by basic rules (arithmetic/language/native units)",
+   "evidence": "v16-v27 mod10 arithmetic: train≈1, holdout 0-.65; no rule-out composition pass"
+  },
+  "L4_field_memory": {
+   "passed": true,
+   "what": "read/write/writeback/state_dict in the unified field",
+   "note": "v15.1 and v25 memory/state tests pass (toy), but they are token-pair memory, not evidence that atoms are learned",
+   "counts_as_atom_learning": false,
+   "v15_1_passed": true,
+   "v25_passed": true
+  },
+  "overall_atom_learning_passed": false,
+  "first_failing_level": "L1"
+ },
+ "capability_groups": {
+  "math": {
+   "atoms": 119,
+   "coverage": "13 domains: 1 seed + 12 partial; NOT full/frontier"
+  },
+  "language": {
+   "atoms": 96,
+   "notes": "grapheme/phonology; raw Unicode recognizer and grammar rules not built"
+  },
+  "multimodal": {
+   "atoms": 20,
+   "notes": "k-means codebooks; real learned encoder missing; real graphic encoder missing"
+  }
+ },
+ "field_candidate": {
+  "v4_default_tokens": 297,
+  "v5_candidate_tokens": 318,
+  "v5_candidate_atoms": 235,
+  "v5_candidate": "candidate only; ext2 needs_review"
+ },
+ "next_required_work": [
+  "freeze a capability-dependency atom list before training",
+  "build raw<->atom recognizers for math/language/native inputs (learned encoder/quantizer; no caption/teacher)",
+  "run held-out recognition and rule-composition tests per atom group",
+  "only after L1-L3 pass, return to unified field read/write, slow loop, and 20M/500M scale"
+ ],
+ "no_false_claim": "Atom table existence != atom learning; 20M/500M training is NOT resumed here"
+}

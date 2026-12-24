@@ -1,0 +1,68 @@
+{
+ "prereg": "field_v6_preregistration.md",
+ "seeds": [
+  20261311,
+  20261312,
+  20261313
+ ],
+ "steps": 800,
+ "batch": 32,
+ "eval_n": 200,
+ "random_baseline": 0.0625,
+ "criterion": "read/write mean >= .80 and every seed >= .70; finite",
+ "task": "image/graphic/video key tokens -> audio value tokens; read+write heads; fast/slow; writeback; state_dict",
+ "v5_preserved": "field_multimodal_v5_results.json",
+ "v31_preserved": "field_dynamic_readwrite_v31_results.json",
+ "runs": [
+  {
+   "seed": 20261311,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "write_conf_mean": 0.99933,
+   "fast_norm": 0.267153,
+   "slow_norm": 0.027563,
+   "nan_seen": false,
+   "params": 370944,
+   "train_loss_first": 15.0155,
+   "train_loss_last": 0.0012
+  },
+  {
+   "seed": 20261312,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "write_conf_mean": 0.9995,
+   "fast_norm": 0.221608,
+   "slow_norm": 0.024386,
+   "nan_seen": false,
+   "params": 370944,
+   "train_loss_first": 14.9914,
+   "train_loss_last": 0.0011
+  },
+  {
+   "seed": 20261313,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "write_conf_mean": 0.99926,
+   "fast_norm": 0.289508,
+   "slow_norm": 0.03215,
+   "nan_seen": false,
+   "params": 370944,
+   "train_loss_first": 14.9933,
+   "train_loss_last": 0.0013
+  }
+ ],
+ "writeback": {
+  "episodes_tested": 40,
+  "written": 40,
+  "next_turn_correct": 40,
+  "next_turn_acc": 1.0,
+  "threshold": 0.9,
+  "field_saved": "field_v6_field.json"
+ },
+ "reload_exact": true,
+ "mean_read_acc": 1.0,
+ "mean_write_acc": 1.0,
+ "passed": true,
+ "elapsed_s": 17.1,
+ "note": "v6 full toy loop: unified flat field + image/graphic/video->audio tokens + attention read + write head + fast/slow normalized + same-field writeback + state_dict; synthetic codebooks/commands; toy only; not full T2/T3/T4/T5/architecture/real data/capability/vehicle; no release."
+}

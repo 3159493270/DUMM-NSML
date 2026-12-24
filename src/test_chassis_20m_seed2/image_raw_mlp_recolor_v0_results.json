@@ -1,0 +1,8 @@
+{
+ "note": "raw-pixel + one-hot recolor action MLP fit diagnostic; 32 states; not 相元",
+ "steps": 1000,
+ "train_mse": 0.0,
+ "holdout_mse": 0.01746,
+ "trivial_current_baseline": null,
+ "elapsed_s": 19.1
+}

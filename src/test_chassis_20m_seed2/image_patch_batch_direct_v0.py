@@ -1,0 +1,78 @@
+# -*- coding: utf-8 -*-
+"""Full-batch diagnostic: 16 raw 8x8 RGB patches + one-hot action -> MLP,
+all 16 (8 states x 2 actions) together. Tests whether the 16-patch
+representation+action+decoder can fit the data at all. Not 相元."""
+import json, os, sys, time, torch
+import torch.nn as nn
+import torch.nn.functional as F
+import numpy as np
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, r"G:\DSH RUN\v41_nsml_min\unified_token_field_v0")
+sys.path.insert(0, HERE)
+import torch_directml as dml
+from image_interaction_field_v1 import ImageInteractionField
+from image_pixel_overfit_v0 import randomize, img_tensor
+D = 1280
+
+
+def one_state(f, seed):
+    r = np.random.default_rng(seed); randomize(f, r); f.occluded = False
+    snap = f.snapshot(); o = f.obs()
+    f.restore(snap); n4, _, _ = f.step(4); ta = img_tensor(n4, "cpu")[0]
+    f.restore(snap); n1, _, _ = f.step(1); tb = img_tensor(n1, "cpu")[0]
+    f.restore(snap)
+    return o, ta, tb
+
+
+class PatchBatch(nn.Module):
+    def __init__(self):
+        super().__init__(); self.proj = nn.Linear(8 * 8 * 3, D)
+    def forward(self, x):
+        B = x.shape[0]
+        p = x.unfold(2, 8, 8).unfold(3, 8, 8).permute(0, 2, 3, 1, 4, 5).reshape(B, 16, -1)
+        return self.proj(p)
+
+
+def main(steps=1000):
+    torch.set_num_threads(6); dev = dml.device()
+    tr = [one_state(ImageInteractionField(seed=1), 100 + i) for i in range(8)]
+    ho = [one_state(ImageInteractionField(seed=1), 1000 + i) for i in range(4)]
+    def prep(rows):
+        X = []; Y = []; A = []
+        for o, t4, t1 in rows:
+            x = torch.tensor(o, dtype=torch.float32).permute(2, 0, 1) / 255.0
+            a = torch.zeros(6); a[4] = 1.0
+            X.append(x); A.append(a); Y.append(t4)
+            a = torch.zeros(6); a[1] = 1.0
+            X.append(x); A.append(a); Y.append(t1)
+        return torch.stack(X).to(dev), torch.stack(A).to(dev), torch.stack(Y).to(dev)
+    Xtr, Atr, Ytr = prep(tr); Xho, Aho, Yho = prep(ho)
+    enc = PatchBatch().to(dev)
+    film_gamma = nn.Linear(6, D).to(dev); film_beta = nn.Linear(6, D).to(dev)
+    dec = nn.Sequential(nn.Linear(16 * D, 512), nn.ReLU(), nn.Linear(512, 1024), nn.ReLU(), nn.Linear(1024, 3 * 32 * 32)).to(dev)
+    params = list(enc.parameters()) + list(film_gamma.parameters()) + list(film_beta.parameters()) + list(dec.parameters())
+    opt = torch.optim.Adam(params, lr=1e-4)
+    def fwd(x, a):
+        fe = enc(x)
+        g = film_gamma(a).unsqueeze(1); b = film_beta(a).unsqueeze(1)
+        z = (fe * (1 + g) + b).reshape(x.shape[0], -1)
+        return dec(z).view(-1, 3, 32, 32)
+    t0 = time.time(); hist = []
+    for step in range(steps):
+        pred = fwd(Xtr, Atr)
+        loss = F.mse_loss(pred, Ytr)
+        opt.zero_grad(); loss.backward(); opt.step()
+        if step < 3 or step % 200 == 0:
+            hist.append({"step": step, "loss": round(float(loss.item()), 5)}); print(hist[-1], flush=True)
+    with torch.no_grad():
+        tr_mse = float(F.mse_loss(fwd(Xtr, Atr), Ytr).item())
+        ho_mse = float(F.mse_loss(fwd(Xho, Aho), Yho).item())
+    res = {"note": "full-batch raw 16-patch + one-hot action + MLP direct diagnostic; not 相元",
+           "steps": steps, "train_mse": round(tr_mse, 6), "holdout_mse": round(ho_mse, 6),
+           "elapsed_s": round(time.time() - t0, 1), "history": hist}
+    open(os.path.join(HERE, "image_patch_batch_direct_v0_results.json"), "w", encoding="utf-8").write(
+        json.dumps(res, ensure_ascii=False, indent=1)); print("RESULT", json.dumps(res, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,10 @@
+{
+ "note": "ephemeral Ed25519 prototype test; NOT official key/manifest",
+ "results": {
+  "signed_verify": true,
+  "tamper_family_verify": false,
+  "tamper_seal_verify": false,
+  "other_key_verify": false,
+  "private_key_written": false
+ }
+}

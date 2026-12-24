@@ -1,0 +1,28 @@
+{
+ "note": "dedicated fall binary head; balanced curriculum 480 / OOD 240; seeds 31/32/33; no slow loop; not L1/paper",
+ "seeds": {
+  "31": {
+   "fall_acc": 1.0,
+   "tp": 120,
+   "tn": 120,
+   "fp": 0,
+   "fn": 0
+  },
+  "32": {
+   "fall_acc": 1.0,
+   "tp": 120,
+   "tn": 120,
+   "fp": 0,
+   "fn": 0
+  },
+  "33": {
+   "fall_acc": 1.0,
+   "tp": 120,
+   "tn": 120,
+   "fp": 0,
+   "fn": 0
+  }
+ },
+ "mean_fall_acc": 1.0,
+ "std_fall_acc": 0.0
+}

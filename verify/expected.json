@@ -1,0 +1,44 @@
+{
+  "schema": "dumm-nsml-gate-expected-v1",
+  "frozen": "2026-12-24",
+  "doi": "10.5281/zenodo.25595729",
+  "paper_marker": "公开预印本 v1",
+  "paper_min_bytes": 1000000,
+  "atom_total": 253,
+  "atom_status": {
+    "seed": 87,
+    "frontier_candidate": 6,
+    "needs_review": 136,
+    "candidate": 24
+  },
+  "field_modalities": [
+    "text",
+    "math",
+    "image",
+    "graphic",
+    "audio",
+    "video",
+    "xiangyuan"
+  ],
+  "field_vocab_size": 1792,
+  "field_stride": 256,
+  "required_files": [
+    "paper/DUMM-preprint-v1-20261224.pdf",
+    "paper/DUMM-preprint-v1-20261224.md",
+    "paper/PUBLICATION_NOTE.md",
+    "src/unified_token_field/field.py",
+    "src/unified_token_field/field_model.py",
+    "src/atoms/math_atoms.jsonl",
+    "src/atoms/language_atoms.jsonl",
+    "src/atoms/language_feed_v0/language_phonology_atoms.jsonl",
+    "src/atoms/multimodal_atoms.jsonl",
+    "src/atoms/music_atoms.jsonl",
+    "src/test_chassis_20m_seed2/all_six_rawstate_v0.py",
+    "src/test_chassis_20m_seed2/all_six_learn_exam_v0.py",
+    "src/test_chassis_20m_seed2/xiangyuan_exam_v0.py"
+  ],
+  "forbidden_files": [
+    "src/test_chassis_20m_seed2/xiangyuan_exam_raw_keys_v0.json",
+    "src/test_chassis_20m_seed2/xiangyuan_exam_raw_keys_v0.py"
+  ]
+}

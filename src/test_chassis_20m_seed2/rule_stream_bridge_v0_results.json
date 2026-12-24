@@ -1,0 +1,86 @@
+{
+ "note": "same-20M bridge interface smoke (raw image/music tokens + existing class_head); not trained result; not factory",
+ "history": [
+  {
+   "step": 0,
+   "task": "image",
+   "len": 387,
+   "label": 0,
+   "loss": 0.0003,
+   "pred": 0
+  },
+  {
+   "step": 1,
+   "task": "music",
+   "len": 35,
+   "label": 0,
+   "loss": 0.0012,
+   "pred": 0
+  },
+  {
+   "step": 2,
+   "task": "image",
+   "len": 387,
+   "label": 1,
+   "loss": 11.1738,
+   "pred": 0
+  },
+  {
+   "step": 3,
+   "task": "music",
+   "len": 35,
+   "label": 1,
+   "loss": 7.5444,
+   "pred": 0
+  },
+  {
+   "step": 4,
+   "task": "image",
+   "len": 387,
+   "label": 1,
+   "loss": 9.023,
+   "pred": 0
+  },
+  {
+   "step": 5,
+   "task": "music",
+   "len": 35,
+   "label": 1,
+   "loss": 5.7312,
+   "pred": 0
+  },
+  {
+   "step": 6,
+   "task": "image",
+   "len": 387,
+   "label": 0,
+   "loss": 0.0015,
+   "pred": 0
+  },
+  {
+   "step": 7,
+   "task": "music",
+   "len": 35,
+   "label": 1,
+   "loss": 3.7949,
+   "pred": 0
+  },
+  {
+   "step": 8,
+   "task": "image",
+   "len": 387,
+   "label": 1,
+   "loss": 4.4971,
+   "pred": 0
+  },
+  {
+   "step": 9,
+   "task": "music",
+   "len": 35,
+   "label": 0,
+   "loss": 0.1522,
+   "pred": 0
+  }
+ ],
+ "elapsed_s": 9.0
+}

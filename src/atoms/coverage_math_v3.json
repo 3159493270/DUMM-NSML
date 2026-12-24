@@ -1,0 +1,82 @@
+{
+ "note": "Extension coverage, not full. All new rows needs_review; sources still pending. + ext2 21 candidates (needs_review; sources pending); coverage still not full.",
+ "domains": [
+  {
+   "domain": "算术/初等代数",
+   "status": "seed",
+   "notes": "原有 68 原子种子"
+  },
+  {
+   "domain": "数论",
+   "status": "partial",
+   "notes": "整除/gcd/素数/同余/带余除法；合法性与更深定理未核"
+  },
+  {
+   "domain": "线性代数",
+   "status": "partial",
+   "notes": "向量空间加法/数乘公理；矩阵/张量待列"
+  },
+  {
+   "domain": "抽象代数",
+   "status": "partial",
+   "notes": "环/域公理扩展；群/模/理想待列"
+  },
+  {
+   "domain": "概率统计",
+   "status": "partial",
+   "notes": "概率三公理/条件概率/随机变量定义；统计待列"
+  },
+  {
+   "domain": "分析",
+   "status": "partial",
+   "notes": "连续/Cauchy/开集连续性；更前沿待列"
+  },
+  {
+   "domain": "逻辑",
+   "status": "partial",
+   "notes": "全称推广/存在实例化；证明论/模型论待列"
+  },
+  {
+   "domain": "拓扑",
+   "status": "partial",
+   "notes": "紧致性定义；更多定义待列"
+  },
+  {
+   "domain": "几何/微分几何",
+   "status": "partial",
+   "notes": "未开始；ext2 几何/微分几何 6 候选"
+  },
+  {
+   "domain": "微分方程/动力系统",
+   "status": "partial",
+   "notes": "未开始；ext2 PDE/动力学 4 候选"
+  },
+  {
+   "domain": "复分析/泛函分析",
+   "status": "partial",
+   "notes": "未开始；ext2 复分析/泛函 6 候选"
+  },
+  {
+   "domain": "范畴论/同调代数",
+   "status": "partial",
+   "notes": "原有范畴公理候选；ext2 范畴/同调 4 候选"
+  },
+  {
+   "domain": "代数几何/前沿方向",
+   "status": "partial",
+   "notes": "未开始；不得假称全量；ext2 1 候选（仅 Nullstellensatz）"
+  }
+ ],
+ "ext2_candidates": 21,
+ "ext2_by_domain": {
+  "geometry": 3,
+  "diffgeom": 3,
+  "pde": 3,
+  "dynamics": 1,
+  "complex": 3,
+  "functional": 3,
+  "category": 3,
+  "homological": 1,
+  "algebraic_geometry": 1
+ }
+}

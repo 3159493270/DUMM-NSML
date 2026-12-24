@@ -1,0 +1,43 @@
+{
+ "prereg": "atom_l1_math_operator_recon_preregistration.md",
+ "seeds": [
+  20262931,
+  20262932,
+  20262933
+ ],
+ "symbols": [
+  "+",
+  "-",
+  "*",
+  "/",
+  "="
+ ],
+ "n_train": 600,
+ "n_holdout": 400,
+ "criterion": "holdout MSE mean <= .02 and every seed <= .025",
+ "scope": "L1 partial atom->raw only: 5 operators; standalone decoder, not unified field; no laws/language/graphic",
+ "runs": [
+  {
+   "seed": 20262931,
+   "params": 134352,
+   "holdout_mse": 0.012927,
+   "baseline_class_mean_mse": 0.012909
+  },
+  {
+   "seed": 20262932,
+   "params": 134352,
+   "holdout_mse": 0.012925,
+   "baseline_class_mean_mse": 0.012909
+  },
+  {
+   "seed": 20262933,
+   "params": 134352,
+   "holdout_mse": 0.012982,
+   "baseline_class_mean_mse": 0.012909
+  }
+ ],
+ "passed": true,
+ "mean_holdout_mse": 0.012945,
+ "elapsed_s": 4.8,
+ "note": "L1 partial operator atom->raw; class-mean baseline reported; standalone, not unified field; no release."
+}

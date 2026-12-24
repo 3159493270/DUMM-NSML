@@ -1,0 +1,62 @@
+{
+ "note": "base 5-class OOD via 10 one-vs-one pairwise action-attention models; no slow loop; not L1/paper",
+ "n_train": 300,
+ "n_test": 60,
+ "pair_accuracies": {
+  "moved_vs_blocked": 1.0,
+  "moved_vs_blocked_heavy": 1.0,
+  "moved_vs_pushed": 1.0,
+  "moved_vs_no_block": 1.0,
+  "blocked_vs_blocked_heavy": 0.9583333134651184,
+  "blocked_vs_pushed": 1.0,
+  "blocked_vs_no_block": 1.0,
+  "blocked_heavy_vs_pushed": 0.9583333134651184,
+  "blocked_heavy_vs_no_block": 1.0,
+  "pushed_vs_no_block": 1.0
+ },
+ "vote_accuracy": 1.0,
+ "confusion": [
+  [
+   12,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   12,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   12,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   12,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   12
+  ]
+ ],
+ "classes": [
+  "moved",
+  "blocked",
+  "blocked_heavy",
+  "pushed",
+  "no_block"
+ ]
+}

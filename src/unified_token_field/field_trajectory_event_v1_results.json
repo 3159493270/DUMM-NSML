@@ -1,0 +1,39 @@
+{
+ "note": "one-step full-event prediction; balanced 8 curriculum scenes x30; no reward/manual labels; no slow loop; candidate symbols not atoms; not L1/paper",
+ "field_tokens": 178,
+ "field_modalities": {
+  "text": 2,
+  "math": 0,
+  "image": 120,
+  "graphic": 0,
+  "audio": 0,
+  "video": 0,
+  "xiangyuan": 56
+ },
+ "n_episodes": 240,
+ "n_train": 200,
+ "n_test": 40,
+ "event_counts": {
+  "moved": 30,
+  "blocked": 30,
+  "blocked_heavy": 30,
+  "pushed": 30,
+  "no_block": 30,
+  "moved+fall": 60,
+  "pushed+fall": 30
+ },
+ "train_loss_by_epoch": [
+  6.1101690292358395,
+  3.3035608291625977,
+  1.8959830474853516,
+  1.5590142297744751,
+  1.4316748189926147,
+  1.3573055505752563,
+  1.310961856842041,
+  1.2807962131500243
+ ],
+ "test_event_loss": 1.4225170612335205,
+ "test_event_accuracy": 0.25,
+ "model_params": 256576,
+ "state_dict_saved": true
+}

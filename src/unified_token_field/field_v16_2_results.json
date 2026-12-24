@@ -1,0 +1,51 @@
+{
+ "prereg": "field_v16_2_preregistration.md",
+ "seeds": [
+  20262301,
+  20262302,
+  20262303
+ ],
+ "train_pairs": 80,
+ "holdout_pairs": 20,
+ "split": "fixed random seed 20262400",
+ "random_baseline": 0.1,
+ "steps": 3000,
+ "batch": 32,
+ "d": 128,
+ "criterion": "holdout acc mean >= .80 and every seed >= .70; no NaN",
+ "v16_1_preserved": "field_v16_1_results.json",
+ "runs": [
+  {
+   "seed": 20262301,
+   "nan": false,
+   "params": 560512,
+   "train_acc": 1.0,
+   "holdout_acc": 0.0,
+   "train_loss_first": 7.4881,
+   "train_loss_last": 0.0005
+  },
+  {
+   "seed": 20262302,
+   "nan": false,
+   "params": 560512,
+   "train_acc": 1.0,
+   "holdout_acc": 0.0,
+   "train_loss_first": 7.6069,
+   "train_loss_last": 0.0006
+  },
+  {
+   "seed": 20262303,
+   "nan": false,
+   "params": 560512,
+   "train_acc": 1.0,
+   "holdout_acc": 0.0,
+   "train_loss_first": 7.586,
+   "train_loss_last": 0.0006
+  }
+ ],
+ "passed": false,
+ "mean_holdout": 0.0,
+ "mean_train": 1.0,
+ "elapsed_s": 32.8,
+ "note": "v16.2 random holdout diagnostic for math-atom addition mod 10; toy only; not full math/T2-T5/capability; no release."
+}

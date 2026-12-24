@@ -1,0 +1,61 @@
+{
+ "prereg": "atom_l1_unified_student_v7_preregistration.md",
+ "seeds": [
+  20262871,
+  20262872,
+  20262873
+ ],
+ "model": "L1UnifiedStudent shared CNN + 7 heads (standalone; not unified field)",
+ "epochs": 600,
+ "extra_tasks": "4 extra graphic + 1 extra tone",
+ "criterion": "digit>=.90, operators>=.90, grapheme/initial/final/tone>=.85, graphic>=.90; every seed; no NaN",
+ "v6_preserved": "atom_l1_unified_student_v6_results.json",
+ "runs": [
+  {
+   "seed": 20262871,
+   "params": 276360,
+   "digit": 0.9704,
+   "operators": 0.99,
+   "grapheme": 0.9117,
+   "initial": 0.9175,
+   "final": 0.8817,
+   "tone": 0.905,
+   "graphic": 0.9028
+  },
+  {
+   "seed": 20262872,
+   "params": 276360,
+   "digit": 0.9778,
+   "operators": 0.9925,
+   "grapheme": 0.9092,
+   "initial": 0.9,
+   "final": 0.8833,
+   "tone": 0.8783,
+   "graphic": 0.8778
+  },
+  {
+   "seed": 20262873,
+   "params": 276360,
+   "digit": 0.9759,
+   "operators": 0.985,
+   "grapheme": 0.9208,
+   "initial": 0.9217,
+   "final": 0.8858,
+   "tone": 0.8658,
+   "graphic": 0.8639
+  }
+ ],
+ "passed": false,
+ "params": 276360,
+ "mean": {
+  "digit": 0.9747,
+  "operators": 0.9892,
+  "grapheme": 0.9139,
+  "initial": 0.9131,
+  "final": 0.8836,
+  "tone": 0.883,
+  "graphic": 0.8815
+ },
+ "elapsed_s": 71.0,
+ "note": "L1 unified shared-CNN student v7, 600 epochs with extra 4 graphic + 1 tone updates; standalone L1 student, not unified-field backbone, not full L1; exam not used for training; no release."
+}

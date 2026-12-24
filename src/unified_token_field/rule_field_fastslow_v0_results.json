@@ -1,0 +1,30 @@
+{
+ "note": "fast/slow memory surface smoke; one write; no training; no labels; not L1/paper",
+ "field_tokens": 176,
+ "field_modalities": {
+  "text": 0,
+  "math": 0,
+  "image": 120,
+  "graphic": 0,
+  "audio": 0,
+  "video": 0,
+  "xiangyuan": 56
+ },
+ "x_shape": [
+  64
+ ],
+ "before": {
+  "fast": 0.0,
+  "slow": 0.0
+ },
+ "after": {
+  "fast": 1.6063276529312134,
+  "slow": 0.16063274443149567,
+  "fast_slow_diff": 1.445694923400879
+ },
+ "state_dict_keys": [
+  "fast",
+  "slow"
+ ],
+ "state_dict_roundtrip_exact": true
+}

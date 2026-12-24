@@ -1,0 +1,9 @@
+{
+ "note": "image raw-pixel autoencoder representation fix; no labels/tokens; not 相元",
+ "steps": 1000,
+ "final_rec_mse": 0.00104,
+ "embedding_pairwise_mse_mean": 0.006168,
+ "embedding_pairwise_mse_min": 0.0,
+ "embedding_pairwise_mse_max": 0.013937,
+ "elapsed_s": 52.1
+}

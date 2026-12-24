@@ -1,0 +1,27 @@
+{
+ "note": "slow ΔW=U V^T trained by supervised contrastive replay; S=Hebbian slow+ΔW; kNN event retrieval raw vs slow0 vs ΔW; no L1/paper",
+ "knn_event_raw": 0.6583333333333333,
+ "knn_event_slow0": 0.2,
+ "knn_event_delta": 0.7666666666666667,
+ "slow0_effective_rank": 8.211882591247559,
+ "slow0_stable_rank": 1.0413018465042114,
+ "delta_effective_rank": 7.114955425262451,
+ "delta_stable_rank": 1.9765101671218872,
+ "delta_top5": [
+  4.558872699737549,
+  2.8575799465179443,
+  2.5764260292053223,
+  2.1075031757354736,
+  0.9938850998878479
+ ],
+ "rank_R": 64,
+ "state_dict_roundtrip_exact": true,
+ "state_dict_keys": [
+  "fast",
+  "m2",
+  "mean",
+  "n",
+  "slow"
+ ],
+ "train_supervised_contrastive_loss_final": 3.8837530612945557
+}

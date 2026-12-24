@@ -1,0 +1,1055 @@
+{
+ "note": "language interaction rule field v1: raw 9x9 glyph bitmap + raw character sequence + raw [initial, final, tone] triples; actions mutate language objects; feedback comes from glyph/word composition, tone sandhi, syllable phonotactics and a structural grammar; snapshot/restore and counterfactual replay. FIELD ONLY, deterministic, no training, no token statistics.",
+ "actions": [
+  "add_stroke",
+  "remove_stroke",
+  "append_char",
+  "delete_char",
+  "swap_chars",
+  "compose",
+  "set_tone",
+  "set_initial"
+ ],
+ "action_signatures": [
+  "add_stroke(stroke_id)",
+  "remove_stroke(stroke_id)",
+  "append_char(char)",
+  "delete_char(index)",
+  "swap_chars(i, j)",
+  "compose(index)",
+  "set_tone(index, tone)",
+  "set_initial(index, initial)"
+ ],
+ "observation_schema": {
+  "glyph_bitmap": "9x9 0/1 raster of current stroke set (raw)",
+  "text": "raw character sequence string",
+  "syllables": "raw [initial, final, tone] triple per character"
+ },
+ "rule_world": {
+  "glyph_inventory": [
+   "一",
+   "三",
+   "中",
+   "二",
+   "十",
+   "口",
+   "土",
+   "日",
+   "王",
+   "田",
+   "由",
+   "甲",
+   "申",
+   "目"
+  ],
+  "word_composition_rules": [
+   "木+木->林",
+   "火+火->炎",
+   "日+月->明",
+   "女+子->好",
+   "口+鸟->鸣",
+   "人+木->休"
+  ],
+  "tone_sandhi_rules": [
+   "一 before 4th -> 2",
+   "一 before 1st/2nd/3rd -> 4",
+   "一 before neutral -> 1",
+   "一 final -> 1",
+   "不 before 4th -> 2",
+   "3rd + 3rd -> 2nd on first"
+  ],
+  "grammar": "S -> NP PRED PART?; NP -> pron | n | adj n | num cl n; PRED -> cop NP | neg cop NP | vt NP | vi | neg vi | adj | neg adj",
+  "syllable_rule": "Mandarin-ish (initial, final) legality table; tones 0..4"
+ },
+ "checks": {
+  "observable": true,
+  "action_feedback": true,
+  "counterfactual_differs": true,
+  "snapshot_restore_exact": true,
+  "minimal_rule_checks": {
+   "glyph_stroke_composition": true,
+   "tone_sandhi": true,
+   "syllable_phonotactics": true,
+   "grammar_wellformedness": true,
+   "word_composition": true,
+   "sequence_edit_feedback": true
+  }
+ },
+ "all_checks": true,
+ "evidence": {
+  "observable": {
+   "schema_keys": [
+    "glyph_bitmap",
+    "syllables",
+    "text"
+   ],
+   "schema_ok": true,
+   "glyph_bitmap_9x9_binary": true,
+   "raw_text_matches_sequence": true,
+   "raw_syllables_match": true,
+   "glyph_pixels_口": 24,
+   "glyph_pixels_日": 29,
+   "glyph_bitmap_reacts_to_stroke_action": true,
+   "raw_text_reacts_to_append": true,
+   "sample_text_obs": {
+    "text": "你好",
+    "syllables": [
+     [
+      "n",
+      "i",
+      3
+     ],
+     [
+      "h",
+      "ao",
+      3
+     ]
+    ]
+   },
+   "sample_glyph_口_bitmap": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "sample_glyph_日_bitmap": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "action_feedback_trace": [
+   {
+    "action": [
+     "add_stroke",
+     "box_top"
+    ],
+    "event": "stroke_added"
+   },
+   {
+    "action": [
+     "add_stroke",
+     "box_bottom"
+    ],
+    "event": "stroke_added"
+   },
+   {
+    "action": [
+     "add_stroke",
+     "box_left"
+    ],
+    "event": "stroke_added"
+   },
+   {
+    "action": [
+     "add_stroke",
+     "box_right"
+    ],
+    "event": "glyph_formed:口"
+   },
+   {
+    "action": [
+     "add_stroke",
+     "h1"
+    ],
+    "event": "glyph_formed:日"
+   },
+   {
+    "action": [
+     "add_stroke",
+     "h1"
+    ],
+    "event": "stroke_present"
+   },
+   {
+    "action": [
+     "remove_stroke",
+     "h1"
+    ],
+    "event": "glyph_formed:口"
+   },
+   {
+    "action": [
+     "remove_stroke",
+     "box_top"
+    ],
+    "event": "stroke_removed"
+   },
+   {
+    "action": [
+     "remove_stroke",
+     "box_top"
+    ],
+    "event": "stroke_absent"
+   },
+   {
+    "action": [
+     "remove_stroke",
+     "nope"
+    ],
+    "event": "unknown_stroke"
+   },
+   {
+    "action": [
+     "append_char",
+     "好"
+    ],
+    "event": "char_appended"
+   },
+   {
+    "action": [
+     "swap_chars",
+     0,
+     1
+    ],
+    "event": "chars_swapped"
+   },
+   {
+    "action": [
+     "delete_char",
+     0
+    ],
+    "event": "char_deleted"
+   },
+   {
+    "action": [
+     "delete_char",
+     9
+    ],
+    "event": "index_out_of_range"
+   },
+   {
+    "action": [
+     "set_tone",
+     0,
+     2
+    ],
+    "event": "tone_changed"
+   },
+   {
+    "action": [
+     "set_tone",
+     0,
+     5
+    ],
+    "event": "invalid_tone"
+   },
+   {
+    "action": [
+     "set_initial",
+     0,
+     "l"
+    ],
+    "event": "initial_changed"
+   },
+   {
+    "action": [
+     "set_initial",
+     0,
+     "f"
+    ],
+    "event": "invalid_syllable"
+   },
+   {
+    "action": [
+     "set_initial",
+     0,
+     "kk"
+    ],
+    "event": "unknown_initial"
+   },
+   {
+    "action": [
+     "compose",
+     0
+    ],
+    "event": "index_out_of_range"
+   },
+   {
+    "action": [
+     "append_char",
+     "?"
+    ],
+    "event": "unknown_char"
+   },
+   {
+    "action": [
+     "compose",
+     0
+    ],
+    "event": "word_composed:林"
+   },
+   {
+    "action": [
+     "compose",
+     0
+    ],
+    "event": "no_composition_rule"
+   },
+   {
+    "action": [
+     "compose",
+     5
+    ],
+    "event": "index_out_of_range"
+   }
+  ],
+  "glyph_stroke_composition": {
+   "box_chain_add_events": [
+    "stroke_added",
+    "stroke_added",
+    "stroke_added",
+    "glyph_formed:口",
+    "glyph_formed:日",
+    "glyph_formed:田",
+    "glyph_formed:由",
+    "glyph_formed:申"
+   ],
+   "box_chain_remove_events": [
+    "glyph_formed:由",
+    "glyph_formed:田",
+    "glyph_formed:日",
+    "glyph_formed:口",
+    "stroke_removed"
+   ],
+   "box_chain_ok": true,
+   "levels_chain_events": [
+    "glyph_formed:一",
+    "glyph_formed:十",
+    "glyph_formed:土",
+    "glyph_formed:王",
+    "glyph_formed:土",
+    "stroke_removed",
+    "glyph_formed:一"
+   ],
+   "levels_chain_ok": true,
+   "zhong_chain_events": [
+    "stroke_added",
+    "stroke_added",
+    "stroke_added",
+    "glyph_formed:口",
+    "stroke_added",
+    "stroke_added",
+    "glyph_formed:中"
+   ],
+   "zhong_chain_ok": true,
+   "glyphs": {
+    "口": "4 box strokes",
+    "日=口+h1": "add h1 -> 日",
+    "田=日+v_in": "add v_in -> 田",
+    "由=田+v_up": "add v_up -> 由",
+    "申=田+v_up+v_dn": "add v_up,v_dn -> 申",
+    "中=口+v_in+v_up+v_dn": "vertical through box -> 中"
+   }
+  },
+  "grammar_wellformedness": {
+   "cases": {
+    "我是人": {
+     "expected": "sentence",
+     "got": "sentence"
+    },
+    "我不是人": {
+     "expected": "sentence",
+     "got": "sentence"
+    },
+    "我是人吗": {
+     "expected": "sentence",
+     "got": "sentence"
+    },
+    "你好": {
+     "expected": "sentence",
+     "got": "sentence"
+    },
+    "你好吗": {
+     "expected": "sentence",
+     "got": "sentence"
+    },
+    "鸟不鸣": {
+     "expected": "sentence",
+     "got": "sentence"
+    },
+    "我有鸟": {
+     "expected": "sentence",
+     "got": "sentence"
+    },
+    "三只鸟鸣": {
+     "expected": "sentence",
+     "got": "sentence"
+    },
+    "我不好": {
+     "expected": "sentence",
+     "got": "sentence"
+    },
+    "大人": {
+     "expected": "phrase",
+     "got": "phrase"
+    },
+    "一个人": {
+     "expected": "phrase",
+     "got": "phrase"
+    },
+    "我": {
+     "expected": "phrase",
+     "got": "phrase"
+    },
+    "我是": {
+     "expected": "incomplete",
+     "got": "incomplete"
+    },
+    "一个": {
+     "expected": "incomplete",
+     "got": "incomplete"
+    },
+    "人我": {
+     "expected": "ungrammatical",
+     "got": "ungrammatical"
+    },
+    "我不有鸟": {
+     "expected": "ungrammatical",
+     "got": "ungrammatical"
+    },
+    "吗": {
+     "expected": "ungrammatical",
+     "got": "ungrammatical"
+    }
+   },
+   "patterns_count": 128,
+   "patterns_formula": "len(NP)=4, len(PRED)=16, optional_part=2"
+  },
+  "tone_sandhi": {
+   "一": {
+    "expected": [
+     "yi1"
+    ],
+    "got": [
+     "yi1"
+    ],
+    "sandhi": []
+   },
+   "一个": {
+    "expected": [
+     "yi2",
+     "ge4"
+    ],
+    "got": [
+     "yi2",
+     "ge4"
+    ],
+    "sandhi": [
+     {
+      "index": 0,
+      "char": "一",
+      "rule": "yi_before_4th",
+      "underlying": 1,
+      "surface": 2
+     }
+    ]
+   },
+   "一个人": {
+    "expected": [
+     "yi2",
+     "ge4",
+     "ren2"
+    ],
+    "got": [
+     "yi2",
+     "ge4",
+     "ren2"
+    ],
+    "sandhi": [
+     {
+      "index": 0,
+      "char": "一",
+      "rule": "yi_before_4th",
+      "underlying": 1,
+      "surface": 2
+     }
+    ]
+   },
+   "一人": {
+    "expected": [
+     "yi4",
+     "ren2"
+    ],
+    "got": [
+     "yi4",
+     "ren2"
+    ],
+    "sandhi": [
+     {
+      "index": 0,
+      "char": "一",
+      "rule": "yi_before_non4th",
+      "underlying": 1,
+      "surface": 4
+     }
+    ]
+   },
+   "一好": {
+    "expected": [
+     "yi4",
+     "hao3"
+    ],
+    "got": [
+     "yi4",
+     "hao3"
+    ],
+    "sandhi": [
+     {
+      "index": 0,
+      "char": "一",
+      "rule": "yi_before_non4th",
+      "underlying": 1,
+      "surface": 4
+     }
+    ]
+   },
+   "不是": {
+    "expected": [
+     "bu2",
+     "shi4"
+    ],
+    "got": [
+     "bu2",
+     "shi4"
+    ],
+    "sandhi": [
+     {
+      "index": 0,
+      "char": "不",
+      "rule": "bu_before_4th",
+      "underlying": 4,
+      "surface": 2
+     }
+    ]
+   },
+   "不好": {
+    "expected": [
+     "bu4",
+     "hao3"
+    ],
+    "got": [
+     "bu4",
+     "hao3"
+    ],
+    "sandhi": []
+   },
+   "我好": {
+    "expected": [
+     "wo2",
+     "hao3"
+    ],
+    "got": [
+     "wo2",
+     "hao3"
+    ],
+    "sandhi": [
+     {
+      "index": 0,
+      "char": "我",
+      "rule": "third_tone_sandhi",
+      "underlying": 3,
+      "surface": 2
+     }
+    ]
+   },
+   "我不好": {
+    "expected": [
+     "wo3",
+     "bu4",
+     "hao3"
+    ],
+    "got": [
+     "wo3",
+     "bu4",
+     "hao3"
+    ],
+    "sandhi": []
+   },
+   "你好吗": {
+    "expected": [
+     "ni2",
+     "hao3",
+     "ma0"
+    ],
+    "got": [
+     "ni2",
+     "hao3",
+     "ma0"
+    ],
+    "sandhi": [
+     {
+      "index": 0,
+      "char": "你",
+      "rule": "third_tone_sandhi",
+      "underlying": 3,
+      "surface": 2
+     }
+    ]
+   },
+   "我好小": {
+    "expected": [
+     "wo2",
+     "hao2",
+     "xiao3"
+    ],
+    "got": [
+     "wo2",
+     "hao2",
+     "xiao3"
+    ],
+    "sandhi": [
+     {
+      "index": 0,
+      "char": "我",
+      "rule": "third_tone_sandhi",
+      "underlying": 3,
+      "surface": 2
+     },
+     {
+      "index": 1,
+      "char": "好",
+      "rule": "third_tone_sandhi",
+      "underlying": 3,
+      "surface": 2
+     }
+    ]
+   },
+   "三只鸟鸣": {
+    "expected": [
+     "san1",
+     "zhi1",
+     "niao3",
+     "ming2"
+    ],
+    "got": [
+     "san1",
+     "zhi1",
+     "niao3",
+     "ming2"
+    ],
+    "sandhi": []
+   }
+  },
+  "syllable_phonotactics": {
+   "lexicon_readings_valid": true,
+   "action_trace": [
+    "initial_changed",
+    "invalid_syllable",
+    "unknown_initial",
+    "invalid_tone",
+    "initial_changed",
+    "tone_changed"
+   ],
+   "action_checks": {
+    "valid_initial_change": true,
+    "invalid_pair_detected": true,
+    "unknown_initial_rejected": true,
+    "invalid_tone_rejected": true,
+    "repair_valid_syllable": true,
+    "neutral_tone_accepted": true
+   },
+   "final_syllables": [
+    [
+     "n",
+     "i",
+     0
+    ]
+   ]
+  },
+  "word_composition": {
+   "木木": {
+    "event": "word_composed:林",
+    "formed": "林",
+    "syllable": [
+     "l",
+     "in",
+     2
+    ],
+    "grammar_before": "ungrammatical",
+    "grammar_after": "phrase",
+    "opportunity": [
+     {
+      "index": 0,
+      "pair": "木木",
+      "yields": "林"
+     }
+    ],
+    "ok": true
+   },
+   "火火": {
+    "event": "word_composed:炎",
+    "formed": "炎",
+    "syllable": [
+     "y",
+     "an",
+     2
+    ],
+    "grammar_before": "ungrammatical",
+    "grammar_after": "phrase",
+    "opportunity": [
+     {
+      "index": 0,
+      "pair": "火火",
+      "yields": "炎"
+     }
+    ],
+    "ok": true
+   },
+   "日月": {
+    "event": "word_composed:明",
+    "formed": "明",
+    "syllable": [
+     "m",
+     "ing",
+     2
+    ],
+    "grammar_before": "ungrammatical",
+    "grammar_after": "incomplete",
+    "opportunity": [
+     {
+      "index": 0,
+      "pair": "日月",
+      "yields": "明"
+     }
+    ],
+    "ok": true
+   },
+   "女子": {
+    "event": "word_composed:好",
+    "formed": "好",
+    "syllable": [
+     "h",
+     "ao",
+     3
+    ],
+    "grammar_before": "ungrammatical",
+    "grammar_after": "incomplete",
+    "opportunity": [
+     {
+      "index": 0,
+      "pair": "女子",
+      "yields": "好"
+     }
+    ],
+    "ok": true
+   },
+   "口鸟": {
+    "event": "word_composed:鸣",
+    "formed": "鸣",
+    "syllable": [
+     "m",
+     "ing",
+     2
+    ],
+    "grammar_before": "ungrammatical",
+    "grammar_after": "ungrammatical",
+    "opportunity": [
+     {
+      "index": 0,
+      "pair": "口鸟",
+      "yields": "鸣"
+     }
+    ],
+    "ok": true
+   },
+   "人木": {
+    "event": "word_composed:休",
+    "formed": "休",
+    "syllable": [
+     "x",
+     "iu",
+     1
+    ],
+    "grammar_before": "ungrammatical",
+    "grammar_after": "ungrammatical",
+    "opportunity": [
+     {
+      "index": 0,
+      "pair": "人木",
+      "yields": "休"
+     }
+    ],
+    "ok": true
+   },
+   "日日": {
+    "event": "no_composition_rule",
+    "ok": true
+   }
+  },
+  "sequence_edit_feedback": {
+   "swap_first_two": {
+    "event": "chars_swapped",
+    "text": "是我人",
+    "grammar_before": "sentence",
+    "grammar_after": "ungrammatical",
+    "ok": true
+   },
+   "append_particle": {
+    "event": "char_appended",
+    "text": "我是人吗",
+    "grammar_after": "sentence",
+    "ok": true
+   },
+   "delete_particle": {
+    "event": "char_deleted",
+    "text": "我是人",
+    "grammar_after": "sentence",
+    "ok": true
+   },
+   "delete_copula": {
+    "event": "char_deleted",
+    "text": "我人",
+    "grammar_after": "ungrammatical",
+    "ok": true
+   }
+  },
+  "counterfactual": {
+   "glyph_from_口": {
+    "action_a": [
+     "add_stroke",
+     "h1"
+    ],
+    "event_a": "glyph_formed:日",
+    "formed_a": "日",
+    "action_b": [
+     "add_stroke",
+     "v_in"
+    ],
+    "event_b": "stroke_added",
+    "formed_b": null,
+    "events_differ": true,
+    "observations_differ": true,
+    "states_differ": true,
+    "restored_after": true,
+    "ok": true
+   },
+   "text_from_我是人": {
+    "action_a": [
+     "delete_char",
+     1
+    ],
+    "event_a": "char_deleted",
+    "text_a": "我人",
+    "grammar_a": "ungrammatical",
+    "action_b": [
+     "append_char",
+     "吗"
+    ],
+    "event_b": "char_appended",
+    "text_b": "我是人吗",
+    "grammar_b": "sentence",
+    "events_differ": true,
+    "observations_differ": true,
+    "states_differ": true,
+    "restored_after": true,
+    "ok": true
+   }
+  },
+  "snapshot_restore": {
+   "state_mutated_before_restore": true,
+   "state_equal_after_restore": true,
+   "obs_equal_after_restore": true,
+   "info_equal_after_restore": true,
+   "restored_t": 9,
+   "state_keys": [
+    "glyph_strokes",
+    "last_event",
+    "seq",
+    "syllables",
+    "t"
+   ]
+  }
+ }
+}

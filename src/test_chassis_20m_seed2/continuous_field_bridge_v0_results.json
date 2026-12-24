@@ -1,0 +1,28 @@
+{
+ "note": "same-20M continuous native field token interface smoke: raw RGB conv tokens -> backbone_h(field_embs) -> shared class_head; not task training/not 相元",
+ "history": [
+  {
+   "step": 0,
+   "event": "no_change",
+   "field_tokens": 4,
+   "loss": 2.1122,
+   "finite": true
+  },
+  {
+   "step": 1,
+   "event": "occluded",
+   "field_tokens": 4,
+   "loss": 2.1125,
+   "finite": true
+  },
+  {
+   "step": 2,
+   "event": "revealed",
+   "field_tokens": 4,
+   "loss": 2.1122,
+   "finite": true
+  }
+ ],
+ "elapsed_s": 1.5,
+ "encoder_params": 117600
+}

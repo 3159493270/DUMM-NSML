@@ -1,0 +1,50 @@
+{
+ "prereg": "language_feed_ntp_preregistration.md",
+ "seeds": [
+  20261501,
+  20261502,
+  20261503
+ ],
+ "train_lines": 36445,
+ "holdout_lines_total": 4051,
+ "holdout_eval_lines": 500,
+ "seq": 64,
+ "data_counts": {
+  "dict": 5000,
+  "poetry": 7703,
+  "prose": 27793
+ },
+ "random_baseline": {
+  "unigram_acc": 0.01842,
+  "unigram_nll": 5.29018,
+  "top_byte": 229
+ },
+ "runs": [
+  {
+   "seed": 20261501,
+   "holdout_acc": 0.21786,
+   "holdout_nll": 3.06781,
+   "train_loss_first": 7.58796,
+   "train_loss_last": 2.60587
+  },
+  {
+   "seed": 20261502,
+   "holdout_acc": 0.21826,
+   "holdout_nll": 3.03338,
+   "train_loss_first": 7.50712,
+   "train_loss_last": 2.6537
+  },
+  {
+   "seed": 20261503,
+   "holdout_acc": 0.21368,
+   "holdout_nll": 3.07485,
+   "train_loss_first": 7.60013,
+   "train_loss_last": 2.45488
+  }
+ ],
+ "mean_acc": 0.2166,
+ "mean_nll": 3.05868,
+ "passed": true,
+ "elapsed_s": 73.3,
+ "note": "Real dictionary/poetry/prose byte-level next-byte training in unified field; 3 seeds; no caption/teacher; smoke only; not comprehension/T2/T3/T4/T5/capability; no release."
+}

@@ -1,0 +1,16 @@
+{
+ "manifest": {
+  "cedict_entries": 125621,
+  "cedict_unique_headword_chars": 14171,
+  "poetry_lines": 7703,
+  "poetry_unique_chars": 3961,
+  "prose_lines": 27793,
+  "prose_unique_chars": 4268,
+  "all_unique_chars": 14205,
+  "language_atom_seed_existing_graphemes": 20,
+  "new_grapheme_candidates": 3000
+ },
+ "elapsed_s": 2.5,
+ "status": "feed/candidate extraction only; not 相元 validated; no model training; no release",
+ "note": "Dictionary entries, poetry lines, and prose lines are FEED materials. Grapheme candidates need review; they are NOT automatically 相元. Prose/poetry themselves are not 相元."
+}

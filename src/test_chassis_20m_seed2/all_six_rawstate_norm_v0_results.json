@@ -1,0 +1,4542 @@
+{
+ "note": "all-six same-20M raw-state 16-dim target, tanh-normalized target, bounded output; no event/language labels; not 相元",
+ "steps": 900,
+ "train_mse_mean": 0.027894,
+ "steps_per_project": {
+  "image": 150,
+  "music": 150,
+  "math": 150,
+  "language": 150,
+  "video": 150,
+  "programming": 150
+ },
+ "heldout_per_project": {
+  "image": {
+   "model_mse": 0.034258,
+   "baseline_current_state_mse": 0.019499
+  },
+  "music": {
+   "model_mse": 0.068732,
+   "baseline_current_state_mse": 0.00762
+  },
+  "math": {
+   "model_mse": 0.067982,
+   "baseline_current_state_mse": 0.024664
+  },
+  "language": {
+   "model_mse": 0.059632,
+   "baseline_current_state_mse": 0.006574
+  },
+  "video": {
+   "model_mse": 0.044625,
+   "baseline_current_state_mse": 0.032566
+  },
+  "programming": {
+   "model_mse": 0.025684,
+   "baseline_current_state_mse": 0.020577
+  }
+ },
+ "elapsed_s": 44.5,
+ "history": [
+  {
+   "step": 0,
+   "project": "image",
+   "loss": 0.4663
+  },
+  {
+   "step": 1,
+   "project": "music",
+   "loss": 0.135208
+  },
+  {
+   "step": 2,
+   "project": "math",
+   "loss": 0.147163
+  },
+  {
+   "step": 3,
+   "project": "language",
+   "loss": 0.173221
+  },
+  {
+   "step": 4,
+   "project": "video",
+   "loss": 0.083149
+  },
+  {
+   "step": 5,
+   "project": "programming",
+   "loss": 0.142011
+  },
+  {
+   "step": 6,
+   "project": "image",
+   "loss": 0.140039
+  },
+  {
+   "step": 7,
+   "project": "music",
+   "loss": 0.136845
+  },
+  {
+   "step": 8,
+   "project": "math",
+   "loss": 0.078631
+  },
+  {
+   "step": 9,
+   "project": "language",
+   "loss": 0.10188
+  },
+  {
+   "step": 10,
+   "project": "video",
+   "loss": 0.044937
+  },
+  {
+   "step": 11,
+   "project": "programming",
+   "loss": 0.028408
+  },
+  {
+   "step": 12,
+   "project": "image",
+   "loss": 0.079392
+  },
+  {
+   "step": 13,
+   "project": "music",
+   "loss": 0.036839
+  },
+  {
+   "step": 14,
+   "project": "math",
+   "loss": 0.047851
+  },
+  {
+   "step": 15,
+   "project": "language",
+   "loss": 0.040461
+  },
+  {
+   "step": 16,
+   "project": "video",
+   "loss": 0.045833
+  },
+  {
+   "step": 17,
+   "project": "programming",
+   "loss": 0.040455
+  },
+  {
+   "step": 18,
+   "project": "image",
+   "loss": 0.098327
+  },
+  {
+   "step": 19,
+   "project": "music",
+   "loss": 0.020099
+  },
+  {
+   "step": 20,
+   "project": "math",
+   "loss": 0.040293
+  },
+  {
+   "step": 21,
+   "project": "language",
+   "loss": 0.059981
+  },
+  {
+   "step": 22,
+   "project": "video",
+   "loss": 0.027824
+  },
+  {
+   "step": 23,
+   "project": "programming",
+   "loss": 0.02137
+  },
+  {
+   "step": 24,
+   "project": "image",
+   "loss": 0.096305
+  },
+  {
+   "step": 25,
+   "project": "music",
+   "loss": 0.065483
+  },
+  {
+   "step": 26,
+   "project": "math",
+   "loss": 0.068333
+  },
+  {
+   "step": 27,
+   "project": "language",
+   "loss": 0.024262
+  },
+  {
+   "step": 28,
+   "project": "video",
+   "loss": 0.03559
+  },
+  {
+   "step": 29,
+   "project": "programming",
+   "loss": 0.061419
+  },
+  {
+   "step": 30,
+   "project": "image",
+   "loss": 0.042787
+  },
+  {
+   "step": 31,
+   "project": "music",
+   "loss": 0.041886
+  },
+  {
+   "step": 32,
+   "project": "math",
+   "loss": 0.065748
+  },
+  {
+   "step": 33,
+   "project": "language",
+   "loss": 0.018243
+  },
+  {
+   "step": 34,
+   "project": "video",
+   "loss": 0.085198
+  },
+  {
+   "step": 35,
+   "project": "programming",
+   "loss": 0.017781
+  },
+  {
+   "step": 36,
+   "project": "image",
+   "loss": 0.076111
+  },
+  {
+   "step": 37,
+   "project": "music",
+   "loss": 0.027603
+  },
+  {
+   "step": 38,
+   "project": "math",
+   "loss": 0.016798
+  },
+  {
+   "step": 39,
+   "project": "language",
+   "loss": 0.015917
+  },
+  {
+   "step": 40,
+   "project": "video",
+   "loss": 0.078264
+  },
+  {
+   "step": 41,
+   "project": "programming",
+   "loss": 0.009179
+  },
+  {
+   "step": 42,
+   "project": "image",
+   "loss": 0.050242
+  },
+  {
+   "step": 43,
+   "project": "music",
+   "loss": 0.025047
+  },
+  {
+   "step": 44,
+   "project": "math",
+   "loss": 0.014808
+  },
+  {
+   "step": 45,
+   "project": "language",
+   "loss": 0.071219
+  },
+  {
+   "step": 46,
+   "project": "video",
+   "loss": 0.056627
+  },
+  {
+   "step": 47,
+   "project": "programming",
+   "loss": 0.009532
+  },
+  {
+   "step": 48,
+   "project": "image",
+   "loss": 0.034143
+  },
+  {
+   "step": 49,
+   "project": "music",
+   "loss": 0.065563
+  },
+  {
+   "step": 50,
+   "project": "math",
+   "loss": 0.034243
+  },
+  {
+   "step": 51,
+   "project": "language",
+   "loss": 0.030747
+  },
+  {
+   "step": 52,
+   "project": "video",
+   "loss": 0.021923
+  },
+  {
+   "step": 53,
+   "project": "programming",
+   "loss": 0.016903
+  },
+  {
+   "step": 54,
+   "project": "image",
+   "loss": 0.038171
+  },
+  {
+   "step": 55,
+   "project": "music",
+   "loss": 0.047054
+  },
+  {
+   "step": 56,
+   "project": "math",
+   "loss": 0.006572
+  },
+  {
+   "step": 57,
+   "project": "language",
+   "loss": 0.078185
+  },
+  {
+   "step": 58,
+   "project": "video",
+   "loss": 0.044037
+  },
+  {
+   "step": 59,
+   "project": "programming",
+   "loss": 0.015035
+  },
+  {
+   "step": 60,
+   "project": "image",
+   "loss": 0.043077
+  },
+  {
+   "step": 61,
+   "project": "music",
+   "loss": 0.031775
+  },
+  {
+   "step": 62,
+   "project": "math",
+   "loss": 0.077095
+  },
+  {
+   "step": 63,
+   "project": "language",
+   "loss": 0.026361
+  },
+  {
+   "step": 64,
+   "project": "video",
+   "loss": 0.032796
+  },
+  {
+   "step": 65,
+   "project": "programming",
+   "loss": 0.05565
+  },
+  {
+   "step": 66,
+   "project": "image",
+   "loss": 0.035953
+  },
+  {
+   "step": 67,
+   "project": "music",
+   "loss": 0.059141
+  },
+  {
+   "step": 68,
+   "project": "math",
+   "loss": 0.048274
+  },
+  {
+   "step": 69,
+   "project": "language",
+   "loss": 0.109137
+  },
+  {
+   "step": 70,
+   "project": "video",
+   "loss": 0.046225
+  },
+  {
+   "step": 71,
+   "project": "programming",
+   "loss": 0.039821
+  },
+  {
+   "step": 72,
+   "project": "image",
+   "loss": 0.038075
+  },
+  {
+   "step": 73,
+   "project": "music",
+   "loss": 0.055673
+  },
+  {
+   "step": 74,
+   "project": "math",
+   "loss": 0.036824
+  },
+  {
+   "step": 75,
+   "project": "language",
+   "loss": 0.028433
+  },
+  {
+   "step": 76,
+   "project": "video",
+   "loss": 0.025145
+  },
+  {
+   "step": 77,
+   "project": "programming",
+   "loss": 0.013974
+  },
+  {
+   "step": 78,
+   "project": "image",
+   "loss": 0.065408
+  },
+  {
+   "step": 79,
+   "project": "music",
+   "loss": 0.020897
+  },
+  {
+   "step": 80,
+   "project": "math",
+   "loss": 0.039001
+  },
+  {
+   "step": 81,
+   "project": "language",
+   "loss": 0.027077
+  },
+  {
+   "step": 82,
+   "project": "video",
+   "loss": 0.029016
+  },
+  {
+   "step": 83,
+   "project": "programming",
+   "loss": 0.013267
+  },
+  {
+   "step": 84,
+   "project": "image",
+   "loss": 0.100017
+  },
+  {
+   "step": 85,
+   "project": "music",
+   "loss": 0.03493
+  },
+  {
+   "step": 86,
+   "project": "math",
+   "loss": 0.060706
+  },
+  {
+   "step": 87,
+   "project": "language",
+   "loss": 0.00535
+  },
+  {
+   "step": 88,
+   "project": "video",
+   "loss": 0.028768
+  },
+  {
+   "step": 89,
+   "project": "programming",
+   "loss": 0.009672
+  },
+  {
+   "step": 90,
+   "project": "image",
+   "loss": 0.050803
+  },
+  {
+   "step": 91,
+   "project": "music",
+   "loss": 0.027705
+  },
+  {
+   "step": 92,
+   "project": "math",
+   "loss": 0.01928
+  },
+  {
+   "step": 93,
+   "project": "language",
+   "loss": 0.022589
+  },
+  {
+   "step": 94,
+   "project": "video",
+   "loss": 0.031254
+  },
+  {
+   "step": 95,
+   "project": "programming",
+   "loss": 0.012739
+  },
+  {
+   "step": 96,
+   "project": "image",
+   "loss": 0.078185
+  },
+  {
+   "step": 97,
+   "project": "music",
+   "loss": 0.041026
+  },
+  {
+   "step": 98,
+   "project": "math",
+   "loss": 0.059607
+  },
+  {
+   "step": 99,
+   "project": "language",
+   "loss": 0.011279
+  },
+  {
+   "step": 100,
+   "project": "video",
+   "loss": 0.053176
+  },
+  {
+   "step": 101,
+   "project": "programming",
+   "loss": 0.069332
+  },
+  {
+   "step": 102,
+   "project": "image",
+   "loss": 0.068014
+  },
+  {
+   "step": 103,
+   "project": "music",
+   "loss": 0.027655
+  },
+  {
+   "step": 104,
+   "project": "math",
+   "loss": 0.08924
+  },
+  {
+   "step": 105,
+   "project": "language",
+   "loss": 0.042356
+  },
+  {
+   "step": 106,
+   "project": "video",
+   "loss": 0.038275
+  },
+  {
+   "step": 107,
+   "project": "programming",
+   "loss": 0.017454
+  },
+  {
+   "step": 108,
+   "project": "image",
+   "loss": 0.045697
+  },
+  {
+   "step": 109,
+   "project": "music",
+   "loss": 0.041394
+  },
+  {
+   "step": 110,
+   "project": "math",
+   "loss": 0.063271
+  },
+  {
+   "step": 111,
+   "project": "language",
+   "loss": 0.038913
+  },
+  {
+   "step": 112,
+   "project": "video",
+   "loss": 0.060991
+  },
+  {
+   "step": 113,
+   "project": "programming",
+   "loss": 0.005298
+  },
+  {
+   "step": 114,
+   "project": "image",
+   "loss": 0.039187
+  },
+  {
+   "step": 115,
+   "project": "music",
+   "loss": 0.020467
+  },
+  {
+   "step": 116,
+   "project": "math",
+   "loss": 0.023419
+  },
+  {
+   "step": 117,
+   "project": "language",
+   "loss": 0.019726
+  },
+  {
+   "step": 118,
+   "project": "video",
+   "loss": 0.064468
+  },
+  {
+   "step": 119,
+   "project": "programming",
+   "loss": 0.011863
+  },
+  {
+   "step": 120,
+   "project": "image",
+   "loss": 0.050858
+  },
+  {
+   "step": 121,
+   "project": "music",
+   "loss": 0.024371
+  },
+  {
+   "step": 122,
+   "project": "math",
+   "loss": 0.023049
+  },
+  {
+   "step": 123,
+   "project": "language",
+   "loss": 0.016052
+  },
+  {
+   "step": 124,
+   "project": "video",
+   "loss": 0.042228
+  },
+  {
+   "step": 125,
+   "project": "programming",
+   "loss": 0.005092
+  },
+  {
+   "step": 126,
+   "project": "image",
+   "loss": 0.044962
+  },
+  {
+   "step": 127,
+   "project": "music",
+   "loss": 0.033919
+  },
+  {
+   "step": 128,
+   "project": "math",
+   "loss": 0.0146
+  },
+  {
+   "step": 129,
+   "project": "language",
+   "loss": 0.019446
+  },
+  {
+   "step": 130,
+   "project": "video",
+   "loss": 0.03881
+  },
+  {
+   "step": 131,
+   "project": "programming",
+   "loss": 0.008517
+  },
+  {
+   "step": 132,
+   "project": "image",
+   "loss": 0.022938
+  },
+  {
+   "step": 133,
+   "project": "music",
+   "loss": 0.024349
+  },
+  {
+   "step": 134,
+   "project": "math",
+   "loss": 0.033509
+  },
+  {
+   "step": 135,
+   "project": "language",
+   "loss": 0.009111
+  },
+  {
+   "step": 136,
+   "project": "video",
+   "loss": 0.047388
+  },
+  {
+   "step": 137,
+   "project": "programming",
+   "loss": 0.071166
+  },
+  {
+   "step": 138,
+   "project": "image",
+   "loss": 0.032144
+  },
+  {
+   "step": 139,
+   "project": "music",
+   "loss": 0.047305
+  },
+  {
+   "step": 140,
+   "project": "math",
+   "loss": 0.052377
+  },
+  {
+   "step": 141,
+   "project": "language",
+   "loss": 0.019628
+  },
+  {
+   "step": 142,
+   "project": "video",
+   "loss": 0.053551
+  },
+  {
+   "step": 143,
+   "project": "programming",
+   "loss": 0.026513
+  },
+  {
+   "step": 144,
+   "project": "image",
+   "loss": 0.024079
+  },
+  {
+   "step": 145,
+   "project": "music",
+   "loss": 0.038868
+  },
+  {
+   "step": 146,
+   "project": "math",
+   "loss": 0.052741
+  },
+  {
+   "step": 147,
+   "project": "language",
+   "loss": 0.033213
+  },
+  {
+   "step": 148,
+   "project": "video",
+   "loss": 0.041575
+  },
+  {
+   "step": 149,
+   "project": "programming",
+   "loss": 0.01531
+  },
+  {
+   "step": 150,
+   "project": "image",
+   "loss": 0.02331
+  },
+  {
+   "step": 151,
+   "project": "music",
+   "loss": 0.021794
+  },
+  {
+   "step": 152,
+   "project": "math",
+   "loss": 0.049835
+  },
+  {
+   "step": 153,
+   "project": "language",
+   "loss": 0.023977
+  },
+  {
+   "step": 154,
+   "project": "video",
+   "loss": 0.042471
+  },
+  {
+   "step": 155,
+   "project": "programming",
+   "loss": 0.010719
+  },
+  {
+   "step": 156,
+   "project": "image",
+   "loss": 0.054819
+  },
+  {
+   "step": 157,
+   "project": "music",
+   "loss": 0.017474
+  },
+  {
+   "step": 158,
+   "project": "math",
+   "loss": 0.070371
+  },
+  {
+   "step": 159,
+   "project": "language",
+   "loss": 0.013672
+  },
+  {
+   "step": 160,
+   "project": "video",
+   "loss": 0.025253
+  },
+  {
+   "step": 161,
+   "project": "programming",
+   "loss": 0.005264
+  },
+  {
+   "step": 162,
+   "project": "image",
+   "loss": 0.025419
+  },
+  {
+   "step": 163,
+   "project": "music",
+   "loss": 0.023705
+  },
+  {
+   "step": 164,
+   "project": "math",
+   "loss": 0.013473
+  },
+  {
+   "step": 165,
+   "project": "language",
+   "loss": 0.019559
+  },
+  {
+   "step": 166,
+   "project": "video",
+   "loss": 0.037403
+  },
+  {
+   "step": 167,
+   "project": "programming",
+   "loss": 0.013418
+  },
+  {
+   "step": 168,
+   "project": "image",
+   "loss": 0.029531
+  },
+  {
+   "step": 169,
+   "project": "music",
+   "loss": 0.038148
+  },
+  {
+   "step": 170,
+   "project": "math",
+   "loss": 0.041281
+  },
+  {
+   "step": 171,
+   "project": "language",
+   "loss": 0.009367
+  },
+  {
+   "step": 172,
+   "project": "video",
+   "loss": 0.025883
+  },
+  {
+   "step": 173,
+   "project": "programming",
+   "loss": 0.04724
+  },
+  {
+   "step": 174,
+   "project": "image",
+   "loss": 0.037775
+  },
+  {
+   "step": 175,
+   "project": "music",
+   "loss": 0.027622
+  },
+  {
+   "step": 176,
+   "project": "math",
+   "loss": 0.072615
+  },
+  {
+   "step": 177,
+   "project": "language",
+   "loss": 0.02498
+  },
+  {
+   "step": 178,
+   "project": "video",
+   "loss": 0.048754
+  },
+  {
+   "step": 179,
+   "project": "programming",
+   "loss": 0.015152
+  },
+  {
+   "step": 180,
+   "project": "image",
+   "loss": 0.029875
+  },
+  {
+   "step": 181,
+   "project": "music",
+   "loss": 0.023269
+  },
+  {
+   "step": 182,
+   "project": "math",
+   "loss": 0.040899
+  },
+  {
+   "step": 183,
+   "project": "language",
+   "loss": 0.036787
+  },
+  {
+   "step": 184,
+   "project": "video",
+   "loss": 0.050658
+  },
+  {
+   "step": 185,
+   "project": "programming",
+   "loss": 0.010774
+  },
+  {
+   "step": 186,
+   "project": "image",
+   "loss": 0.02589
+  },
+  {
+   "step": 187,
+   "project": "music",
+   "loss": 0.033203
+  },
+  {
+   "step": 188,
+   "project": "math",
+   "loss": 0.032191
+  },
+  {
+   "step": 189,
+   "project": "language",
+   "loss": 0.010683
+  },
+  {
+   "step": 190,
+   "project": "video",
+   "loss": 0.039005
+  },
+  {
+   "step": 191,
+   "project": "programming",
+   "loss": 0.006608
+  },
+  {
+   "step": 192,
+   "project": "image",
+   "loss": 0.050941
+  },
+  {
+   "step": 193,
+   "project": "music",
+   "loss": 0.023946
+  },
+  {
+   "step": 194,
+   "project": "math",
+   "loss": 0.026441
+  },
+  {
+   "step": 195,
+   "project": "language",
+   "loss": 0.011061
+  },
+  {
+   "step": 196,
+   "project": "video",
+   "loss": 0.035283
+  },
+  {
+   "step": 197,
+   "project": "programming",
+   "loss": 0.005602
+  },
+  {
+   "step": 198,
+   "project": "image",
+   "loss": 0.032019
+  },
+  {
+   "step": 199,
+   "project": "music",
+   "loss": 0.029504
+  },
+  {
+   "step": 200,
+   "project": "math",
+   "loss": 0.013377
+  },
+  {
+   "step": 201,
+   "project": "language",
+   "loss": 0.007864
+  },
+  {
+   "step": 202,
+   "project": "video",
+   "loss": 0.027486
+  },
+  {
+   "step": 203,
+   "project": "programming",
+   "loss": 0.011995
+  },
+  {
+   "step": 204,
+   "project": "image",
+   "loss": 0.046771
+  },
+  {
+   "step": 205,
+   "project": "music",
+   "loss": 0.041771
+  },
+  {
+   "step": 206,
+   "project": "math",
+   "loss": 0.047829
+  },
+  {
+   "step": 207,
+   "project": "language",
+   "loss": 0.018937
+  },
+  {
+   "step": 208,
+   "project": "video",
+   "loss": 0.061024
+  },
+  {
+   "step": 209,
+   "project": "programming",
+   "loss": 0.043374
+  },
+  {
+   "step": 210,
+   "project": "image",
+   "loss": 0.05733
+  },
+  {
+   "step": 211,
+   "project": "music",
+   "loss": 0.024674
+  },
+  {
+   "step": 212,
+   "project": "math",
+   "loss": 0.052311
+  },
+  {
+   "step": 213,
+   "project": "language",
+   "loss": 0.02235
+  },
+  {
+   "step": 214,
+   "project": "video",
+   "loss": 0.031618
+  },
+  {
+   "step": 215,
+   "project": "programming",
+   "loss": 0.020001
+  },
+  {
+   "step": 216,
+   "project": "image",
+   "loss": 0.031685
+  },
+  {
+   "step": 217,
+   "project": "music",
+   "loss": 0.022954
+  },
+  {
+   "step": 218,
+   "project": "math",
+   "loss": 0.041319
+  },
+  {
+   "step": 219,
+   "project": "language",
+   "loss": 0.012778
+  },
+  {
+   "step": 220,
+   "project": "video",
+   "loss": 0.031089
+  },
+  {
+   "step": 221,
+   "project": "programming",
+   "loss": 0.005307
+  },
+  {
+   "step": 222,
+   "project": "image",
+   "loss": 0.028522
+  },
+  {
+   "step": 223,
+   "project": "music",
+   "loss": 0.031381
+  },
+  {
+   "step": 224,
+   "project": "math",
+   "loss": 0.032246
+  },
+  {
+   "step": 225,
+   "project": "language",
+   "loss": 0.014298
+  },
+  {
+   "step": 226,
+   "project": "video",
+   "loss": 0.073196
+  },
+  {
+   "step": 227,
+   "project": "programming",
+   "loss": 0.005051
+  },
+  {
+   "step": 228,
+   "project": "image",
+   "loss": 0.059368
+  },
+  {
+   "step": 229,
+   "project": "music",
+   "loss": 0.011188
+  },
+  {
+   "step": 230,
+   "project": "math",
+   "loss": 0.059003
+  },
+  {
+   "step": 231,
+   "project": "language",
+   "loss": 0.007231
+  },
+  {
+   "step": 232,
+   "project": "video",
+   "loss": 0.024261
+  },
+  {
+   "step": 233,
+   "project": "programming",
+   "loss": 0.008977
+  },
+  {
+   "step": 234,
+   "project": "image",
+   "loss": 0.058655
+  },
+  {
+   "step": 235,
+   "project": "music",
+   "loss": 0.026161
+  },
+  {
+   "step": 236,
+   "project": "math",
+   "loss": 0.026243
+  },
+  {
+   "step": 237,
+   "project": "language",
+   "loss": 0.01163
+  },
+  {
+   "step": 238,
+   "project": "video",
+   "loss": 0.030338
+  },
+  {
+   "step": 239,
+   "project": "programming",
+   "loss": 0.002988
+  },
+  {
+   "step": 240,
+   "project": "image",
+   "loss": 0.036556
+  },
+  {
+   "step": 241,
+   "project": "music",
+   "loss": 0.030453
+  },
+  {
+   "step": 242,
+   "project": "math",
+   "loss": 0.053427
+  },
+  {
+   "step": 243,
+   "project": "language",
+   "loss": 0.027038
+  },
+  {
+   "step": 244,
+   "project": "video",
+   "loss": 0.027884
+  },
+  {
+   "step": 245,
+   "project": "programming",
+   "loss": 0.032795
+  },
+  {
+   "step": 246,
+   "project": "image",
+   "loss": 0.024754
+  },
+  {
+   "step": 247,
+   "project": "music",
+   "loss": 0.012941
+  },
+  {
+   "step": 248,
+   "project": "math",
+   "loss": 0.073307
+  },
+  {
+   "step": 249,
+   "project": "language",
+   "loss": 0.025664
+  },
+  {
+   "step": 250,
+   "project": "video",
+   "loss": 0.048843
+  },
+  {
+   "step": 251,
+   "project": "programming",
+   "loss": 0.012388
+  },
+  {
+   "step": 252,
+   "project": "image",
+   "loss": 0.021593
+  },
+  {
+   "step": 253,
+   "project": "music",
+   "loss": 0.033017
+  },
+  {
+   "step": 254,
+   "project": "math",
+   "loss": 0.030955
+  },
+  {
+   "step": 255,
+   "project": "language",
+   "loss": 0.016623
+  },
+  {
+   "step": 256,
+   "project": "video",
+   "loss": 0.055989
+  },
+  {
+   "step": 257,
+   "project": "programming",
+   "loss": 0.007616
+  },
+  {
+   "step": 258,
+   "project": "image",
+   "loss": 0.025839
+  },
+  {
+   "step": 259,
+   "project": "music",
+   "loss": 0.020596
+  },
+  {
+   "step": 260,
+   "project": "math",
+   "loss": 0.031879
+  },
+  {
+   "step": 261,
+   "project": "language",
+   "loss": 0.006439
+  },
+  {
+   "step": 262,
+   "project": "video",
+   "loss": 0.049465
+  },
+  {
+   "step": 263,
+   "project": "programming",
+   "loss": 0.004051
+  },
+  {
+   "step": 264,
+   "project": "image",
+   "loss": 0.032923
+  },
+  {
+   "step": 265,
+   "project": "music",
+   "loss": 0.0113
+  },
+  {
+   "step": 266,
+   "project": "math",
+   "loss": 0.012399
+  },
+  {
+   "step": 267,
+   "project": "language",
+   "loss": 0.006717
+  },
+  {
+   "step": 268,
+   "project": "video",
+   "loss": 0.034181
+  },
+  {
+   "step": 269,
+   "project": "programming",
+   "loss": 0.003539
+  },
+  {
+   "step": 270,
+   "project": "image",
+   "loss": 0.0382
+  },
+  {
+   "step": 271,
+   "project": "music",
+   "loss": 0.016476
+  },
+  {
+   "step": 272,
+   "project": "math",
+   "loss": 0.013701
+  },
+  {
+   "step": 273,
+   "project": "language",
+   "loss": 0.007873
+  },
+  {
+   "step": 274,
+   "project": "video",
+   "loss": 0.040484
+  },
+  {
+   "step": 275,
+   "project": "programming",
+   "loss": 0.004905
+  },
+  {
+   "step": 276,
+   "project": "image",
+   "loss": 0.01517
+  },
+  {
+   "step": 277,
+   "project": "music",
+   "loss": 0.024235
+  },
+  {
+   "step": 278,
+   "project": "math",
+   "loss": 0.025921
+  },
+  {
+   "step": 279,
+   "project": "language",
+   "loss": 0.02653
+  },
+  {
+   "step": 280,
+   "project": "video",
+   "loss": 0.059196
+  },
+  {
+   "step": 281,
+   "project": "programming",
+   "loss": 0.037833
+  },
+  {
+   "step": 282,
+   "project": "image",
+   "loss": 0.012692
+  },
+  {
+   "step": 283,
+   "project": "music",
+   "loss": 0.036467
+  },
+  {
+   "step": 284,
+   "project": "math",
+   "loss": 0.029749
+  },
+  {
+   "step": 285,
+   "project": "language",
+   "loss": 0.015758
+  },
+  {
+   "step": 286,
+   "project": "video",
+   "loss": 0.041964
+  },
+  {
+   "step": 287,
+   "project": "programming",
+   "loss": 0.024375
+  },
+  {
+   "step": 288,
+   "project": "image",
+   "loss": 0.048283
+  },
+  {
+   "step": 289,
+   "project": "music",
+   "loss": 0.036928
+  },
+  {
+   "step": 290,
+   "project": "math",
+   "loss": 0.037547
+  },
+  {
+   "step": 291,
+   "project": "language",
+   "loss": 0.013384
+  },
+  {
+   "step": 292,
+   "project": "video",
+   "loss": 0.0207
+  },
+  {
+   "step": 293,
+   "project": "programming",
+   "loss": 0.006327
+  },
+  {
+   "step": 294,
+   "project": "image",
+   "loss": 0.023148
+  },
+  {
+   "step": 295,
+   "project": "music",
+   "loss": 0.023476
+  },
+  {
+   "step": 296,
+   "project": "math",
+   "loss": 0.042172
+  },
+  {
+   "step": 297,
+   "project": "language",
+   "loss": 0.012356
+  },
+  {
+   "step": 298,
+   "project": "video",
+   "loss": 0.048026
+  },
+  {
+   "step": 299,
+   "project": "programming",
+   "loss": 0.003181
+  },
+  {
+   "step": 300,
+   "project": "image",
+   "loss": 0.037081
+  },
+  {
+   "step": 301,
+   "project": "music",
+   "loss": 0.013297
+  },
+  {
+   "step": 302,
+   "project": "math",
+   "loss": 0.074436
+  },
+  {
+   "step": 303,
+   "project": "language",
+   "loss": 0.005363
+  },
+  {
+   "step": 304,
+   "project": "video",
+   "loss": 0.031317
+  },
+  {
+   "step": 305,
+   "project": "programming",
+   "loss": 0.00685
+  },
+  {
+   "step": 306,
+   "project": "image",
+   "loss": 0.043017
+  },
+  {
+   "step": 307,
+   "project": "music",
+   "loss": 0.027519
+  },
+  {
+   "step": 308,
+   "project": "math",
+   "loss": 0.024693
+  },
+  {
+   "step": 309,
+   "project": "language",
+   "loss": 0.005095
+  },
+  {
+   "step": 310,
+   "project": "video",
+   "loss": 0.018364
+  },
+  {
+   "step": 311,
+   "project": "programming",
+   "loss": 0.004802
+  },
+  {
+   "step": 312,
+   "project": "image",
+   "loss": 0.029487
+  },
+  {
+   "step": 313,
+   "project": "music",
+   "loss": 0.036646
+  },
+  {
+   "step": 314,
+   "project": "math",
+   "loss": 0.040319
+  },
+  {
+   "step": 315,
+   "project": "language",
+   "loss": 0.013093
+  },
+  {
+   "step": 316,
+   "project": "video",
+   "loss": 0.025778
+  },
+  {
+   "step": 317,
+   "project": "programming",
+   "loss": 0.033994
+  },
+  {
+   "step": 318,
+   "project": "image",
+   "loss": 0.029941
+  },
+  {
+   "step": 319,
+   "project": "music",
+   "loss": 0.007359
+  },
+  {
+   "step": 320,
+   "project": "math",
+   "loss": 0.05465
+  },
+  {
+   "step": 321,
+   "project": "language",
+   "loss": 0.015577
+  },
+  {
+   "step": 322,
+   "project": "video",
+   "loss": 0.041314
+  },
+  {
+   "step": 323,
+   "project": "programming",
+   "loss": 0.014776
+  },
+  {
+   "step": 324,
+   "project": "image",
+   "loss": 0.057007
+  },
+  {
+   "step": 325,
+   "project": "music",
+   "loss": 0.035095
+  },
+  {
+   "step": 326,
+   "project": "math",
+   "loss": 0.036091
+  },
+  {
+   "step": 327,
+   "project": "language",
+   "loss": 0.008385
+  },
+  {
+   "step": 328,
+   "project": "video",
+   "loss": 0.038031
+  },
+  {
+   "step": 329,
+   "project": "programming",
+   "loss": 0.006171
+  },
+  {
+   "step": 330,
+   "project": "image",
+   "loss": 0.035979
+  },
+  {
+   "step": 331,
+   "project": "music",
+   "loss": 0.017655
+  },
+  {
+   "step": 332,
+   "project": "math",
+   "loss": 0.027853
+  },
+  {
+   "step": 333,
+   "project": "language",
+   "loss": 0.010394
+  },
+  {
+   "step": 334,
+   "project": "video",
+   "loss": 0.058893
+  },
+  {
+   "step": 335,
+   "project": "programming",
+   "loss": 0.003726
+  },
+  {
+   "step": 336,
+   "project": "image",
+   "loss": 0.027435
+  },
+  {
+   "step": 337,
+   "project": "music",
+   "loss": 0.006128
+  },
+  {
+   "step": 338,
+   "project": "math",
+   "loss": 0.012217
+  },
+  {
+   "step": 339,
+   "project": "language",
+   "loss": 0.005067
+  },
+  {
+   "step": 340,
+   "project": "video",
+   "loss": 0.03537
+  },
+  {
+   "step": 341,
+   "project": "programming",
+   "loss": 0.004492
+  },
+  {
+   "step": 342,
+   "project": "image",
+   "loss": 0.023222
+  },
+  {
+   "step": 343,
+   "project": "music",
+   "loss": 0.015432
+  },
+  {
+   "step": 344,
+   "project": "math",
+   "loss": 0.013475
+  },
+  {
+   "step": 345,
+   "project": "language",
+   "loss": 0.006297
+  },
+  {
+   "step": 346,
+   "project": "video",
+   "loss": 0.034153
+  },
+  {
+   "step": 347,
+   "project": "programming",
+   "loss": 0.004592
+  },
+  {
+   "step": 348,
+   "project": "image",
+   "loss": 0.018355
+  },
+  {
+   "step": 349,
+   "project": "music",
+   "loss": 0.016734
+  },
+  {
+   "step": 350,
+   "project": "math",
+   "loss": 0.016497
+  },
+  {
+   "step": 351,
+   "project": "language",
+   "loss": 0.010642
+  },
+  {
+   "step": 352,
+   "project": "video",
+   "loss": 0.056911
+  },
+  {
+   "step": 353,
+   "project": "programming",
+   "loss": 0.046026
+  },
+  {
+   "step": 354,
+   "project": "image",
+   "loss": 0.011957
+  },
+  {
+   "step": 355,
+   "project": "music",
+   "loss": 0.032073
+  },
+  {
+   "step": 356,
+   "project": "math",
+   "loss": 0.039422
+  },
+  {
+   "step": 357,
+   "project": "language",
+   "loss": 0.012323
+  },
+  {
+   "step": 358,
+   "project": "video",
+   "loss": 0.044608
+  },
+  {
+   "step": 359,
+   "project": "programming",
+   "loss": 0.016363
+  },
+  {
+   "step": 360,
+   "project": "image",
+   "loss": 0.036106
+  },
+  {
+   "step": 361,
+   "project": "music",
+   "loss": 0.039462
+  },
+  {
+   "step": 362,
+   "project": "math",
+   "loss": 0.041173
+  },
+  {
+   "step": 363,
+   "project": "language",
+   "loss": 0.01949
+  },
+  {
+   "step": 364,
+   "project": "video",
+   "loss": 0.021242
+  },
+  {
+   "step": 365,
+   "project": "programming",
+   "loss": 0.013052
+  },
+  {
+   "step": 366,
+   "project": "image",
+   "loss": 0.022507
+  },
+  {
+   "step": 367,
+   "project": "music",
+   "loss": 0.01448
+  },
+  {
+   "step": 368,
+   "project": "math",
+   "loss": 0.036151
+  },
+  {
+   "step": 369,
+   "project": "language",
+   "loss": 0.007877
+  },
+  {
+   "step": 370,
+   "project": "video",
+   "loss": 0.049786
+  },
+  {
+   "step": 371,
+   "project": "programming",
+   "loss": 0.0022
+  },
+  {
+   "step": 372,
+   "project": "image",
+   "loss": 0.031337
+  },
+  {
+   "step": 373,
+   "project": "music",
+   "loss": 0.013348
+  },
+  {
+   "step": 374,
+   "project": "math",
+   "loss": 0.070861
+  },
+  {
+   "step": 375,
+   "project": "language",
+   "loss": 0.004599
+  },
+  {
+   "step": 376,
+   "project": "video",
+   "loss": 0.036363
+  },
+  {
+   "step": 377,
+   "project": "programming",
+   "loss": 0.006269
+  },
+  {
+   "step": 378,
+   "project": "image",
+   "loss": 0.023538
+  },
+  {
+   "step": 379,
+   "project": "music",
+   "loss": 0.028631
+  },
+  {
+   "step": 380,
+   "project": "math",
+   "loss": 0.018008
+  },
+  {
+   "step": 381,
+   "project": "language",
+   "loss": 0.007838
+  },
+  {
+   "step": 382,
+   "project": "video",
+   "loss": 0.023501
+  },
+  {
+   "step": 383,
+   "project": "programming",
+   "loss": 0.002381
+  },
+  {
+   "step": 384,
+   "project": "image",
+   "loss": 0.020771
+  },
+  {
+   "step": 385,
+   "project": "music",
+   "loss": 0.027927
+  },
+  {
+   "step": 386,
+   "project": "math",
+   "loss": 0.046872
+  },
+  {
+   "step": 387,
+   "project": "language",
+   "loss": 0.017616
+  },
+  {
+   "step": 388,
+   "project": "video",
+   "loss": 0.043743
+  },
+  {
+   "step": 389,
+   "project": "programming",
+   "loss": 0.052876
+  },
+  {
+   "step": 390,
+   "project": "image",
+   "loss": 0.02472
+  },
+  {
+   "step": 391,
+   "project": "music",
+   "loss": 0.027907
+  },
+  {
+   "step": 392,
+   "project": "math",
+   "loss": 0.050311
+  },
+  {
+   "step": 393,
+   "project": "language",
+   "loss": 0.035732
+  },
+  {
+   "step": 394,
+   "project": "video",
+   "loss": 0.052266
+  },
+  {
+   "step": 395,
+   "project": "programming",
+   "loss": 0.019045
+  },
+  {
+   "step": 396,
+   "project": "image",
+   "loss": 0.08514
+  },
+  {
+   "step": 397,
+   "project": "music",
+   "loss": 0.047044
+  },
+  {
+   "step": 398,
+   "project": "math",
+   "loss": 0.049644
+  },
+  {
+   "step": 399,
+   "project": "language",
+   "loss": 0.026819
+  },
+  {
+   "step": 400,
+   "project": "video",
+   "loss": 0.034396
+  },
+  {
+   "step": 401,
+   "project": "programming",
+   "loss": 0.009171
+  },
+  {
+   "step": 402,
+   "project": "image",
+   "loss": 0.016272
+  },
+  {
+   "step": 403,
+   "project": "music",
+   "loss": 0.02903
+  },
+  {
+   "step": 404,
+   "project": "math",
+   "loss": 0.041899
+  },
+  {
+   "step": 405,
+   "project": "language",
+   "loss": 0.009933
+  },
+  {
+   "step": 406,
+   "project": "video",
+   "loss": 0.054858
+  },
+  {
+   "step": 407,
+   "project": "programming",
+   "loss": 0.015123
+  },
+  {
+   "step": 408,
+   "project": "image",
+   "loss": 0.018866
+  },
+  {
+   "step": 409,
+   "project": "music",
+   "loss": 0.032061
+  },
+  {
+   "step": 410,
+   "project": "math",
+   "loss": 0.025195
+  },
+  {
+   "step": 411,
+   "project": "language",
+   "loss": 0.012991
+  },
+  {
+   "step": 412,
+   "project": "video",
+   "loss": 0.032612
+  },
+  {
+   "step": 413,
+   "project": "programming",
+   "loss": 0.003878
+  },
+  {
+   "step": 414,
+   "project": "image",
+   "loss": 0.022912
+  },
+  {
+   "step": 415,
+   "project": "music",
+   "loss": 0.020644
+  },
+  {
+   "step": 416,
+   "project": "math",
+   "loss": 0.027805
+  },
+  {
+   "step": 417,
+   "project": "language",
+   "loss": 0.024499
+  },
+  {
+   "step": 418,
+   "project": "video",
+   "loss": 0.021003
+  },
+  {
+   "step": 419,
+   "project": "programming",
+   "loss": 0.008727
+  },
+  {
+   "step": 420,
+   "project": "image",
+   "loss": 0.019583
+  },
+  {
+   "step": 421,
+   "project": "music",
+   "loss": 0.039772
+  },
+  {
+   "step": 422,
+   "project": "math",
+   "loss": 0.034075
+  },
+  {
+   "step": 423,
+   "project": "language",
+   "loss": 0.012109
+  },
+  {
+   "step": 424,
+   "project": "video",
+   "loss": 0.036371
+  },
+  {
+   "step": 425,
+   "project": "programming",
+   "loss": 0.041422
+  },
+  {
+   "step": 426,
+   "project": "image",
+   "loss": 0.028457
+  },
+  {
+   "step": 427,
+   "project": "music",
+   "loss": 0.042494
+  },
+  {
+   "step": 428,
+   "project": "math",
+   "loss": 0.074453
+  },
+  {
+   "step": 429,
+   "project": "language",
+   "loss": 0.023968
+  },
+  {
+   "step": 430,
+   "project": "video",
+   "loss": 0.0438
+  },
+  {
+   "step": 431,
+   "project": "programming",
+   "loss": 0.011818
+  },
+  {
+   "step": 432,
+   "project": "image",
+   "loss": 0.020118
+  },
+  {
+   "step": 433,
+   "project": "music",
+   "loss": 0.019727
+  },
+  {
+   "step": 434,
+   "project": "math",
+   "loss": 0.02595
+  },
+  {
+   "step": 435,
+   "project": "language",
+   "loss": 0.018375
+  },
+  {
+   "step": 436,
+   "project": "video",
+   "loss": 0.033413
+  },
+  {
+   "step": 437,
+   "project": "programming",
+   "loss": 0.01213
+  },
+  {
+   "step": 438,
+   "project": "image",
+   "loss": 0.010065
+  },
+  {
+   "step": 439,
+   "project": "music",
+   "loss": 0.050331
+  },
+  {
+   "step": 440,
+   "project": "math",
+   "loss": 0.02695
+  },
+  {
+   "step": 441,
+   "project": "language",
+   "loss": 0.01134
+  },
+  {
+   "step": 442,
+   "project": "video",
+   "loss": 0.036902
+  },
+  {
+   "step": 443,
+   "project": "programming",
+   "loss": 0.00221
+  },
+  {
+   "step": 444,
+   "project": "image",
+   "loss": 0.029603
+  },
+  {
+   "step": 445,
+   "project": "music",
+   "loss": 0.017872
+  },
+  {
+   "step": 446,
+   "project": "math",
+   "loss": 0.094699
+  },
+  {
+   "step": 447,
+   "project": "language",
+   "loss": 0.025522
+  },
+  {
+   "step": 448,
+   "project": "video",
+   "loss": 0.03956
+  },
+  {
+   "step": 449,
+   "project": "programming",
+   "loss": 0.026644
+  },
+  {
+   "step": 450,
+   "project": "image",
+   "loss": 0.032616
+  },
+  {
+   "step": 451,
+   "project": "music",
+   "loss": 0.013411
+  },
+  {
+   "step": 452,
+   "project": "math",
+   "loss": 0.036008
+  },
+  {
+   "step": 453,
+   "project": "language",
+   "loss": 0.005554
+  },
+  {
+   "step": 454,
+   "project": "video",
+   "loss": 0.021915
+  },
+  {
+   "step": 455,
+   "project": "programming",
+   "loss": 0.006052
+  },
+  {
+   "step": 456,
+   "project": "image",
+   "loss": 0.050266
+  },
+  {
+   "step": 457,
+   "project": "music",
+   "loss": 0.069686
+  },
+  {
+   "step": 458,
+   "project": "math",
+   "loss": 0.034138
+  },
+  {
+   "step": 459,
+   "project": "language",
+   "loss": 0.021345
+  },
+  {
+   "step": 460,
+   "project": "video",
+   "loss": 0.027423
+  },
+  {
+   "step": 461,
+   "project": "programming",
+   "loss": 0.032013
+  },
+  {
+   "step": 462,
+   "project": "image",
+   "loss": 0.042223
+  },
+  {
+   "step": 463,
+   "project": "music",
+   "loss": 0.013887
+  },
+  {
+   "step": 464,
+   "project": "math",
+   "loss": 0.042908
+  },
+  {
+   "step": 465,
+   "project": "language",
+   "loss": 0.010835
+  },
+  {
+   "step": 466,
+   "project": "video",
+   "loss": 0.047219
+  },
+  {
+   "step": 467,
+   "project": "programming",
+   "loss": 0.016118
+  },
+  {
+   "step": 468,
+   "project": "image",
+   "loss": 0.012579
+  },
+  {
+   "step": 469,
+   "project": "music",
+   "loss": 0.020896
+  },
+  {
+   "step": 470,
+   "project": "math",
+   "loss": 0.027773
+  },
+  {
+   "step": 471,
+   "project": "language",
+   "loss": 0.005902
+  },
+  {
+   "step": 472,
+   "project": "video",
+   "loss": 0.0448
+  },
+  {
+   "step": 473,
+   "project": "programming",
+   "loss": 0.003119
+  },
+  {
+   "step": 474,
+   "project": "image",
+   "loss": 0.008778
+  },
+  {
+   "step": 475,
+   "project": "music",
+   "loss": 0.026914
+  },
+  {
+   "step": 476,
+   "project": "math",
+   "loss": 0.035267
+  },
+  {
+   "step": 477,
+   "project": "language",
+   "loss": 0.025541
+  },
+  {
+   "step": 478,
+   "project": "video",
+   "loss": 0.041514
+  },
+  {
+   "step": 479,
+   "project": "programming",
+   "loss": 0.010003
+  },
+  {
+   "step": 480,
+   "project": "image",
+   "loss": 0.035871
+  },
+  {
+   "step": 481,
+   "project": "music",
+   "loss": 0.01116
+  },
+  {
+   "step": 482,
+   "project": "math",
+   "loss": 0.01211
+  },
+  {
+   "step": 483,
+   "project": "language",
+   "loss": 0.004019
+  },
+  {
+   "step": 484,
+   "project": "video",
+   "loss": 0.035457
+  },
+  {
+   "step": 485,
+   "project": "programming",
+   "loss": 0.009041
+  },
+  {
+   "step": 486,
+   "project": "image",
+   "loss": 0.047787
+  },
+  {
+   "step": 487,
+   "project": "music",
+   "loss": 0.01827
+  },
+  {
+   "step": 488,
+   "project": "math",
+   "loss": 0.011067
+  },
+  {
+   "step": 489,
+   "project": "language",
+   "loss": 0.004923
+  },
+  {
+   "step": 490,
+   "project": "video",
+   "loss": 0.04283
+  },
+  {
+   "step": 491,
+   "project": "programming",
+   "loss": 0.006619
+  },
+  {
+   "step": 492,
+   "project": "image",
+   "loss": 0.018891
+  },
+  {
+   "step": 493,
+   "project": "music",
+   "loss": 0.032963
+  },
+  {
+   "step": 494,
+   "project": "math",
+   "loss": 0.030293
+  },
+  {
+   "step": 495,
+   "project": "language",
+   "loss": 0.023413
+  },
+  {
+   "step": 496,
+   "project": "video",
+   "loss": 0.030557
+  },
+  {
+   "step": 497,
+   "project": "programming",
+   "loss": 0.050132
+  },
+  {
+   "step": 498,
+   "project": "image",
+   "loss": 0.029072
+  },
+  {
+   "step": 499,
+   "project": "music",
+   "loss": 0.0427
+  },
+  {
+   "step": 500,
+   "project": "math",
+   "loss": 0.027136
+  },
+  {
+   "step": 501,
+   "project": "language",
+   "loss": 0.013687
+  },
+  {
+   "step": 502,
+   "project": "video",
+   "loss": 0.038463
+  },
+  {
+   "step": 503,
+   "project": "programming",
+   "loss": 0.02062
+  },
+  {
+   "step": 504,
+   "project": "image",
+   "loss": 0.020225
+  },
+  {
+   "step": 505,
+   "project": "music",
+   "loss": 0.017431
+  },
+  {
+   "step": 506,
+   "project": "math",
+   "loss": 0.033087
+  },
+  {
+   "step": 507,
+   "project": "language",
+   "loss": 0.016416
+  },
+  {
+   "step": 508,
+   "project": "video",
+   "loss": 0.032179
+  },
+  {
+   "step": 509,
+   "project": "programming",
+   "loss": 0.008849
+  },
+  {
+   "step": 510,
+   "project": "image",
+   "loss": 0.019854
+  },
+  {
+   "step": 511,
+   "project": "music",
+   "loss": 0.005704
+  },
+  {
+   "step": 512,
+   "project": "math",
+   "loss": 0.039077
+  },
+  {
+   "step": 513,
+   "project": "language",
+   "loss": 0.012979
+  },
+  {
+   "step": 514,
+   "project": "video",
+   "loss": 0.034386
+  },
+  {
+   "step": 515,
+   "project": "programming",
+   "loss": 0.005644
+  },
+  {
+   "step": 516,
+   "project": "image",
+   "loss": 0.021809
+  },
+  {
+   "step": 517,
+   "project": "music",
+   "loss": 0.01093
+  },
+  {
+   "step": 518,
+   "project": "math",
+   "loss": 0.066399
+  },
+  {
+   "step": 519,
+   "project": "language",
+   "loss": 0.006388
+  },
+  {
+   "step": 520,
+   "project": "video",
+   "loss": 0.031998
+  },
+  {
+   "step": 521,
+   "project": "programming",
+   "loss": 0.006451
+  },
+  {
+   "step": 522,
+   "project": "image",
+   "loss": 0.007562
+  },
+  {
+   "step": 523,
+   "project": "music",
+   "loss": 0.012978
+  },
+  {
+   "step": 524,
+   "project": "math",
+   "loss": 0.014791
+  },
+  {
+   "step": 525,
+   "project": "language",
+   "loss": 0.006524
+  },
+  {
+   "step": 526,
+   "project": "video",
+   "loss": 0.03072
+  },
+  {
+   "step": 527,
+   "project": "programming",
+   "loss": 0.003588
+  },
+  {
+   "step": 528,
+   "project": "image",
+   "loss": 0.012567
+  },
+  {
+   "step": 529,
+   "project": "music",
+   "loss": 0.032644
+  },
+  {
+   "step": 530,
+   "project": "math",
+   "loss": 0.022477
+  },
+  {
+   "step": 531,
+   "project": "language",
+   "loss": 0.00478
+  },
+  {
+   "step": 532,
+   "project": "video",
+   "loss": 0.017752
+  },
+  {
+   "step": 533,
+   "project": "programming",
+   "loss": 0.037689
+  },
+  {
+   "step": 534,
+   "project": "image",
+   "loss": 0.01597
+  },
+  {
+   "step": 535,
+   "project": "music",
+   "loss": 0.015118
+  },
+  {
+   "step": 536,
+   "project": "math",
+   "loss": 0.042735
+  },
+  {
+   "step": 537,
+   "project": "language",
+   "loss": 0.009301
+  },
+  {
+   "step": 538,
+   "project": "video",
+   "loss": 0.033508
+  },
+  {
+   "step": 539,
+   "project": "programming",
+   "loss": 0.015725
+  },
+  {
+   "step": 540,
+   "project": "image",
+   "loss": 0.036154
+  },
+  {
+   "step": 541,
+   "project": "music",
+   "loss": 0.013466
+  },
+  {
+   "step": 542,
+   "project": "math",
+   "loss": 0.021806
+  },
+  {
+   "step": 543,
+   "project": "language",
+   "loss": 0.005641
+  },
+  {
+   "step": 544,
+   "project": "video",
+   "loss": 0.038348
+  },
+  {
+   "step": 545,
+   "project": "programming",
+   "loss": 0.005359
+  },
+  {
+   "step": 546,
+   "project": "image",
+   "loss": 0.021173
+  },
+  {
+   "step": 547,
+   "project": "music",
+   "loss": 0.010596
+  },
+  {
+   "step": 548,
+   "project": "math",
+   "loss": 0.026392
+  },
+  {
+   "step": 549,
+   "project": "language",
+   "loss": 0.006144
+  },
+  {
+   "step": 550,
+   "project": "video",
+   "loss": 0.040479
+  },
+  {
+   "step": 551,
+   "project": "programming",
+   "loss": 0.00583
+  },
+  {
+   "step": 552,
+   "project": "image",
+   "loss": 0.012799
+  },
+  {
+   "step": 553,
+   "project": "music",
+   "loss": 0.009107
+  },
+  {
+   "step": 554,
+   "project": "math",
+   "loss": 0.012336
+  },
+  {
+   "step": 555,
+   "project": "language",
+   "loss": 0.00393
+  },
+  {
+   "step": 556,
+   "project": "video",
+   "loss": 0.03155
+  },
+  {
+   "step": 557,
+   "project": "programming",
+   "loss": 0.004605
+  },
+  {
+   "step": 558,
+   "project": "image",
+   "loss": 0.021035
+  },
+  {
+   "step": 559,
+   "project": "music",
+   "loss": 0.005519
+  },
+  {
+   "step": 560,
+   "project": "math",
+   "loss": 0.005668
+  },
+  {
+   "step": 561,
+   "project": "language",
+   "loss": 0.00396
+  },
+  {
+   "step": 562,
+   "project": "video",
+   "loss": 0.027449
+  },
+  {
+   "step": 563,
+   "project": "programming",
+   "loss": 0.003236
+  },
+  {
+   "step": 564,
+   "project": "image",
+   "loss": 0.024362
+  },
+  {
+   "step": 565,
+   "project": "music",
+   "loss": 0.026452
+  },
+  {
+   "step": 566,
+   "project": "math",
+   "loss": 0.026132
+  },
+  {
+   "step": 567,
+   "project": "language",
+   "loss": 0.008636
+  },
+  {
+   "step": 568,
+   "project": "video",
+   "loss": 0.033509
+  },
+  {
+   "step": 569,
+   "project": "programming",
+   "loss": 0.052629
+  },
+  {
+   "step": 570,
+   "project": "image",
+   "loss": 0.061194
+  },
+  {
+   "step": 571,
+   "project": "music",
+   "loss": 0.027957
+  },
+  {
+   "step": 572,
+   "project": "math",
+   "loss": 0.045028
+  },
+  {
+   "step": 573,
+   "project": "language",
+   "loss": 0.014121
+  },
+  {
+   "step": 574,
+   "project": "video",
+   "loss": 0.02768
+  },
+  {
+   "step": 575,
+   "project": "programming",
+   "loss": 0.010515
+  },
+  {
+   "step": 576,
+   "project": "image",
+   "loss": 0.014511
+  },
+  {
+   "step": 577,
+   "project": "music",
+   "loss": 0.016017
+  },
+  {
+   "step": 578,
+   "project": "math",
+   "loss": 0.039835
+  },
+  {
+   "step": 579,
+   "project": "language",
+   "loss": 0.010056
+  },
+  {
+   "step": 580,
+   "project": "video",
+   "loss": 0.026623
+  },
+  {
+   "step": 581,
+   "project": "programming",
+   "loss": 0.004728
+  },
+  {
+   "step": 582,
+   "project": "image",
+   "loss": 0.014895
+  },
+  {
+   "step": 583,
+   "project": "music",
+   "loss": 0.00918
+  },
+  {
+   "step": 584,
+   "project": "math",
+   "loss": 0.033451
+  },
+  {
+   "step": 585,
+   "project": "language",
+   "loss": 0.004346
+  },
+  {
+   "step": 586,
+   "project": "video",
+   "loss": 0.040397
+  },
+  {
+   "step": 587,
+   "project": "programming",
+   "loss": 0.002945
+  },
+  {
+   "step": 588,
+   "project": "image",
+   "loss": 0.027876
+  },
+  {
+   "step": 589,
+   "project": "music",
+   "loss": 0.014173
+  },
+  {
+   "step": 590,
+   "project": "math",
+   "loss": 0.07519
+  },
+  {
+   "step": 591,
+   "project": "language",
+   "loss": 0.005415
+  },
+  {
+   "step": 592,
+   "project": "video",
+   "loss": 0.023899
+  },
+  {
+   "step": 593,
+   "project": "programming",
+   "loss": 0.004841
+  },
+  {
+   "step": 594,
+   "project": "image",
+   "loss": 0.020212
+  },
+  {
+   "step": 595,
+   "project": "music",
+   "loss": 0.011129
+  },
+  {
+   "step": 596,
+   "project": "math",
+   "loss": 0.022151
+  },
+  {
+   "step": 597,
+   "project": "language",
+   "loss": 0.001633
+  },
+  {
+   "step": 598,
+   "project": "video",
+   "loss": 0.023281
+  },
+  {
+   "step": 599,
+   "project": "programming",
+   "loss": 0.005598
+  },
+  {
+   "step": 600,
+   "project": "image",
+   "loss": 0.028657
+  },
+  {
+   "step": 601,
+   "project": "music",
+   "loss": 0.04319
+  },
+  {
+   "step": 602,
+   "project": "math",
+   "loss": 0.022499
+  },
+  {
+   "step": 603,
+   "project": "language",
+   "loss": 0.004418
+  },
+  {
+   "step": 604,
+   "project": "video",
+   "loss": 0.018203
+  },
+  {
+   "step": 605,
+   "project": "programming",
+   "loss": 0.037903
+  },
+  {
+   "step": 606,
+   "project": "image",
+   "loss": 0.036151
+  },
+  {
+   "step": 607,
+   "project": "music",
+   "loss": 0.021569
+  },
+  {
+   "step": 608,
+   "project": "math",
+   "loss": 0.041704
+  },
+  {
+   "step": 609,
+   "project": "language",
+   "loss": 0.012987
+  },
+  {
+   "step": 610,
+   "project": "video",
+   "loss": 0.040391
+  },
+  {
+   "step": 611,
+   "project": "programming",
+   "loss": 0.010972
+  },
+  {
+   "step": 612,
+   "project": "image",
+   "loss": 0.027551
+  },
+  {
+   "step": 613,
+   "project": "music",
+   "loss": 0.019388
+  },
+  {
+   "step": 614,
+   "project": "math",
+   "loss": 0.024417
+  },
+  {
+   "step": 615,
+   "project": "language",
+   "loss": 0.01133
+  },
+  {
+   "step": 616,
+   "project": "video",
+   "loss": 0.027
+  },
+  {
+   "step": 617,
+   "project": "programming",
+   "loss": 0.006841
+  },
+  {
+   "step": 618,
+   "project": "image",
+   "loss": 0.01862
+  },
+  {
+   "step": 619,
+   "project": "music",
+   "loss": 0.014977
+  },
+  {
+   "step": 620,
+   "project": "math",
+   "loss": 0.027403
+  },
+  {
+   "step": 621,
+   "project": "language",
+   "loss": 0.003267
+  },
+  {
+   "step": 622,
+   "project": "video",
+   "loss": 0.040444
+  },
+  {
+   "step": 623,
+   "project": "programming",
+   "loss": 0.002913
+  },
+  {
+   "step": 624,
+   "project": "image",
+   "loss": 0.022276
+  },
+  {
+   "step": 625,
+   "project": "music",
+   "loss": 0.00635
+  },
+  {
+   "step": 626,
+   "project": "math",
+   "loss": 0.00842
+  },
+  {
+   "step": 627,
+   "project": "language",
+   "loss": 0.004872
+  },
+  {
+   "step": 628,
+   "project": "video",
+   "loss": 0.038754
+  },
+  {
+   "step": 629,
+   "project": "programming",
+   "loss": 0.009134
+  },
+  {
+   "step": 630,
+   "project": "image",
+   "loss": 0.01824
+  },
+  {
+   "step": 631,
+   "project": "music",
+   "loss": 0.007343
+  },
+  {
+   "step": 632,
+   "project": "math",
+   "loss": 0.003447
+  },
+  {
+   "step": 633,
+   "project": "language",
+   "loss": 0.005081
+  },
+  {
+   "step": 634,
+   "project": "video",
+   "loss": 0.034944
+  },
+  {
+   "step": 635,
+   "project": "programming",
+   "loss": 0.004984
+  },
+  {
+   "step": 636,
+   "project": "image",
+   "loss": 0.030299
+  },
+  {
+   "step": 637,
+   "project": "music",
+   "loss": 0.029516
+  },
+  {
+   "step": 638,
+   "project": "math",
+   "loss": 0.022168
+  },
+  {
+   "step": 639,
+   "project": "language",
+   "loss": 0.010259
+  },
+  {
+   "step": 640,
+   "project": "video",
+   "loss": 0.028218
+  },
+  {
+   "step": 641,
+   "project": "programming",
+   "loss": 0.051078
+  },
+  {
+   "step": 642,
+   "project": "image",
+   "loss": 0.015645
+  },
+  {
+   "step": 643,
+   "project": "music",
+   "loss": 0.029674
+  },
+  {
+   "step": 644,
+   "project": "math",
+   "loss": 0.03916
+  },
+  {
+   "step": 645,
+   "project": "language",
+   "loss": 0.014271
+  },
+  {
+   "step": 646,
+   "project": "video",
+   "loss": 0.030926
+  },
+  {
+   "step": 647,
+   "project": "programming",
+   "loss": 0.01549
+  },
+  {
+   "step": 648,
+   "project": "image",
+   "loss": 0.01365
+  },
+  {
+   "step": 649,
+   "project": "music",
+   "loss": 0.016759
+  },
+  {
+   "step": 650,
+   "project": "math",
+   "loss": 0.035
+  },
+  {
+   "step": 651,
+   "project": "language",
+   "loss": 0.008286
+  },
+  {
+   "step": 652,
+   "project": "video",
+   "loss": 0.025185
+  },
+  {
+   "step": 653,
+   "project": "programming",
+   "loss": 0.004651
+  },
+  {
+   "step": 654,
+   "project": "image",
+   "loss": 0.027354
+  },
+  {
+   "step": 655,
+   "project": "music",
+   "loss": 0.007574
+  },
+  {
+   "step": 656,
+   "project": "math",
+   "loss": 0.03301
+  },
+  {
+   "step": 657,
+   "project": "language",
+   "loss": 0.007829
+  },
+  {
+   "step": 658,
+   "project": "video",
+   "loss": 0.029718
+  },
+  {
+   "step": 659,
+   "project": "programming",
+   "loss": 0.005944
+  },
+  {
+   "step": 660,
+   "project": "image",
+   "loss": 0.030106
+  },
+  {
+   "step": 661,
+   "project": "music",
+   "loss": 0.017617
+  },
+  {
+   "step": 662,
+   "project": "math",
+   "loss": 0.065751
+  },
+  {
+   "step": 663,
+   "project": "language",
+   "loss": 0.006843
+  },
+  {
+   "step": 664,
+   "project": "video",
+   "loss": 0.025743
+  },
+  {
+   "step": 665,
+   "project": "programming",
+   "loss": 0.002137
+  },
+  {
+   "step": 666,
+   "project": "image",
+   "loss": 0.035595
+  },
+  {
+   "step": 667,
+   "project": "music",
+   "loss": 0.015442
+  },
+  {
+   "step": 668,
+   "project": "math",
+   "loss": 0.019429
+  },
+  {
+   "step": 669,
+   "project": "language",
+   "loss": 0.006369
+  },
+  {
+   "step": 670,
+   "project": "video",
+   "loss": 0.020914
+  },
+  {
+   "step": 671,
+   "project": "programming",
+   "loss": 0.006914
+  },
+  {
+   "step": 672,
+   "project": "image",
+   "loss": 0.03702
+  },
+  {
+   "step": 673,
+   "project": "music",
+   "loss": 0.036674
+  },
+  {
+   "step": 674,
+   "project": "math",
+   "loss": 0.034837
+  },
+  {
+   "step": 675,
+   "project": "language",
+   "loss": 0.005621
+  },
+  {
+   "step": 676,
+   "project": "video",
+   "loss": 0.025987
+  },
+  {
+   "step": 677,
+   "project": "programming",
+   "loss": 0.0353
+  },
+  {
+   "step": 678,
+   "project": "image",
+   "loss": 0.022819
+  },
+  {
+   "step": 679,
+   "project": "music",
+   "loss": 0.02165
+  },
+  {
+   "step": 680,
+   "project": "math",
+   "loss": 0.041388
+  },
+  {
+   "step": 681,
+   "project": "language",
+   "loss": 0.016601
+  },
+  {
+   "step": 682,
+   "project": "video",
+   "loss": 0.043415
+  },
+  {
+   "step": 683,
+   "project": "programming",
+   "loss": 0.012071
+  },
+  {
+   "step": 684,
+   "project": "image",
+   "loss": 0.025986
+  },
+  {
+   "step": 685,
+   "project": "music",
+   "loss": 0.007908
+  },
+  {
+   "step": 686,
+   "project": "math",
+   "loss": 0.016076
+  },
+  {
+   "step": 687,
+   "project": "language",
+   "loss": 0.01258
+  },
+  {
+   "step": 688,
+   "project": "video",
+   "loss": 0.041606
+  },
+  {
+   "step": 689,
+   "project": "programming",
+   "loss": 0.006861
+  },
+  {
+   "step": 690,
+   "project": "image",
+   "loss": 0.027813
+  },
+  {
+   "step": 691,
+   "project": "music",
+   "loss": 0.01351
+  },
+  {
+   "step": 692,
+   "project": "math",
+   "loss": 0.019446
+  },
+  {
+   "step": 693,
+   "project": "language",
+   "loss": 0.00303
+  },
+  {
+   "step": 694,
+   "project": "video",
+   "loss": 0.046992
+  },
+  {
+   "step": 695,
+   "project": "programming",
+   "loss": 0.002536
+  },
+  {
+   "step": 696,
+   "project": "image",
+   "loss": 0.023134
+  },
+  {
+   "step": 697,
+   "project": "music",
+   "loss": 0.00562
+  },
+  {
+   "step": 698,
+   "project": "math",
+   "loss": 0.009693
+  },
+  {
+   "step": 699,
+   "project": "language",
+   "loss": 0.007502
+  },
+  {
+   "step": 700,
+   "project": "video",
+   "loss": 0.037784
+  },
+  {
+   "step": 701,
+   "project": "programming",
+   "loss": 0.002346
+  },
+  {
+   "step": 702,
+   "project": "image",
+   "loss": 0.013753
+  },
+  {
+   "step": 703,
+   "project": "music",
+   "loss": 0.007755
+  },
+  {
+   "step": 704,
+   "project": "math",
+   "loss": 0.007508
+  },
+  {
+   "step": 705,
+   "project": "language",
+   "loss": 0.003929
+  },
+  {
+   "step": 706,
+   "project": "video",
+   "loss": 0.033115
+  },
+  {
+   "step": 707,
+   "project": "programming",
+   "loss": 0.006373
+  },
+  {
+   "step": 708,
+   "project": "image",
+   "loss": 0.010642
+  },
+  {
+   "step": 709,
+   "project": "music",
+   "loss": 0.036542
+  },
+  {
+   "step": 710,
+   "project": "math",
+   "loss": 0.026345
+  },
+  {
+   "step": 711,
+   "project": "language",
+   "loss": 0.010874
+  },
+  {
+   "step": 712,
+   "project": "video",
+   "loss": 0.043387
+  },
+  {
+   "step": 713,
+   "project": "programming",
+   "loss": 0.038835
+  },
+  {
+   "step": 714,
+   "project": "image",
+   "loss": 0.014096
+  },
+  {
+   "step": 715,
+   "project": "music",
+   "loss": 0.015596
+  },
+  {
+   "step": 716,
+   "project": "math",
+   "loss": 0.048654
+  },
+  {
+   "step": 717,
+   "project": "language",
+   "loss": 0.01267
+  },
+  {
+   "step": 718,
+   "project": "video",
+   "loss": 0.02428
+  },
+  {
+   "step": 719,
+   "project": "programming",
+   "loss": 0.01441
+  },
+  {
+   "step": 720,
+   "project": "image",
+   "loss": 0.050437
+  },
+  {
+   "step": 721,
+   "project": "music",
+   "loss": 0.030471
+  },
+  {
+   "step": 722,
+   "project": "math",
+   "loss": 0.044412
+  },
+  {
+   "step": 723,
+   "project": "language",
+   "loss": 0.013949
+  },
+  {
+   "step": 724,
+   "project": "video",
+   "loss": 0.014969
+  },
+  {
+   "step": 725,
+   "project": "programming",
+   "loss": 0.006676
+  },
+  {
+   "step": 726,
+   "project": "image",
+   "loss": 0.033225
+  },
+  {
+   "step": 727,
+   "project": "music",
+   "loss": 0.018993
+  },
+  {
+   "step": 728,
+   "project": "math",
+   "loss": 0.033603
+  },
+  {
+   "step": 729,
+   "project": "language",
+   "loss": 0.013536
+  },
+  {
+   "step": 730,
+   "project": "video",
+   "loss": 0.056112
+  },
+  {
+   "step": 731,
+   "project": "programming",
+   "loss": 0.007422
+  },
+  {
+   "step": 732,
+   "project": "image",
+   "loss": 0.011628
+  },
+  {
+   "step": 733,
+   "project": "music",
+   "loss": 0.010508
+  },
+  {
+   "step": 734,
+   "project": "math",
+   "loss": 0.059816
+  },
+  {
+   "step": 735,
+   "project": "language",
+   "loss": 0.008901
+  },
+  {
+   "step": 736,
+   "project": "video",
+   "loss": 0.0388
+  },
+  {
+   "step": 737,
+   "project": "programming",
+   "loss": 0.013625
+  },
+  {
+   "step": 738,
+   "project": "image",
+   "loss": 0.045216
+  },
+  {
+   "step": 739,
+   "project": "music",
+   "loss": 0.028317
+  },
+  {
+   "step": 740,
+   "project": "math",
+   "loss": 0.022437
+  },
+  {
+   "step": 741,
+   "project": "language",
+   "loss": 0.004283
+  },
+  {
+   "step": 742,
+   "project": "video",
+   "loss": 0.010311
+  },
+  {
+   "step": 743,
+   "project": "programming",
+   "loss": 0.004164
+  },
+  {
+   "step": 744,
+   "project": "image",
+   "loss": 0.027226
+  },
+  {
+   "step": 745,
+   "project": "music",
+   "loss": 0.043314
+  },
+  {
+   "step": 746,
+   "project": "math",
+   "loss": 0.034682
+  },
+  {
+   "step": 747,
+   "project": "language",
+   "loss": 0.022469
+  },
+  {
+   "step": 748,
+   "project": "video",
+   "loss": 0.026471
+  },
+  {
+   "step": 749,
+   "project": "programming",
+   "loss": 0.030977
+  },
+  {
+   "step": 750,
+   "project": "image",
+   "loss": 0.01641
+  },
+  {
+   "step": 751,
+   "project": "music",
+   "loss": 0.004886
+  },
+  {
+   "step": 752,
+   "project": "math",
+   "loss": 0.029471
+  },
+  {
+   "step": 753,
+   "project": "language",
+   "loss": 0.014463
+  },
+  {
+   "step": 754,
+   "project": "video",
+   "loss": 0.043938
+  },
+  {
+   "step": 755,
+   "project": "programming",
+   "loss": 0.013589
+  },
+  {
+   "step": 756,
+   "project": "image",
+   "loss": 0.023401
+  },
+  {
+   "step": 757,
+   "project": "music",
+   "loss": 0.016972
+  },
+  {
+   "step": 758,
+   "project": "math",
+   "loss": 0.017033
+  },
+  {
+   "step": 759,
+   "project": "language",
+   "loss": 0.003004
+  },
+  {
+   "step": 760,
+   "project": "video",
+   "loss": 0.032412
+  },
+  {
+   "step": 761,
+   "project": "programming",
+   "loss": 0.006694
+  },
+  {
+   "step": 762,
+   "project": "image",
+   "loss": 0.029222
+  },
+  {
+   "step": 763,
+   "project": "music",
+   "loss": 0.023118
+  },
+  {
+   "step": 764,
+   "project": "math",
+   "loss": 0.031687
+  },
+  {
+   "step": 765,
+   "project": "language",
+   "loss": 0.00923
+  },
+  {
+   "step": 766,
+   "project": "video",
+   "loss": 0.038724
+  },
+  {
+   "step": 767,
+   "project": "programming",
+   "loss": 0.008473
+  },
+  {
+   "step": 768,
+   "project": "image",
+   "loss": 0.012713
+  },
+  {
+   "step": 769,
+   "project": "music",
+   "loss": 0.017191
+  },
+  {
+   "step": 770,
+   "project": "math",
+   "loss": 0.012593
+  },
+  {
+   "step": 771,
+   "project": "language",
+   "loss": 0.002193
+  },
+  {
+   "step": 772,
+   "project": "video",
+   "loss": 0.036749
+  },
+  {
+   "step": 773,
+   "project": "programming",
+   "loss": 0.005788
+  },
+  {
+   "step": 774,
+   "project": "image",
+   "loss": 0.02084
+  },
+  {
+   "step": 775,
+   "project": "music",
+   "loss": 0.015166
+  },
+  {
+   "step": 776,
+   "project": "math",
+   "loss": 0.01492
+  },
+  {
+   "step": 777,
+   "project": "language",
+   "loss": 0.00709
+  },
+  {
+   "step": 778,
+   "project": "video",
+   "loss": 0.034824
+  },
+  {
+   "step": 779,
+   "project": "programming",
+   "loss": 0.007535
+  },
+  {
+   "step": 780,
+   "project": "image",
+   "loss": 0.037303
+  },
+  {
+   "step": 781,
+   "project": "music",
+   "loss": 0.040729
+  },
+  {
+   "step": 782,
+   "project": "math",
+   "loss": 0.027681
+  },
+  {
+   "step": 783,
+   "project": "language",
+   "loss": 0.009018
+  },
+  {
+   "step": 784,
+   "project": "video",
+   "loss": 0.037597
+  },
+  {
+   "step": 785,
+   "project": "programming",
+   "loss": 0.031838
+  },
+  {
+   "step": 786,
+   "project": "image",
+   "loss": 0.022213
+  },
+  {
+   "step": 787,
+   "project": "music",
+   "loss": 0.016951
+  },
+  {
+   "step": 788,
+   "project": "math",
+   "loss": 0.045288
+  },
+  {
+   "step": 789,
+   "project": "language",
+   "loss": 0.010787
+  },
+  {
+   "step": 790,
+   "project": "video",
+   "loss": 0.032536
+  },
+  {
+   "step": 791,
+   "project": "programming",
+   "loss": 0.010417
+  },
+  {
+   "step": 792,
+   "project": "image",
+   "loss": 0.015264
+  },
+  {
+   "step": 793,
+   "project": "music",
+   "loss": 0.023671
+  },
+  {
+   "step": 794,
+   "project": "math",
+   "loss": 0.027611
+  },
+  {
+   "step": 795,
+   "project": "language",
+   "loss": 0.017396
+  },
+  {
+   "step": 796,
+   "project": "video",
+   "loss": 0.016961
+  },
+  {
+   "step": 797,
+   "project": "programming",
+   "loss": 0.005279
+  },
+  {
+   "step": 798,
+   "project": "image",
+   "loss": 0.013337
+  },
+  {
+   "step": 799,
+   "project": "music",
+   "loss": 0.004872
+  },
+  {
+   "step": 800,
+   "project": "math",
+   "loss": 0.025411
+  },
+  {
+   "step": 801,
+   "project": "language",
+   "loss": 0.004889
+  },
+  {
+   "step": 802,
+   "project": "video",
+   "loss": 0.036984
+  },
+  {
+   "step": 803,
+   "project": "programming",
+   "loss": 0.005661
+  },
+  {
+   "step": 804,
+   "project": "image",
+   "loss": 0.024209
+  },
+  {
+   "step": 805,
+   "project": "music",
+   "loss": 0.009579
+  },
+  {
+   "step": 806,
+   "project": "math",
+   "loss": 0.062029
+  },
+  {
+   "step": 807,
+   "project": "language",
+   "loss": 0.004539
+  },
+  {
+   "step": 808,
+   "project": "video",
+   "loss": 0.030732
+  },
+  {
+   "step": 809,
+   "project": "programming",
+   "loss": 0.003439
+  },
+  {
+   "step": 810,
+   "project": "image",
+   "loss": 0.050239
+  },
+  {
+   "step": 811,
+   "project": "music",
+   "loss": 0.01281
+  },
+  {
+   "step": 812,
+   "project": "math",
+   "loss": 0.012763
+  },
+  {
+   "step": 813,
+   "project": "language",
+   "loss": 0.005535
+  },
+  {
+   "step": 814,
+   "project": "video",
+   "loss": 0.01312
+  },
+  {
+   "step": 815,
+   "project": "programming",
+   "loss": 0.00498
+  },
+  {
+   "step": 816,
+   "project": "image",
+   "loss": 0.025936
+  },
+  {
+   "step": 817,
+   "project": "music",
+   "loss": 0.046027
+  },
+  {
+   "step": 818,
+   "project": "math",
+   "loss": 0.029215
+  },
+  {
+   "step": 819,
+   "project": "language",
+   "loss": 0.009231
+  },
+  {
+   "step": 820,
+   "project": "video",
+   "loss": 0.029235
+  },
+  {
+   "step": 821,
+   "project": "programming",
+   "loss": 0.028162
+  },
+  {
+   "step": 822,
+   "project": "image",
+   "loss": 0.010819
+  },
+  {
+   "step": 823,
+   "project": "music",
+   "loss": 0.006989
+  },
+  {
+   "step": 824,
+   "project": "math",
+   "loss": 0.033238
+  },
+  {
+   "step": 825,
+   "project": "language",
+   "loss": 0.008343
+  },
+  {
+   "step": 826,
+   "project": "video",
+   "loss": 0.031234
+  },
+  {
+   "step": 827,
+   "project": "programming",
+   "loss": 0.009744
+  },
+  {
+   "step": 828,
+   "project": "image",
+   "loss": 0.052381
+  },
+  {
+   "step": 829,
+   "project": "music",
+   "loss": 0.017455
+  },
+  {
+   "step": 830,
+   "project": "math",
+   "loss": 0.024975
+  },
+  {
+   "step": 831,
+   "project": "language",
+   "loss": 0.00506
+  },
+  {
+   "step": 832,
+   "project": "video",
+   "loss": 0.027678
+  },
+  {
+   "step": 833,
+   "project": "programming",
+   "loss": 0.003641
+  },
+  {
+   "step": 834,
+   "project": "image",
+   "loss": 0.018474
+  },
+  {
+   "step": 835,
+   "project": "music",
+   "loss": 0.011099
+  },
+  {
+   "step": 836,
+   "project": "math",
+   "loss": 0.0206
+  },
+  {
+   "step": 837,
+   "project": "language",
+   "loss": 0.003751
+  },
+  {
+   "step": 838,
+   "project": "video",
+   "loss": 0.048185
+  },
+  {
+   "step": 839,
+   "project": "programming",
+   "loss": 0.007893
+  },
+  {
+   "step": 840,
+   "project": "image",
+   "loss": 0.028442
+  },
+  {
+   "step": 841,
+   "project": "music",
+   "loss": 0.017131
+  },
+  {
+   "step": 842,
+   "project": "math",
+   "loss": 0.008778
+  },
+  {
+   "step": 843,
+   "project": "language",
+   "loss": 0.005626
+  },
+  {
+   "step": 844,
+   "project": "video",
+   "loss": 0.041815
+  },
+  {
+   "step": 845,
+   "project": "programming",
+   "loss": 0.008895
+  },
+  {
+   "step": 846,
+   "project": "image",
+   "loss": 0.045568
+  },
+  {
+   "step": 847,
+   "project": "music",
+   "loss": 0.019213
+  },
+  {
+   "step": 848,
+   "project": "math",
+   "loss": 0.019509
+  },
+  {
+   "step": 849,
+   "project": "language",
+   "loss": 0.005914
+  },
+  {
+   "step": 850,
+   "project": "video",
+   "loss": 0.022903
+  },
+  {
+   "step": 851,
+   "project": "programming",
+   "loss": 0.006423
+  },
+  {
+   "step": 852,
+   "project": "image",
+   "loss": 0.031108
+  },
+  {
+   "step": 853,
+   "project": "music",
+   "loss": 0.038115
+  },
+  {
+   "step": 854,
+   "project": "math",
+   "loss": 0.021865
+  },
+  {
+   "step": 855,
+   "project": "language",
+   "loss": 0.013548
+  },
+  {
+   "step": 856,
+   "project": "video",
+   "loss": 0.029705
+  },
+  {
+   "step": 857,
+   "project": "programming",
+   "loss": 0.038612
+  },
+  {
+   "step": 858,
+   "project": "image",
+   "loss": 0.025452
+  },
+  {
+   "step": 859,
+   "project": "music",
+   "loss": 0.03151
+  },
+  {
+   "step": 860,
+   "project": "math",
+   "loss": 0.063477
+  },
+  {
+   "step": 861,
+   "project": "language",
+   "loss": 0.011701
+  },
+  {
+   "step": 862,
+   "project": "video",
+   "loss": 0.028494
+  },
+  {
+   "step": 863,
+   "project": "programming",
+   "loss": 0.00705
+  },
+  {
+   "step": 864,
+   "project": "image",
+   "loss": 0.03104
+  },
+  {
+   "step": 865,
+   "project": "music",
+   "loss": 0.020925
+  },
+  {
+   "step": 866,
+   "project": "math",
+   "loss": 0.033772
+  },
+  {
+   "step": 867,
+   "project": "language",
+   "loss": 0.019806
+  },
+  {
+   "step": 868,
+   "project": "video",
+   "loss": 0.017667
+  },
+  {
+   "step": 869,
+   "project": "programming",
+   "loss": 0.009661
+  },
+  {
+   "step": 870,
+   "project": "image",
+   "loss": 0.020994
+  },
+  {
+   "step": 871,
+   "project": "music",
+   "loss": 0.010899
+  },
+  {
+   "step": 872,
+   "project": "math",
+   "loss": 0.0288
+  },
+  {
+   "step": 873,
+   "project": "language",
+   "loss": 0.004794
+  },
+  {
+   "step": 874,
+   "project": "video",
+   "loss": 0.038006
+  },
+  {
+   "step": 875,
+   "project": "programming",
+   "loss": 0.002387
+  },
+  {
+   "step": 876,
+   "project": "image",
+   "loss": 0.016805
+  },
+  {
+   "step": 877,
+   "project": "music",
+   "loss": 0.015548
+  },
+  {
+   "step": 878,
+   "project": "math",
+   "loss": 0.074225
+  },
+  {
+   "step": 879,
+   "project": "language",
+   "loss": 0.014075
+  },
+  {
+   "step": 880,
+   "project": "video",
+   "loss": 0.026891
+  },
+  {
+   "step": 881,
+   "project": "programming",
+   "loss": 0.003292
+  },
+  {
+   "step": 882,
+   "project": "image",
+   "loss": 0.010555
+  },
+  {
+   "step": 883,
+   "project": "music",
+   "loss": 0.012628
+  },
+  {
+   "step": 884,
+   "project": "math",
+   "loss": 0.01348
+  },
+  {
+   "step": 885,
+   "project": "language",
+   "loss": 0.004333
+  },
+  {
+   "step": 886,
+   "project": "video",
+   "loss": 0.017059
+  },
+  {
+   "step": 887,
+   "project": "programming",
+   "loss": 0.003281
+  },
+  {
+   "step": 888,
+   "project": "image",
+   "loss": 0.012542
+  },
+  {
+   "step": 889,
+   "project": "music",
+   "loss": 0.045544
+  },
+  {
+   "step": 890,
+   "project": "math",
+   "loss": 0.023462
+  },
+  {
+   "step": 891,
+   "project": "language",
+   "loss": 0.010254
+  },
+  {
+   "step": 892,
+   "project": "video",
+   "loss": 0.023475
+  },
+  {
+   "step": 893,
+   "project": "programming",
+   "loss": 0.029246
+  },
+  {
+   "step": 894,
+   "project": "image",
+   "loss": 0.026457
+  },
+  {
+   "step": 895,
+   "project": "music",
+   "loss": 0.005735
+  },
+  {
+   "step": 896,
+   "project": "math",
+   "loss": 0.023959
+  },
+  {
+   "step": 897,
+   "project": "language",
+   "loss": 0.01007
+  },
+  {
+   "step": 898,
+   "project": "video",
+   "loss": 0.038334
+  },
+  {
+   "step": 899,
+   "project": "programming",
+   "loss": 0.01518
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the frozen preprint and the repository."
+title: "DUMM / NSML / 小家伙: frozen preprint and open research repository"
+type: software
+authors:
+  - name: "RabbitEarl"
+repository-code: "https://github.com/3159493270/DUMM-NSML"
+license: Apache-2.0
+version: "v1-frozen-20261224"
+date-released: "2026-12-24"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25595729"
+    description: "Public preprint v1 (frozen), Zenodo"
+keywords:
+  - DUMM
+  - NSML
+  - native multimodal
+  - memory field
+  - unified token field
+  - Phasatom
+  - R-Earl
+preferred-citation:
+  type: article
+  title: "DUMM: 动态权重、统一原生多模态与 NSML 记忆模态 (公开预印本 v1 · 冻结版)"
+  authors:
+    - name: "RabbitEarl"
+  year: 2026
+  doi: "10.5281/zenodo.25595729"
+  url: "https://zenodo.org/record/25595729"
+  publisher:
+    name: "Zenodo"

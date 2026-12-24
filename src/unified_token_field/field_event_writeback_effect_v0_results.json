@@ -1,0 +1,9 @@
+{
+ "note": "writeback effect check; writeback = predicted feedback token appended to same field; no training here; no slow loop; not L1/paper",
+ "test_n": 40,
+ "test_accuracy_before": 0.949999988079071,
+ "test_accuracy_after": 0.949999988079071,
+ "mean_confidence_before": 0.9401198625564575,
+ "mean_confidence_after": 0.9399466514587402,
+ "predictions_changed": 0
+}

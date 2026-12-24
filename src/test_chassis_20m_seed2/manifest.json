@@ -1,0 +1,16 @@
+{
+  "package": "test_chassis_20m_seed2",
+  "status": "test_chassis_not_factory",
+  "seed": 20263402,
+  "model": "T3UQVec 20M (26.8M params) qvec + slot_bias + arc read head",
+  "pieces": {
+    "body": {"file": "body_seed20263402.pt", "bytes": 107312018, "sha256": "3c9bda7395d8e1b0251e371daeecc1e046cea0bdaeef63f512f1e9eb2e69e698", "has_nsml_pages": false, "has_nsml_count": false},
+    "xiaojiahuo_nsml": {"file": "nsml_library_seed20263402.npz", "bytes": 7422, "sha256": "570314f7797b85e7062ccd306666186e80e95ca0430cb531f1928dac699903bc", "shape": [8000, 8], "count": 650, "note": "prototype 4 key + 4 value page table; not full 小家伙NSML"},
+    "hand_brake_prototype": {"file": "hand_brake.py", "note": "hand=page append; brake=confidence gate; NOT truth verifier", "smoke": {"gate_full": 0.7589, "gate_no_memory": 0.3737, "gate_corrupt": 0.7589, "pass_threshold": 0.9, "gate_rejects_corrupt": false}},
+    "smoke": {"file": "smoke_test.py", "result": {"local_mem": 1.0, "local_key": 1.0, "local_class": 1.0, "local_value": 1.0, "archive_600_649": 0.99}}
+  },
+  "metrics": {"local_mem": 1.0, "local_key": 1.0, "local_class": 1.0, "local_value": 1.0, "archive_600_649": 0.99},
+  "missing": ["panel integration", "true interaction", "trained page/slot selector", "3-seed same-protocol full qfix", "factory clean package"],
+  "not_release": true,
+  "note": "试验底盘，不是整车，不是出厂包；含本体+小家伙NSML原型页表+手/刹车原型；面板/真互动未接。"
+}

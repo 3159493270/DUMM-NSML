@@ -1,0 +1,83 @@
+{
+ "prototype": "unified_token_field_v0 + 相元原子表_v2",
+ "status": "protocol/smoke only; NOT trained; NOT capability",
+ "single_field": true,
+ "page_table": false,
+ "nsml_pages": false,
+ "vocab_size": 1792,
+ "native_tokens": 83,
+ "atom_tokens": 118,
+ "total_tokens": 201,
+ "atom_domains": {
+  "math": 68,
+  "language": 30,
+  "multimodal": 20
+ },
+ "atom_offset": 1536,
+ "atom_ids_ok": true,
+ "summary": {
+  "total_tokens": 201,
+  "by_modality": {
+   "text": 21,
+   "math": 5,
+   "image": 9,
+   "graphic": 17,
+   "audio": 12,
+   "video": 19,
+   "xiangyuan": 118
+  },
+  "by_kind": {
+   "byte": 21,
+   "numeral": 3,
+   "operator": 2,
+   "patch": 9,
+   "cmd": 6,
+   "coord_x": 4,
+   "coord_y": 4,
+   "color": 3,
+   "frame": 12,
+   "frame_patch": 18,
+   "motion": 1,
+   "math:symbol": 10,
+   "math:operator": 34,
+   "math:law": 18,
+   "math:rule": 6,
+   "language:grapheme": 20,
+   "language:rule": 10,
+   "multimodal:primitive": 20
+  },
+  "single_field": true,
+  "page_table": false,
+  "vocab_size": 1792,
+  "stride": 256,
+  "modalities": [
+   "text",
+   "math",
+   "image",
+   "graphic",
+   "audio",
+   "video",
+   "xiangyuan"
+  ],
+  "modality_ids": {
+   "text": 0,
+   "math": 1,
+   "image": 2,
+   "graphic": 3,
+   "audio": 4,
+   "video": 5,
+   "xiangyuan": 6
+  }
+ },
+ "reload_exact": true,
+ "caption_tokens": 0,
+ "model": {
+  "name": "FieldModel(1-layer GRU, shared token embedding + modality embedding)",
+  "params": 188272,
+  "d": 48,
+  "forward_ok": true,
+  "random_loss": 7.482612133026123,
+  "backward_grads_finite": true
+ },
+ "note": "Each atomic 相元 row is one token in the same flat field as raw text/math/image/graphic/audio/video tokens; no 8-token page; no training; no release."
+}

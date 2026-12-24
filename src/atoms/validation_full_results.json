@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-24",
+ "files": {
+  "math_atoms.jsonl": 68,
+  "math_atoms_ext.jsonl": 30,
+  "math_atoms_ext2.jsonl": 21,
+  "math_atoms_ext3.jsonl": 10,
+  "language_atoms.jsonl": 30,
+  "multimodal_atoms.jsonl": 20,
+  "music_atoms.jsonl": 8,
+  "language_feed_v0/language_phonology_atoms.jsonl": 66
+ },
+ "total": 253,
+ "by_status": {
+  "seed": 87,
+  "frontier_candidate": 6,
+  "needs_review": 136,
+  "candidate": 24
+ },
+ "errors": [],
+ "passed": true,
+ "note": "Structural/atomic-flag audit only. It does not prove mathematical completeness, source correctness, or frontier coverage; all source rows remain pending."
+}

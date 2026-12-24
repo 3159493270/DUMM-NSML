@@ -1,0 +1,466 @@
+{
+ "schema": "unified-token-field-v0",
+ "single_field": true,
+ "page_table": false,
+ "vocab_size": 1792,
+ "stride": 256,
+ "modalities": [
+  "text",
+  "math",
+  "image",
+  "graphic",
+  "audio",
+  "video",
+  "xiangyuan"
+ ],
+ "tokens": [
+  {
+   "token_id": 1031,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 7,
+   "position": 0
+  },
+  {
+   "token_id": 1031,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 7,
+   "position": 1
+  },
+  {
+   "token_id": 1030,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 6,
+   "position": 2
+  },
+  {
+   "token_id": 1028,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 4,
+   "position": 3
+  },
+  {
+   "token_id": 1028,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 4,
+   "position": 4
+  },
+  {
+   "token_id": 1029,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 5,
+   "position": 5
+  },
+  {
+   "token_id": 1027,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 3,
+   "position": 6
+  },
+  {
+   "token_id": 1027,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 3,
+   "position": 7
+  },
+  {
+   "token_id": 1027,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 3,
+   "position": 8
+  },
+  {
+   "token_id": 1026,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 2,
+   "position": 9
+  },
+  {
+   "token_id": 1026,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 2,
+   "position": 10
+  },
+  {
+   "token_id": 1025,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 1,
+   "position": 11
+  },
+  {
+   "token_id": 1025,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 1,
+   "position": 12
+  },
+  {
+   "token_id": 1025,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 1,
+   "position": 13
+  },
+  {
+   "token_id": 1025,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 1,
+   "position": 14
+  },
+  {
+   "token_id": 1025,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 1,
+   "position": 15
+  },
+  {
+   "token_id": 1025,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 1,
+   "position": 16
+  },
+  {
+   "token_id": 1025,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 1,
+   "position": 17
+  },
+  {
+   "token_id": 1025,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 1,
+   "position": 18
+  },
+  {
+   "token_id": 1025,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 1,
+   "position": 19
+  },
+  {
+   "token_id": 1025,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 1,
+   "position": 20
+  },
+  {
+   "token_id": 1025,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 1,
+   "position": 21
+  },
+  {
+   "token_id": 1025,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 1,
+   "position": 22
+  },
+  {
+   "token_id": 1025,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 1,
+   "position": 23
+  },
+  {
+   "token_id": 1031,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 7,
+   "position": 24
+  },
+  {
+   "token_id": 1031,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 7,
+   "position": 25
+  },
+  {
+   "token_id": 1030,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 6,
+   "position": 26
+  },
+  {
+   "token_id": 1028,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 4,
+   "position": 27
+  },
+  {
+   "token_id": 1027,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 3,
+   "position": 28
+  },
+  {
+   "token_id": 1029,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 5,
+   "position": 29
+  },
+  {
+   "token_id": 1027,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 3,
+   "position": 30
+  },
+  {
+   "token_id": 1028,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 4,
+   "position": 31
+  },
+  {
+   "token_id": 1029,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 5,
+   "position": 32
+  },
+  {
+   "token_id": 1026,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 2,
+   "position": 33
+  },
+  {
+   "token_id": 1026,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 2,
+   "position": 34
+  },
+  {
+   "token_id": 1025,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 1,
+   "position": 35
+  },
+  {
+   "token_id": 1025,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 1,
+   "position": 36
+  },
+  {
+   "token_id": 1025,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 1,
+   "position": 37
+  },
+  {
+   "token_id": 1025,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 1,
+   "position": 38
+  },
+  {
+   "token_id": 1025,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 1,
+   "position": 39
+  },
+  {
+   "token_id": 1025,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 1,
+   "position": 40
+  },
+  {
+   "token_id": 1025,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 1,
+   "position": 41
+  },
+  {
+   "token_id": 1025,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 1,
+   "position": 42
+  },
+  {
+   "token_id": 1025,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 1,
+   "position": 43
+  },
+  {
+   "token_id": 1025,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 1,
+   "position": 44
+  },
+  {
+   "token_id": 1025,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 1,
+   "position": 45
+  },
+  {
+   "token_id": 1025,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 1,
+   "position": 46
+  },
+  {
+   "token_id": 1025,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 1,
+   "position": 47
+  },
+  {
+   "token_id": 1024,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 0,
+   "position": 48
+  },
+  {
+   "token_id": 1024,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 0,
+   "position": 49
+  },
+  {
+   "token_id": 1024,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 0,
+   "position": 50
+  },
+  {
+   "token_id": 1025,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 1,
+   "position": 51
+  },
+  {
+   "token_id": 1024,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 0,
+   "position": 52
+  },
+  {
+   "token_id": 1024,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 0,
+   "position": 53
+  },
+  {
+   "token_id": 1024,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 0,
+   "position": 54
+  },
+  {
+   "token_id": 1024,
+   "modality": "audio",
+   "modality_id": 4,
+   "kind": "music_vq",
+   "code": 0,
+   "position": 55
+  }
+ ]
+}

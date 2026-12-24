@@ -1,0 +1,55 @@
+{
+ "prereg": "atom_l1_language_tone_preregistration.md",
+ "seeds": [
+  20262841,
+  20262842,
+  20262843
+ ],
+ "n_graphemes": 20,
+ "n_tone_classes": 5,
+ "tones": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "train_fonts": [
+  "msyh.ttc",
+  "simsun.ttc",
+  "simhei.ttf"
+ ],
+ "holdout_fonts": [
+  "deng.ttf",
+  "simkai.ttf"
+ ],
+ "n_train": 1800,
+ "n_holdout": 1200,
+ "criterion": "holdout acc mean >= .85 and every seed >= .80; no NaN",
+ "scope": "L1 partial only: grapheme glyph image -> pinyin tone 1..5; no final/initial/grammar/meaning, no atom->image, not unified field",
+ "runs": [
+  {
+   "seed": 20262841,
+   "params": 267717,
+   "train_acc": 1.0,
+   "holdout_acc": 0.8667
+  },
+  {
+   "seed": 20262842,
+   "params": 267717,
+   "train_acc": 1.0,
+   "holdout_acc": 0.88
+  },
+  {
+   "seed": 20262843,
+   "params": 267717,
+   "train_acc": 1.0,
+   "holdout_acc": 0.8625
+  }
+ ],
+ "passed": true,
+ "mean_holdout": 0.8697,
+ "mean_train": 1.0,
+ "elapsed_s": 73.2,
+ "note": "L1 partial raw grapheme glyph -> pinyin tone; font-holdout; standalone CNN; not full L1/not language understanding/not unified field; no release."
+}

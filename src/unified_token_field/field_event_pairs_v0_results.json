@@ -1,0 +1,95 @@
+{
+ "note": "all 5 base/+fall pairwise binary contrasts; random layouts/new seeds; no feedback token in input; no slow loop; not L1/paper",
+ "pairs": {
+  "moved": {
+   "pair": [
+    "moved",
+    "moved+fall"
+   ],
+   "test_n": 60,
+   "test_accuracy": 1.0,
+   "confusion": [
+    [
+     30,
+     0
+    ],
+    [
+     0,
+     30
+    ]
+   ]
+  },
+  "blocked": {
+   "pair": [
+    "blocked",
+    "blocked+fall"
+   ],
+   "test_n": 60,
+   "test_accuracy": 1.0,
+   "confusion": [
+    [
+     30,
+     0
+    ],
+    [
+     0,
+     30
+    ]
+   ]
+  },
+  "blocked_heavy": {
+   "pair": [
+    "blocked_heavy",
+    "blocked_heavy+fall"
+   ],
+   "test_n": 60,
+   "test_accuracy": 1.0,
+   "confusion": [
+    [
+     30,
+     0
+    ],
+    [
+     0,
+     30
+    ]
+   ]
+  },
+  "pushed": {
+   "pair": [
+    "pushed",
+    "pushed+fall"
+   ],
+   "test_n": 60,
+   "test_accuracy": 1.0,
+   "confusion": [
+    [
+     30,
+     0
+    ],
+    [
+     0,
+     30
+    ]
+   ]
+  },
+  "no_block": {
+   "pair": [
+    "no_block",
+    "no_block+fall"
+   ],
+   "test_n": 60,
+   "test_accuracy": 1.0,
+   "confusion": [
+    [
+     30,
+     0
+    ],
+    [
+     0,
+     30
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "prototype": "unified_token_field_v0 + real video codebook + real CG image/audio codebooks",
+ "status": "codebook/field smoke only; REAL project video/CG/music codebook source; no caption; no encoder/decoder training; no capability",
+ "video": {
+  "train_source": "vol1-50s-preview.mp4 (40 frames)",
+  "holdout_source": "vol2-600s-animatic.mp4 (20 frames)",
+  "size": 64,
+  "patch": "4x4",
+  "train_patches": 10240,
+  "holdout_patches": 5120,
+  "train_mse": 0.002837,
+  "holdout_mse": 0.003056
+ },
+ "field": {
+  "total_tokens": 831,
+  "by_modality": {
+   "text": 21,
+   "math": 5,
+   "image": 144,
+   "graphic": 10,
+   "audio": 20,
+   "video": 513,
+   "xiangyuan": 118
+  },
+  "single_field": true,
+  "page_table": false,
+  "caption_tokens": 0,
+  "reload_exact": true,
+  "video_tokens": 513,
+  "note": "real image/audio/video codebook tokens + atoms + text/math/graphic; video 2 frames + motion"
+ },
+ "model": {
+  "params": 188272,
+  "d": 48,
+  "random_loss": 7.48416,
+  "forward_ok": true,
+  "grads_finite": true
+ },
+ "elapsed_s": 1.3,
+ "note": "real project video/CG/music k-means codebooks; no neural VQ/decoder; field smoke only; not full T3/T4/T5; no release."
+}

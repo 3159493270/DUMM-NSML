@@ -1,0 +1,18 @@
+{
+ "chassis": "test_chassis_20m_seed2",
+ "count": 650,
+ "local_mem": 1.0,
+ "local_class": 1.0,
+ "local_key": 1.0,
+ "local_value": 1.0,
+ "archive_600_649": {
+  "per_slot": [
+   0.96,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "mean": 0.99
+ },
+ "note": "smoke only: body+prototype 小家伙NSML library; not full NSML/true interaction/factory; no release"
+}

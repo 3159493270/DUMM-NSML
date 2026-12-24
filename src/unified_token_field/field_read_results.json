@@ -1,0 +1,49 @@
+{
+ "prereg": "field_read_preregistration.md",
+ "seeds": [
+  20261241,
+  20261242,
+  20261243
+ ],
+ "steps": 800,
+ "batch": 32,
+ "eval_n": 200,
+ "random_baseline": 0.125,
+ "criterion": "mean normal >= .80 and every seed >= .70",
+ "v0_negative_preserved": {
+  "mean_normal": 0.3883,
+  "passed": false,
+  "file": "field_recall_results.json"
+ },
+ "runs": [
+  {
+   "seed": 20261241,
+   "normal_acc": 1.0,
+   "wrong_cue_acc": 1.0,
+   "train_loss_first": 7.5484,
+   "train_loss_last": 0.0004,
+   "params": 283136
+  },
+  {
+   "seed": 20261242,
+   "normal_acc": 1.0,
+   "wrong_cue_acc": 1.0,
+   "train_loss_first": 7.5664,
+   "train_loss_last": 0.0006,
+   "params": 283136
+  },
+  {
+   "seed": 20261243,
+   "normal_acc": 1.0,
+   "wrong_cue_acc": 1.0,
+   "train_loss_first": 7.5614,
+   "train_loss_last": 0.0005,
+   "params": 283136
+  }
+ ],
+ "mean_normal": 1.0,
+ "mean_wrong_cue": 1.0,
+ "passed": true,
+ "elapsed_s": 14.4,
+ "note": "Paired-recall v1 with explicit key-value attention read over ONE flat field; same task as v0; 3 seeds; no 8-token page; no captions; no teacher; only this toy task; not full v5/T2/T3/T4/T5; no release."
+}

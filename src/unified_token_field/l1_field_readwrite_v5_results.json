@@ -1,0 +1,88 @@
+{
+ "prereg": "l1_field_readwrite_v5_preregistration.md",
+ "seeds": [
+  20263001,
+  20263002,
+  20263003
+ ],
+ "key_pool_atoms": [
+  "math.symbol.0",
+  "math.symbol.1",
+  "math.symbol.2",
+  "math.symbol.3",
+  "math.symbol.4",
+  "math.symbol.5",
+  "math.symbol.6",
+  "math.symbol.7",
+  "math.symbol.8",
+  "math.symbol.9",
+  "math.operator.00",
+  "math.operator.01",
+  "math.operator.02",
+  "math.operator.03",
+  "math.operator.04"
+ ],
+ "key_pool_size": 40,
+ "value_pool_size": 42,
+ "criterion": "read mean>=.80 & each>=.70; write mean>=.80 & each>=.70; no NaN; reload exact",
+ "scope": "toy L4-like field read/write on L1 tokens; v10 frozen operator(1); NOT L1 learning, NOT unified-field backbone, NOT paper evidence",
+ "runs": [
+  {
+   "seed": 20263001,
+   "params": 370944,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "mean_write_conf": 0.99886,
+   "fast_norm": 0.412201,
+   "slow_norm": 0.048285,
+   "nan": false,
+   "read_n2": 1.0,
+   "write_n2": 1.0,
+   "read_n6": 0.515,
+   "write_n6": 0.515
+  },
+  {
+   "seed": 20263002,
+   "params": 370944,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "mean_write_conf": 0.99863,
+   "fast_norm": 0.420108,
+   "slow_norm": 0.04975,
+   "nan": false,
+   "read_n2": 1.0,
+   "write_n2": 1.0,
+   "read_n6": 0.57,
+   "write_n6": 0.57
+  },
+  {
+   "seed": 20263003,
+   "params": 370944,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "mean_write_conf": 0.99889,
+   "fast_norm": 0.402545,
+   "slow_norm": 0.048079,
+   "nan": false,
+   "read_n2": 1.0,
+   "write_n2": 1.0,
+   "read_n6": 0.565,
+   "write_n6": 0.57
+  }
+ ],
+ "passed": false,
+ "mean_read": 1.0,
+ "mean_write": 1.0,
+ "mean_read_n2": 1.0,
+ "mean_read_n6": 0.55,
+ "mean_write_n2": 1.0,
+ "mean_write_n6": 0.5517,
+ "writeback": {
+  "written": 1,
+  "reload_field_exact": true,
+  "field": "l1_field_readwrite_v5_field.json"
+ },
+ "reload_exact": true,
+ "elapsed_s": 22.9,
+ "note": "v3 larger pools (digits+operators keys / graphics+operators values), 1200 steps, toy field read/write; v10 frozen; 4 pairs; fast/slow; writeback+state; NOT L1 full, NOT end-to-end training, NOT paper evidence; no release."
+}

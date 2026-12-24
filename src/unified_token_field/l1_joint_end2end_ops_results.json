@@ -1,0 +1,39 @@
+{
+ "prereg": "l1_joint_end2end_ops_preregistration.md",
+ "seeds": [
+  20263101,
+  20263102,
+  20263103
+ ],
+ "criterion": "read/write mean>=.80 & each>=.70; loss finite; reload exact",
+ "scope": "joint end-to-end toy: operator keys / graphic values; freeze student first 600, unfreeze last 600; N=4; NOT L1/full/unified-field backbone; NOT paper evidence",
+ "runs": [
+  {
+   "seed": 20263101,
+   "params": 559160,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "loss_finite": true
+  },
+  {
+   "seed": 20263102,
+   "params": 559160,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "loss_finite": true
+  },
+  {
+   "seed": 20263103,
+   "params": 559160,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "loss_finite": true
+  }
+ ],
+ "passed": true,
+ "mean_read": 1.0,
+ "mean_write": 1.0,
+ "reload_exact": true,
+ "elapsed_s": 121.1,
+ "note": "joint ops curriculum: freeze v10 first 600 steps, unfreeze last 600; soft atom tokens; N=4; NOT L1 full, NOT unified-field backbone, NOT paper evidence; no release."
+}

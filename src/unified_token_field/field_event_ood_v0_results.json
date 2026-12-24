@@ -1,0 +1,18 @@
+{
+ "note": "OOD random 3-5 block scenes; pretrained event model; no training; world feedback only; no slow loop; not L1/paper",
+ "n_scenes": 240,
+ "field_tokens": 177,
+ "ood_event_accuracy_known": 0.6666666865348816,
+ "known_event_count": 138,
+ "unknown_event_count": 102,
+ "event_counts": {
+  "moved+fall": 131,
+  "blocked+fall": 54,
+  "no_block+fall": 46,
+  "blocked": 3,
+  "blocked_heavy+fall": 2,
+  "pushed+fall": 2,
+  "moved": 2
+ },
+ "model_params": 257096
+}

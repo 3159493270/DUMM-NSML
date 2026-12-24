@@ -1,0 +1,29 @@
+{
+ "note": "high-confidence event writeback into OnlineReplayState (not field token); no slow training; no OOD readout after writeback; not L1/paper",
+ "test_base_accuracy": 0.875,
+ "test_fall_accuracy": 1.0,
+ "test_combined_event_accuracy": 0.875,
+ "writeback_threshold": 0.9,
+ "writebacks": 202,
+ "slow_norm_before": 0.0,
+ "slow_norm_after_write": 0.40020912885665894,
+ "slow_effective_rank": 17.77420425415039,
+ "slow_stable_rank": 1.2520134449005127,
+ "slow_top5": [
+  0.4691564440727234,
+  0.17309792339801788,
+  0.09688995033502579,
+  0.06728515774011612,
+  0.04266151040792465
+ ],
+ "pruned": 2161,
+ "slow_sparsity": 0.527587890625,
+ "state_dict_roundtrip_exact": true,
+ "state_dict_keys": [
+  "fast",
+  "m2",
+  "mean",
+  "n",
+  "slow"
+ ]
+}

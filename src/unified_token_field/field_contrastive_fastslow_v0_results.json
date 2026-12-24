@@ -1,0 +1,26 @@
+{
+ "note": "contrastive encoder + fast/slow loop smoke; encoder pretrained InfoNCE; no new training/no labels here; candidate symbols not atoms; not L1/paper",
+ "field_tokens": 176,
+ "n_fields": 3,
+ "pairwise_cosine": [
+  0.9992002844810486,
+  0.9557908177375793,
+  0.9526987671852112
+ ],
+ "retrieval_top1_3": 1.0,
+ "fast_norm": 0.47722136974334717,
+ "slow_norm_before_replay": 0.05760494992136955,
+ "slow_norm_after_replay": 0.1890530288219452,
+ "delta_norm": 0.2882770597934723,
+ "slow_top5_singular_values": [
+  0.18901096284389496,
+  0.003987663425505161,
+  4.686960528488271e-05,
+  5.640104916437849e-08,
+  5.1548255441957735e-08
+ ],
+ "slow_effective_rank": 1.108358383178711,
+ "pruned_slow_entries": 3673,
+ "slow_sparsity_after_prune": 0.896728515625,
+ "state_dict_roundtrip_exact": true
+}

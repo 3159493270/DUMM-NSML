@@ -1,0 +1,11 @@
+{
+ "files": {
+  "math_atoms.jsonl": 68,
+  "language_atoms.jsonl": 30,
+  "multimodal_atoms.jsonl": 20
+ },
+ "total": 118,
+ "errors": [],
+ "passed": true,
+ "note": "This validates atomic-table shape and strict atomic flags; it does NOT prove mathematical completeness, source correctness, or frontier coverage. Coverage is tracked separately in coverage_math.json."
+}

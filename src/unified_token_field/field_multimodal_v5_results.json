@@ -1,0 +1,57 @@
+{
+ "prereg": "field_multimodal_v5_preregistration.md",
+ "seeds": [
+  20261301,
+  20261302,
+  20261303
+ ],
+ "steps": 800,
+ "batch": 32,
+ "eval_n": 200,
+ "random_baseline": 0.0625,
+ "criterion": "read/write mean >= .80 and every seed >= .70",
+ "task": "image/graphic/video native key tokens -> audio codebook value tokens in ONE flat field; no caption",
+ "v4_preserved": "field_multimodal_results.json",
+ "runs": [
+  {
+   "seed": 20261301,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "write_conf_mean": 0.9993,
+   "params": 370944,
+   "train_loss_first": 14.9738,
+   "train_loss_last": 0.0014
+  },
+  {
+   "seed": 20261302,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "write_conf_mean": 0.9993,
+   "params": 370944,
+   "train_loss_first": 15.0008,
+   "train_loss_last": 0.0014
+  },
+  {
+   "seed": 20261303,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "write_conf_mean": 0.99921,
+   "params": 370944,
+   "train_loss_first": 15.0373,
+   "train_loss_last": 0.0015
+  }
+ ],
+ "writeback": {
+  "episodes_tested": 40,
+  "written": 40,
+  "next_turn_correct": 40,
+  "next_turn_acc": 1.0,
+  "threshold": 0.9,
+  "field_saved": "field_multimodal_v5_field.json"
+ },
+ "mean_read_acc": 1.0,
+ "mean_write_acc": 1.0,
+ "passed": true,
+ "elapsed_s": 14.3,
+ "note": "v5 image/graphic/video native key tokens -> audio codebook value tokens in ONE flat field; synthetic codebooks/commands, 4-pair toy; no caption/teacher/page table; no release."
+}

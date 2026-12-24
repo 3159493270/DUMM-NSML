@@ -1,0 +1,587 @@
+{
+ "chassis": "test_chassis_20m_seed2",
+ "n": 64,
+ "normal_pass": 63,
+ "corrupt_pass": 4,
+ "normal_pass_rate": 0.9844,
+ "corrupt_pass_rate": 0.0625,
+ "note": "batch NSML cross-check brake prototype; NSML assumed correct; not truth/factory; no release",
+ "rows": [
+  {
+   "key": 0,
+   "target": 461,
+   "local": 461,
+   "corrupt": 467,
+   "nsml_read": 461,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 1,
+   "target": 457,
+   "local": 457,
+   "corrupt": 465,
+   "nsml_read": 457,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 4,
+   "target": 455,
+   "local": 455,
+   "corrupt": 453,
+   "nsml_read": 455,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 5,
+   "target": 466,
+   "local": 466,
+   "corrupt": 458,
+   "nsml_read": 466,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 6,
+   "target": 453,
+   "local": 453,
+   "corrupt": 455,
+   "nsml_read": 453,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 7,
+   "target": 456,
+   "local": 456,
+   "corrupt": 460,
+   "nsml_read": 456,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 9,
+   "target": 465,
+   "local": 465,
+   "corrupt": 462,
+   "nsml_read": 465,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 12,
+   "target": 461,
+   "local": 461,
+   "corrupt": 462,
+   "nsml_read": 461,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 13,
+   "target": 464,
+   "local": 464,
+   "corrupt": 468,
+   "nsml_read": 464,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 14,
+   "target": 456,
+   "local": 456,
+   "corrupt": 461,
+   "nsml_read": 456,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 15,
+   "target": 454,
+   "local": 454,
+   "corrupt": 467,
+   "nsml_read": 454,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 16,
+   "target": 464,
+   "local": 464,
+   "corrupt": 465,
+   "nsml_read": 464,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 17,
+   "target": 466,
+   "local": 466,
+   "corrupt": 455,
+   "nsml_read": 463,
+   "normal_pass": false,
+   "corrupt_pass": false
+  },
+  {
+   "key": 18,
+   "target": 464,
+   "local": 464,
+   "corrupt": 464,
+   "nsml_read": 464,
+   "normal_pass": true,
+   "corrupt_pass": true
+  },
+  {
+   "key": 19,
+   "target": 461,
+   "local": 461,
+   "corrupt": 464,
+   "nsml_read": 461,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 21,
+   "target": 460,
+   "local": 460,
+   "corrupt": 463,
+   "nsml_read": 460,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 23,
+   "target": 458,
+   "local": 458,
+   "corrupt": 454,
+   "nsml_read": 458,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 24,
+   "target": 458,
+   "local": 458,
+   "corrupt": 464,
+   "nsml_read": 458,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 25,
+   "target": 453,
+   "local": 453,
+   "corrupt": 461,
+   "nsml_read": 453,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 26,
+   "target": 462,
+   "local": 462,
+   "corrupt": 460,
+   "nsml_read": 462,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 27,
+   "target": 462,
+   "local": 462,
+   "corrupt": 460,
+   "nsml_read": 462,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 28,
+   "target": 464,
+   "local": 464,
+   "corrupt": 465,
+   "nsml_read": 464,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 31,
+   "target": 461,
+   "local": 461,
+   "corrupt": 463,
+   "nsml_read": 461,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 32,
+   "target": 455,
+   "local": 455,
+   "corrupt": 459,
+   "nsml_read": 455,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 33,
+   "target": 458,
+   "local": 458,
+   "corrupt": 458,
+   "nsml_read": 458,
+   "normal_pass": true,
+   "corrupt_pass": true
+  },
+  {
+   "key": 34,
+   "target": 465,
+   "local": 465,
+   "corrupt": 464,
+   "nsml_read": 465,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 35,
+   "target": 465,
+   "local": 465,
+   "corrupt": 455,
+   "nsml_read": 465,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 36,
+   "target": 464,
+   "local": 464,
+   "corrupt": 456,
+   "nsml_read": 464,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 38,
+   "target": 457,
+   "local": 457,
+   "corrupt": 467,
+   "nsml_read": 457,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 40,
+   "target": 457,
+   "local": 457,
+   "corrupt": 467,
+   "nsml_read": 457,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 41,
+   "target": 457,
+   "local": 457,
+   "corrupt": 454,
+   "nsml_read": 457,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 42,
+   "target": 456,
+   "local": 456,
+   "corrupt": 458,
+   "nsml_read": 456,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 43,
+   "target": 458,
+   "local": 458,
+   "corrupt": 465,
+   "nsml_read": 458,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 44,
+   "target": 464,
+   "local": 464,
+   "corrupt": 462,
+   "nsml_read": 464,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 45,
+   "target": 453,
+   "local": 453,
+   "corrupt": 454,
+   "nsml_read": 453,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 46,
+   "target": 454,
+   "local": 454,
+   "corrupt": 457,
+   "nsml_read": 454,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 47,
+   "target": 460,
+   "local": 460,
+   "corrupt": 458,
+   "nsml_read": 460,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 48,
+   "target": 463,
+   "local": 463,
+   "corrupt": 468,
+   "nsml_read": 463,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 49,
+   "target": 463,
+   "local": 463,
+   "corrupt": 464,
+   "nsml_read": 463,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 50,
+   "target": 466,
+   "local": 466,
+   "corrupt": 464,
+   "nsml_read": 466,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 52,
+   "target": 466,
+   "local": 466,
+   "corrupt": 466,
+   "nsml_read": 466,
+   "normal_pass": true,
+   "corrupt_pass": true
+  },
+  {
+   "key": 54,
+   "target": 455,
+   "local": 455,
+   "corrupt": 461,
+   "nsml_read": 455,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 55,
+   "target": 466,
+   "local": 466,
+   "corrupt": 456,
+   "nsml_read": 466,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 56,
+   "target": 466,
+   "local": 466,
+   "corrupt": 454,
+   "nsml_read": 466,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 58,
+   "target": 468,
+   "local": 468,
+   "corrupt": 457,
+   "nsml_read": 468,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 59,
+   "target": 460,
+   "local": 460,
+   "corrupt": 458,
+   "nsml_read": 460,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 60,
+   "target": 459,
+   "local": 459,
+   "corrupt": 455,
+   "nsml_read": 459,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 61,
+   "target": 465,
+   "local": 465,
+   "corrupt": 458,
+   "nsml_read": 465,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 62,
+   "target": 463,
+   "local": 463,
+   "corrupt": 468,
+   "nsml_read": 463,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 64,
+   "target": 459,
+   "local": 459,
+   "corrupt": 455,
+   "nsml_read": 459,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 65,
+   "target": 463,
+   "local": 463,
+   "corrupt": 459,
+   "nsml_read": 463,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 66,
+   "target": 458,
+   "local": 458,
+   "corrupt": 454,
+   "nsml_read": 458,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 67,
+   "target": 461,
+   "local": 461,
+   "corrupt": 456,
+   "nsml_read": 461,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 68,
+   "target": 464,
+   "local": 464,
+   "corrupt": 465,
+   "nsml_read": 464,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 69,
+   "target": 459,
+   "local": 459,
+   "corrupt": 460,
+   "nsml_read": 459,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 70,
+   "target": 455,
+   "local": 455,
+   "corrupt": 455,
+   "nsml_read": 455,
+   "normal_pass": true,
+   "corrupt_pass": true
+  },
+  {
+   "key": 71,
+   "target": 462,
+   "local": 462,
+   "corrupt": 455,
+   "nsml_read": 462,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 72,
+   "target": 464,
+   "local": 464,
+   "corrupt": 461,
+   "nsml_read": 464,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 73,
+   "target": 456,
+   "local": 456,
+   "corrupt": 464,
+   "nsml_read": 456,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 75,
+   "target": 460,
+   "local": 460,
+   "corrupt": 465,
+   "nsml_read": 460,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 76,
+   "target": 466,
+   "local": 466,
+   "corrupt": 456,
+   "nsml_read": 466,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 77,
+   "target": 468,
+   "local": 468,
+   "corrupt": 464,
+   "nsml_read": 468,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 79,
+   "target": 454,
+   "local": 454,
+   "corrupt": 455,
+   "nsml_read": 454,
+   "normal_pass": true,
+   "corrupt_pass": false
+  },
+  {
+   "key": 80,
+   "target": 458,
+   "local": 458,
+   "corrupt": 455,
+   "nsml_read": 458,
+   "normal_pass": true,
+   "corrupt_pass": false
+  }
+ ]
+}

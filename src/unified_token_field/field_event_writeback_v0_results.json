@@ -1,0 +1,20 @@
+{
+ "note": "event readout -> high-confidence feedback token writeback into same field; no feedback token in input; no slow loop; candidate symbols not atoms; not L1/paper",
+ "test_event_accuracy": 0.949999988079071,
+ "test_high_conf_threshold": 0.9,
+ "test_high_conf_writebacks": 29,
+ "test_n": 40,
+ "writeback_mean_confidence": 0.9728903400486913,
+ "writeback_tokens_total": 5162,
+ "writeback_example_modalities": {
+  "text": 2,
+  "math": 0,
+  "image": 120,
+  "graphic": 0,
+  "audio": 0,
+  "video": 0,
+  "xiangyuan": 56
+ },
+ "field_roundtrip": true,
+ "state_dict_roundtrip_exact": true
+}

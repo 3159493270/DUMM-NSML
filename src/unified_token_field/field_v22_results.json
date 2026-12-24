@@ -1,0 +1,76 @@
+{
+ "prereg": "field_v22_preregistration.md",
+ "seeds": [
+  20262301,
+  20262302,
+  20262303
+ ],
+ "train_pairs": 80,
+ "holdout_pairs": 20,
+ "split": "fixed random seed 20262400",
+ "random_baseline_joint": 0.05,
+ "steps": 3000,
+ "batch": 32,
+ "backbone": "FieldOperandCarryTrueOnesMLP",
+ "criterion": "inference joint holdout mean >= .80 and every seed >= .70; no NaN",
+ "v21_preserved": "field_v21_results.json",
+ "runs": [
+  {
+   "seed": 20262301,
+   "nan": false,
+   "params": 333216,
+   "train": {
+    "ones": 1.0,
+    "carry": 1.0,
+    "joint": 1.0
+   },
+   "holdout": {
+    "ones": 0.65,
+    "carry": 0.95,
+    "joint": 0.65
+   },
+   "train_loss_first": 2.9013,
+   "train_loss_last": 0.0
+  },
+  {
+   "seed": 20262302,
+   "nan": false,
+   "params": 333216,
+   "train": {
+    "ones": 1.0,
+    "carry": 1.0,
+    "joint": 1.0
+   },
+   "holdout": {
+    "ones": 0.65,
+    "carry": 1.0,
+    "joint": 0.65
+   },
+   "train_loss_first": 2.9309,
+   "train_loss_last": 0.0
+  },
+  {
+   "seed": 20262303,
+   "nan": false,
+   "params": 333216,
+   "train": {
+    "ones": 1.0,
+    "carry": 1.0,
+    "joint": 1.0
+   },
+   "holdout": {
+    "ones": 0.65,
+    "carry": 0.95,
+    "joint": 0.65
+   },
+   "train_loss_first": 3.1766,
+   "train_loss_last": 0.0
+  }
+ ],
+ "passed": false,
+ "mean_holdout_joint": 0.65,
+ "mean_holdout_ones": 0.65,
+ "mean_holdout_carry": 0.9667,
+ "elapsed_s": 17.9,
+ "note": "v22 true-carry teacher-forced ones head, predicted carry at inference; math-atom addition mod 10; toy only; not full math/T2-T5/capability; no release."
+}

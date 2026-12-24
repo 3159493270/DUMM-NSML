@@ -1,0 +1,48 @@
+{
+ "prereg": "field_v16_preregistration.md",
+ "seeds": [
+  20262301,
+  20262302,
+  20262303
+ ],
+ "train_pairs": 80,
+ "holdout_pairs": 20,
+ "random_baseline": 0.1,
+ "steps": 800,
+ "batch": 32,
+ "criterion": "holdout acc mean >= .80 and every seed >= .70; no NaN",
+ "runs": [
+  {
+   "seed": 20262301,
+   "nan": false,
+   "params": 188272,
+   "train_acc": 0.8125,
+   "holdout_acc": 0.0,
+   "train_loss_first": 7.6324,
+   "train_loss_last": 0.6319
+  },
+  {
+   "seed": 20262302,
+   "nan": false,
+   "params": 188272,
+   "train_acc": 0.8125,
+   "holdout_acc": 0.0,
+   "train_loss_first": 7.4468,
+   "train_loss_last": 0.5614
+  },
+  {
+   "seed": 20262303,
+   "nan": false,
+   "params": 188272,
+   "train_acc": 0.725,
+   "holdout_acc": 0.0,
+   "train_loss_first": 7.4801,
+   "train_loss_last": 0.7025
+  }
+ ],
+ "passed": false,
+ "mean_holdout": 0.0,
+ "mean_train": 0.7833,
+ "elapsed_s": 6.9,
+ "note": "v16 one-digit addition mod 10 using math atom tokens; 80 train/20 holdout pairs; FieldModel 188,272 params; toy arithmetic only; not full math/T2-T5/capability; no release."
+}

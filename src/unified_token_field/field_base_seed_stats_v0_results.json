@@ -1,0 +1,52 @@
+{
+ "note": "base 5-class OO voting multi-seed; no fall head; no slow loop; not L1/paper",
+ "seeds": {
+  "31": {
+   "base_acc_240": 0.949999988079071,
+   "pair_acc": {
+    "moved_vs_blocked": 0.9895833134651184,
+    "moved_vs_blocked_heavy": 1.0,
+    "moved_vs_pushed": 1.0,
+    "moved_vs_no_block": 1.0,
+    "blocked_vs_blocked_heavy": 0.9583333134651184,
+    "blocked_vs_pushed": 1.0,
+    "blocked_vs_no_block": 1.0,
+    "blocked_heavy_vs_pushed": 1.0,
+    "blocked_heavy_vs_no_block": 1.0,
+    "pushed_vs_no_block": 0.9270833134651184
+   }
+  },
+  "32": {
+   "base_acc_240": 0.9541666507720947,
+   "pair_acc": {
+    "moved_vs_blocked": 0.9895833134651184,
+    "moved_vs_blocked_heavy": 1.0,
+    "moved_vs_pushed": 1.0,
+    "moved_vs_no_block": 1.0,
+    "blocked_vs_blocked_heavy": 0.96875,
+    "blocked_vs_pushed": 1.0,
+    "blocked_vs_no_block": 1.0,
+    "blocked_heavy_vs_pushed": 1.0,
+    "blocked_heavy_vs_no_block": 1.0,
+    "pushed_vs_no_block": 0.9166666865348816
+   }
+  },
+  "33": {
+   "base_acc_240": 0.9333333373069763,
+   "pair_acc": {
+    "moved_vs_blocked": 1.0,
+    "moved_vs_blocked_heavy": 1.0,
+    "moved_vs_pushed": 1.0,
+    "moved_vs_no_block": 1.0,
+    "blocked_vs_blocked_heavy": 0.96875,
+    "blocked_vs_pushed": 1.0,
+    "blocked_vs_no_block": 1.0,
+    "blocked_heavy_vs_pushed": 0.8645833134651184,
+    "blocked_heavy_vs_no_block": 1.0,
+    "pushed_vs_no_block": 0.9270833134651184
+   }
+  }
+ },
+ "mean_base_acc": 0.9458333253860474,
+ "std_base_acc": 0.009001020163738757
+}

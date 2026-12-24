@@ -1,0 +1,167 @@
+{
+ "env": "RealRuleFieldV0",
+ "obs_shape": [
+  48,
+  40,
+  3
+ ],
+ "actions": [
+  "up",
+  "down",
+  "left",
+  "right",
+  "push"
+ ],
+ "max_steps": 40,
+ "note": "real-rule micro-world smoke only; no model/training; no labels in obs",
+ "rule_checks": {
+  "heavy_push": {
+   "agent": [
+    4,
+    1
+   ],
+   "block": [
+    4,
+    2
+   ],
+   "event": "blocked_heavy",
+   "pass": true
+  },
+  "light_push": {
+   "agent": [
+    4,
+    1
+   ],
+   "block": [
+    4,
+    3
+   ],
+   "event": "pushed",
+   "pass": true
+  },
+  "unsupported_fall": {
+   "block": [
+    4,
+    4
+   ],
+   "fell": true,
+   "pass": true
+  },
+  "stack_support": {
+   "blocks": [
+    [
+     4,
+     3
+    ],
+    [
+     3,
+     3
+    ]
+   ],
+   "fell": true,
+   "pass": true
+  },
+  "agent_support": {
+   "stayed_when_supported": true,
+   "after_leave": [
+    4,
+    2
+   ],
+   "pass": true
+  },
+  "count_conserved": {
+   "n0": 2,
+   "n1": 2,
+   "pass": true
+  }
+ },
+ "random_20_events": {
+  "no_block": 140,
+  "blocked": 155,
+  "moved": 497,
+  "blocked_heavy": 6,
+  "pushed": 2
+ },
+ "rows": [
+  {
+   "steps": 40,
+   "end_event": "blocked"
+  },
+  {
+   "steps": 40,
+   "end_event": "moved"
+  },
+  {
+   "steps": 40,
+   "end_event": "moved"
+  },
+  {
+   "steps": 40,
+   "end_event": "moved"
+  },
+  {
+   "steps": 40,
+   "end_event": "moved"
+  },
+  {
+   "steps": 40,
+   "end_event": "moved"
+  },
+  {
+   "steps": 40,
+   "end_event": "moved"
+  },
+  {
+   "steps": 40,
+   "end_event": "moved"
+  },
+  {
+   "steps": 40,
+   "end_event": "no_block"
+  },
+  {
+   "steps": 40,
+   "end_event": "no_block"
+  },
+  {
+   "steps": 40,
+   "end_event": "blocked"
+  },
+  {
+   "steps": 40,
+   "end_event": "no_block"
+  },
+  {
+   "steps": 40,
+   "end_event": "moved"
+  },
+  {
+   "steps": 40,
+   "end_event": "moved"
+  },
+  {
+   "steps": 40,
+   "end_event": "blocked"
+  },
+  {
+   "steps": 40,
+   "end_event": "moved"
+  },
+  {
+   "steps": 40,
+   "end_event": "no_block"
+  },
+  {
+   "steps": 40,
+   "end_event": "moved"
+  },
+  {
+   "steps": 40,
+   "end_event": "moved"
+  },
+  {
+   "steps": 40,
+   "end_event": "no_block"
+  }
+ ]
+}

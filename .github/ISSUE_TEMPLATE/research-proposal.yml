@@ -1,0 +1,55 @@
+name: Research proposal
+description: 提交一个可证伪的研究问题/验证任务/复现计划
+title: "[RESEARCH] "
+labels: ["research-proposal"]
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        先看 [RESEARCH_AGENDA.md](https://github.com/3159493270/DUMM-NSML/blob/main/RESEARCH_AGENDA.md)。
+        不提交 token/私钥/未公开答案。
+  - type: input
+    id: topic
+    attributes:
+      label: 主题
+      placeholder: 对应议程 A–F 或论文位置
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 问题
+      description: 要验证什么？为什么现在还不知道？
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: 支持/反驳判据
+      description: 什么结果算支持，什么结果算反驳/失败？不要只写"acc 更高"。
+    validations:
+      required: true
+  - type: textarea
+    id: plan
+    attributes:
+      label: 方法与复现命令
+      description: 数据结构、种子、对照、消融、环境、失败记录方式。
+    validations:
+      required: true
+  - type: textarea
+    id: boundary
+    attributes:
+      label: 边界
+      description: 没证明什么，不能推广到哪里。
+    validations:
+      required: true
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: 确认
+      options:
+        - label: 我同意不把外部实验冒充原作者已恢复训练/已通过。
+          required: true
+        - label: 我同意代码 Apache-2.0、文档 CC BY 4.0。
+          required: true

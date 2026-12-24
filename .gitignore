@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+gate_report.json
+.pytest_cache/
+.DS_Store
+Thumbs.db
+*.pt
+*.pth
+*.npz
+*.npy
+*.bin
+*.safetensors

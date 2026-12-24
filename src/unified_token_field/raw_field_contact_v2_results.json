@@ -1,0 +1,26 @@
+{
+ "note": "raw-pixel field v2 (3 conv layers + position + action token) -> world event; 1200 train scenes x 60 epochs; no k-means tokens / rule symbols / hand rules; toy; not L1/相元; no slow loop",
+ "seeds": {
+  "31": {
+   "full": 0.8500000238418579,
+   "no_image": 0.10000000149011612,
+   "no_action": 0.8500000238418579,
+   "params": 63499
+  },
+  "32": {
+   "full": 0.9624999761581421,
+   "no_image": 0.20000000298023224,
+   "no_action": 0.8708333373069763,
+   "params": 63499
+  },
+  "33": {
+   "full": 0.8916666507720947,
+   "no_image": 0.10000000149011612,
+   "no_action": 0.8916666507720947,
+   "params": 63499
+  }
+ },
+ "mean_full": 0.9013888835906982,
+ "mean_no_image": 0.13333333532015482,
+ "mean_no_action": 0.8708333373069763
+}

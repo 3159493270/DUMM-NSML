@@ -1,0 +1,14 @@
+{
+ "prereg": "atom_l1_native_audio_k256_preregistration.md",
+ "source": "G:\\DSH RUN\\ace-step\\out\\v15-two-volumes\\preview\\vol1-50s-preview.mp4",
+ "frames": 5011,
+ "train_frames": 4008,
+ "holdout_frames": 1003,
+ "k": 256,
+ "train_mse": 0.092737,
+ "holdout_mse": 0.199197,
+ "threshold": 0.13,
+ "passed": false,
+ "scope": "preview audio K=256; frozen k-means; reconstruction only; not learned encoder; no release",
+ "elapsed_s": 8.5
+}

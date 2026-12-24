@@ -1,0 +1,64 @@
+{
+ "chassis": "test_chassis_20m_seed2",
+ "steps": [
+  {
+   "ok": true,
+   "reply": "写 k=81 v=2; local=2; NSML=2",
+   "count": [
+    650,
+    651
+   ],
+   "local": 2,
+   "latest": {
+    "page": 650,
+    "slot": 0,
+    "value_token": 455,
+    "read_token": 455,
+    "value": 2
+   }
+  },
+  {
+   "ok": true,
+   "reply": "读 k=81 → 2",
+   "latest": {
+    "page": 650,
+    "slot": 0,
+    "value_token": 455,
+    "read_token": 455,
+    "value": 2
+   }
+  },
+  {
+   "ok": true,
+   "reply": "写 k=81 v=3; local=3; NSML=3",
+   "count": [
+    651,
+    652
+   ],
+   "local": 3,
+   "latest": {
+    "page": 651,
+    "slot": 0,
+    "value_token": 456,
+    "read_token": 456,
+    "value": 3
+   }
+  },
+  {
+   "ok": true,
+   "reply": "读 k=81 → 3",
+   "latest": {
+    "page": 651,
+    "slot": 0,
+    "value_token": 456,
+    "read_token": 456,
+    "value": 3
+   }
+  }
+ ],
+ "library_file": "nsml_library_seed20263402_bridge.npz",
+ "count": 652,
+ "reload_read_81": 3,
+ "pass": true,
+ "note": "key/value command + persistent library reload; NOT NL/true interaction/factory; no release"
+}

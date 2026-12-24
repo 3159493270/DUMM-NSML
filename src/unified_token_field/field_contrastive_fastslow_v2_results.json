@@ -1,0 +1,26 @@
+{
+ "note": "contrastive v1 diverse obs + fast/slow loop; encoder pretrained; no new training; no labels; candidate symbols not atoms; not L1/paper",
+ "field_tokens": 176,
+ "n_fields": 3,
+ "pairwise_cosine": [
+  0.3871561288833618,
+  0.0927431732416153,
+  0.7056457996368408
+ ],
+ "retrieval_top1_3": 1.0,
+ "fast_norm": 0.3470328152179718,
+ "slow_norm_before_replay": 0.04077937826514244,
+ "slow_norm_after_replay": 0.13414983451366425,
+ "delta_norm": 0.21432441473007202,
+ "slow_top5_singular_values": [
+  0.12007416039705276,
+  0.057886164635419846,
+  0.015085160732269287,
+  2.9610776053345944e-08,
+  2.202998139466672e-08
+ ],
+ "slow_effective_rank": 2.353076219558716,
+ "pruned_slow_entries": 3986,
+ "slow_sparsity_after_prune": 0.97314453125,
+ "state_dict_roundtrip_exact": true
+}

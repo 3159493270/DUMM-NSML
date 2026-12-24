@@ -1,0 +1,49 @@
+{
+ "note": "这些是喂料/案例，不是相元；相元只从其中拆出不可再分的基本单位/规则。",
+ "language_feed_evidence": "language_feed_v0/feed_manifest.json; language_feed_results.json; language_feed_ntp_results.json (byte-level NTP holdout acc .2166 vs unigram .0184; smoke only)",
+ "language": [
+  {
+   "kind": "dictionary",
+   "name": "词典/字典",
+   "use": "字/词/义项/词性/句法的原子抽取",
+   "status": "已接入：CC-CEDICT 125,621 条 / 14,171 唯一字；候选 3000 字待审；不是相元",
+   "evidence": "language_feed_v0/cedict_entries.jsonl.gz; language_feed_v0/language_feed_results.json"
+  },
+  {
+   "kind": "prose",
+   "name": "散文",
+   "use": "语料/世面/案例；不直接当相元",
+   "status": "已接入：《红楼梦》27,793 行；语料/案例；不是相元",
+   "evidence": "language_feed_v0/prose_lines.jsonl.gz; language_feed_v0/language_feed_results.json"
+  },
+  {
+   "kind": "poetry",
+   "name": "诗词",
+   "use": "语料/案例；可抽出格律规则候选",
+   "status": "已接入：《诗经》+《唐诗三百首》7,703 行；音系 66 条候选（needs_review）；不是相元",
+   "evidence": "language_feed_v0/poetry_lines.jsonl; language_feed_v0/language_phonology_atoms.jsonl"
+  }
+ ],
+ "multimodal": [
+  {
+   "modality": "image",
+   "feed": "原始像素/图像块",
+   "not_text_caption": true
+  },
+  {
+   "modality": "graphic",
+   "feed": "向量图形命令/路径/颜色/图层",
+   "not_text_caption": true
+  },
+  {
+   "modality": "audio",
+   "feed": "原始波形/频谱/音频 codec tokens",
+   "not_text_caption": true
+  },
+  {
+   "modality": "video",
+   "feed": "原始帧/帧间运动/音轨",
+   "not_text_caption": true
+  }
+ ]
+}

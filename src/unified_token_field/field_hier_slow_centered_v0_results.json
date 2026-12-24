@@ -1,0 +1,38 @@
+{
+ "note": "raw vs batch-mean-centered hierarchical vectors in OnlineReplayState; no slow training; not L1/paper",
+ "test_event_accuracy": 0.7791666666666667,
+ "n_train": 480,
+ "field_tokens": 177,
+ "raw": {
+  "tag": "raw",
+  "fast_norm": 0.9894940853118896,
+  "slow_norm": 0.8933401703834534,
+  "slow_effective_rank": 4.557999610900879,
+  "slow_stable_rank": 1.0134717226028442,
+  "slow_top5": [
+   0.8873828649520874,
+   0.07508963346481323,
+   0.04291113466024399,
+   0.02661309204995632,
+   0.019075870513916016
+  ],
+  "pruned": 755,
+  "slow_sparsity": 0.184326171875
+ },
+ "centered": {
+  "tag": "centered",
+  "fast_norm": 0.9993311762809753,
+  "slow_norm": 0.9137780070304871,
+  "slow_effective_rank": 4.073196887969971,
+  "slow_stable_rank": 1.0142391920089722,
+  "slow_top5": [
+   0.9073410630226135,
+   0.08538737893104553,
+   0.03649799898266792,
+   0.02671063505113125,
+   0.023197263479232788
+  ],
+  "pruned": 774,
+  "slow_sparsity": 0.18896484375
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "prereg": "l1_field_readwrite_v6_preregistration.md",
+ "seeds": [
+  20263001,
+  20263002,
+  20263003
+ ],
+ "key_pool_atoms": [
+  "math.symbol.0",
+  "math.symbol.1",
+  "math.symbol.2",
+  "math.symbol.3",
+  "math.symbol.4",
+  "math.symbol.5",
+  "math.symbol.6",
+  "math.symbol.7",
+  "math.symbol.8",
+  "math.symbol.9",
+  "math.operator.00",
+  "math.operator.01",
+  "math.operator.02",
+  "math.operator.03",
+  "math.operator.04"
+ ],
+ "key_pool_size": 40,
+ "value_pool_size": 42,
+ "criterion": "N=4 read/write mean>=.80 & each>=.70; N=2/6 read/write mean>=.60; no NaN; reload exact",
+ "scope": "toy L4-like field read/write on L1 tokens; v10 frozen operator(1); NOT L1 learning, NOT unified-field backbone, NOT paper evidence",
+ "runs": [
+  {
+   "seed": 20263001,
+   "params": 370944,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "mean_write_conf": 0.99863,
+   "fast_norm": 0.360892,
+   "slow_norm": 0.043543,
+   "nan": false,
+   "read_n2": 1.0,
+   "write_n2": 1.0,
+   "read_n6": 1.0,
+   "write_n6": 1.0
+  },
+  {
+   "seed": 20263002,
+   "params": 370944,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "mean_write_conf": 0.99824,
+   "fast_norm": 0.383897,
+   "slow_norm": 0.046747,
+   "nan": false,
+   "read_n2": 1.0,
+   "write_n2": 1.0,
+   "read_n6": 0.995,
+   "write_n6": 0.995
+  },
+  {
+   "seed": 20263003,
+   "params": 370944,
+   "read_acc": 1.0,
+   "write_acc": 1.0,
+   "mean_write_conf": 0.99843,
+   "fast_norm": 0.330102,
+   "slow_norm": 0.042719,
+   "nan": false,
+   "read_n2": 1.0,
+   "write_n2": 1.0,
+   "read_n6": 0.99,
+   "write_n6": 0.99
+  }
+ ],
+ "passed": true,
+ "mean_read": 1.0,
+ "mean_write": 1.0,
+ "mean_read_n2": 1.0,
+ "mean_read_n6": 0.995,
+ "mean_write_n2": 1.0,
+ "mean_write_n6": 0.995,
+ "writeback": {
+  "written": 1,
+  "reload_field_exact": true,
+  "field": "l1_field_readwrite_v6_field.json"
+ },
+ "reload_exact": true,
+ "elapsed_s": 16.2,
+ "note": "v6 variable N=2/4/6 training, 1200 steps, toy field read/write; v10 frozen; fast/slow; writeback+state; NOT L1 full, NOT end-to-end training, NOT paper evidence; no release."
+}

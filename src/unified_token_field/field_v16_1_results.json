@@ -1,0 +1,50 @@
+{
+ "prereg": "field_v16_1_preregistration.md",
+ "seeds": [
+  20262301,
+  20262302,
+  20262303
+ ],
+ "train_pairs": 80,
+ "holdout_pairs": 20,
+ "random_baseline": 0.1,
+ "steps": 3000,
+ "batch": 32,
+ "d": 128,
+ "criterion": "holdout acc mean >= .80 and every seed >= .70; no NaN",
+ "v16_preserved": "field_v16_results.json",
+ "runs": [
+  {
+   "seed": 20262301,
+   "nan": false,
+   "params": 560512,
+   "train_acc": 1.0,
+   "holdout_acc": 0.0,
+   "train_loss_first": 7.5697,
+   "train_loss_last": 0.0009
+  },
+  {
+   "seed": 20262302,
+   "nan": false,
+   "params": 560512,
+   "train_acc": 1.0,
+   "holdout_acc": 0.0,
+   "train_loss_first": 7.528,
+   "train_loss_last": 0.0006
+  },
+  {
+   "seed": 20262303,
+   "nan": false,
+   "params": 560512,
+   "train_acc": 1.0,
+   "holdout_acc": 0.0,
+   "train_loss_first": 7.5506,
+   "train_loss_last": 0.0005
+  }
+ ],
+ "passed": false,
+ "mean_holdout": 0.0,
+ "mean_train": 1.0,
+ "elapsed_s": 30.6,
+ "note": "v16.1 same one-digit addition mod 10 task; d=128, 3000 steps; 80 train/20 holdout; toy arithmetic only; not full math/T2-T5/capability; no release."
+}

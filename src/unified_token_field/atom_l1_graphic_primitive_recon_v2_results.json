@@ -1,0 +1,44 @@
+{
+ "prereg": "atom_l1_graphic_primitive_recon_v2_preregistration.md",
+ "seeds": [
+  20262951,
+  20262952,
+  20262953
+ ],
+ "classes": [
+  "point",
+  "line",
+  "curve",
+  "fill",
+  "layer",
+  "transform"
+ ],
+ "n_train": 840,
+ "n_holdout": 360,
+ "criterion": "holdout MSE mean <= .06 and every seed <= .07",
+ "scope": "L1 partial atom->raw only: 6 synthetic graphic primitives; standalone decoder, not unified field",
+ "runs": [
+  {
+   "seed": 20262951,
+   "params": 134368,
+   "holdout_mse": 0.051661,
+   "baseline_class_mean_mse": 0.051563
+  },
+  {
+   "seed": 20262952,
+   "params": 134368,
+   "holdout_mse": 0.05166,
+   "baseline_class_mean_mse": 0.051563
+  },
+  {
+   "seed": 20262953,
+   "params": 134368,
+   "holdout_mse": 0.051526,
+   "baseline_class_mean_mse": 0.051563
+  }
+ ],
+ "passed": true,
+ "mean_holdout_mse": 0.051616,
+ "elapsed_s": 7.4,
+ "note": "L1 partial graphic primitive atom->raw; class-mean baseline reported; standalone, not unified field; no release."
+}

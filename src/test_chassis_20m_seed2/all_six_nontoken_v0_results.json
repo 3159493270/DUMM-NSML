@@ -1,0 +1,1816 @@
+{
+ "note": "all-six same-20M next-observation continuous-embedding target; NO event/language labels; prototype interface only; not 相元",
+ "steps": 300,
+ "train_mse_mean": 0.238107,
+ "steps_per_project": {
+  "image": 50,
+  "music": 50,
+  "math": 50,
+  "language": 50,
+  "video": 50,
+  "programming": 50
+ },
+ "elapsed_s": 16.3,
+ "history": [
+  {
+   "step": 0,
+   "project": "image",
+   "loss": 0.184883,
+   "event_ignored": "no_change"
+  },
+  {
+   "step": 1,
+   "project": "music",
+   "loss": 0.132314,
+   "event_ignored": "octave_up"
+  },
+  {
+   "step": 2,
+   "project": "math",
+   "loss": 1.09076,
+   "event_ignored": "operand_set"
+  },
+  {
+   "step": 3,
+   "project": "language",
+   "loss": 1.137479,
+   "event_ignored": "stroke_added"
+  },
+  {
+   "step": 4,
+   "project": "video",
+   "loss": 0.061421,
+   "event_ignored": "continuity"
+  },
+  {
+   "step": 5,
+   "project": "programming",
+   "loss": 1.051587,
+   "event_ignored": "assigned:a=3"
+  },
+  {
+   "step": 6,
+   "project": "image",
+   "loss": 0.038466,
+   "event_ignored": "occluded"
+  },
+  {
+   "step": 7,
+   "project": "music",
+   "loss": 0.034097,
+   "event_ignored": "octave_down"
+  },
+  {
+   "step": 8,
+   "project": "math",
+   "loss": 0.944959,
+   "event_ignored": "no_change"
+  },
+  {
+   "step": 9,
+   "project": "language",
+   "loss": 0.945571,
+   "event_ignored": "char_appended"
+  },
+  {
+   "step": 10,
+   "project": "video",
+   "loss": 0.03749,
+   "event_ignored": "cut"
+  },
+  {
+   "step": 11,
+   "project": "programming",
+   "loss": 0.939048,
+   "event_ignored": "variable_set"
+  },
+  {
+   "step": 12,
+   "project": "image",
+   "loss": 0.037275,
+   "event_ignored": "moved"
+  },
+  {
+   "step": 13,
+   "project": "music",
+   "loss": 0.039733,
+   "event_ignored": "detuned"
+  },
+  {
+   "step": 14,
+   "project": "math",
+   "loss": 0.904112,
+   "event_ignored": "applied"
+  },
+  {
+   "step": 15,
+   "project": "language",
+   "loss": 0.923798,
+   "event_ignored": "char_appended"
+  },
+  {
+   "step": 16,
+   "project": "video",
+   "loss": 0.049444,
+   "event_ignored": "splice"
+  },
+  {
+   "step": 17,
+   "project": "programming",
+   "loss": 0.877768,
+   "event_ignored": "operator_changed"
+  },
+  {
+   "step": 18,
+   "project": "image",
+   "loss": 0.049878,
+   "event_ignored": "edge_blocked"
+  },
+  {
+   "step": 19,
+   "project": "music",
+   "loss": 0.050266,
+   "event_ignored": "transposed"
+  },
+  {
+   "step": 20,
+   "project": "math",
+   "loss": 0.87814,
+   "event_ignored": "undone"
+  },
+  {
+   "step": 21,
+   "project": "language",
+   "loss": 0.962421,
+   "event_ignored": "char_appended"
+  },
+  {
+   "step": 22,
+   "project": "video",
+   "loss": 0.052569,
+   "event_ignored": "object_moved"
+  },
+  {
+   "step": 23,
+   "project": "programming",
+   "loss": 0.837224,
+   "event_ignored": "not_at_branch"
+  },
+  {
+   "step": 24,
+   "project": "image",
+   "loss": 0.044942,
+   "event_ignored": "recolored"
+  },
+  {
+   "step": 25,
+   "project": "music",
+   "loss": 0.043406,
+   "event_ignored": "beat_on"
+  },
+  {
+   "step": 26,
+   "project": "math",
+   "loss": 0.851013,
+   "event_ignored": "carry_off"
+  },
+  {
+   "step": 27,
+   "project": "language",
+   "loss": 0.948331,
+   "event_ignored": "char_deleted"
+  },
+  {
+   "step": 28,
+   "project": "video",
+   "loss": 0.044944,
+   "event_ignored": "frozen"
+  },
+  {
+   "step": 29,
+   "project": "programming",
+   "loss": 0.809141,
+   "event_ignored": "assigned:c=100"
+  },
+  {
+   "step": 30,
+   "project": "image",
+   "loss": 0.041588,
+   "event_ignored": "revealed"
+  },
+  {
+   "step": 31,
+   "project": "music",
+   "loss": 0.037653,
+   "event_ignored": "beat_off"
+  },
+  {
+   "step": 32,
+   "project": "math",
+   "loss": 0.931835,
+   "event_ignored": "assoc_right"
+  },
+  {
+   "step": 33,
+   "project": "language",
+   "loss": 0.870616,
+   "event_ignored": "chars_swapped"
+  },
+  {
+   "step": 34,
+   "project": "video",
+   "loss": 0.039895,
+   "event_ignored": "occluded"
+  },
+  {
+   "step": 35,
+   "project": "programming",
+   "loss": 0.781717,
+   "event_ignored": "reset"
+  },
+  {
+   "step": 36,
+   "project": "image",
+   "loss": 0.03396,
+   "event_ignored": "occluded"
+  },
+  {
+   "step": 37,
+   "project": "music",
+   "loss": 0.034158,
+   "event_ignored": "octave_up"
+  },
+  {
+   "step": 38,
+   "project": "math",
+   "loss": 0.825254,
+   "event_ignored": "no_change"
+  },
+  {
+   "step": 39,
+   "project": "language",
+   "loss": 0.841738,
+   "event_ignored": "stroke_present"
+  },
+  {
+   "step": 40,
+   "project": "video",
+   "loss": 0.037003,
+   "event_ignored": "still_frozen"
+  },
+  {
+   "step": 41,
+   "project": "programming",
+   "loss": 0.748982,
+   "event_ignored": "assigned:a=5"
+  },
+  {
+   "step": 42,
+   "project": "image",
+   "loss": 0.030718,
+   "event_ignored": "edge_blocked"
+  },
+  {
+   "step": 43,
+   "project": "music",
+   "loss": 0.029707,
+   "event_ignored": "octave_down"
+  },
+  {
+   "step": 44,
+   "project": "math",
+   "loss": 0.800457,
+   "event_ignored": "no_change"
+  },
+  {
+   "step": 45,
+   "project": "language",
+   "loss": 0.912863,
+   "event_ignored": "char_appended"
+  },
+  {
+   "step": 46,
+   "project": "video",
+   "loss": 0.03274,
+   "event_ignored": "cut"
+  },
+  {
+   "step": 47,
+   "project": "programming",
+   "loss": 0.714849,
+   "event_ignored": "unchanged"
+  },
+  {
+   "step": 48,
+   "project": "image",
+   "loss": 0.027866,
+   "event_ignored": "edge_blocked"
+  },
+  {
+   "step": 49,
+   "project": "music",
+   "loss": 0.026343,
+   "event_ignored": "detuned"
+  },
+  {
+   "step": 50,
+   "project": "math",
+   "loss": 0.769559,
+   "event_ignored": "applied"
+  },
+  {
+   "step": 51,
+   "project": "language",
+   "loss": 0.963249,
+   "event_ignored": "char_appended"
+  },
+  {
+   "step": 52,
+   "project": "video",
+   "loss": 0.029773,
+   "event_ignored": "splice"
+  },
+  {
+   "step": 53,
+   "project": "programming",
+   "loss": 0.676683,
+   "event_ignored": "unchanged"
+  },
+  {
+   "step": 54,
+   "project": "image",
+   "loss": 0.025301,
+   "event_ignored": "recolored"
+  },
+  {
+   "step": 55,
+   "project": "music",
+   "loss": 0.025715,
+   "event_ignored": "transposed"
+  },
+  {
+   "step": 56,
+   "project": "math",
+   "loss": 0.73532,
+   "event_ignored": "undone"
+  },
+  {
+   "step": 57,
+   "project": "language",
+   "loss": 0.884505,
+   "event_ignored": "char_appended"
+  },
+  {
+   "step": 58,
+   "project": "video",
+   "loss": 0.02987,
+   "event_ignored": "object_moved"
+  },
+  {
+   "step": 59,
+   "project": "programming",
+   "loss": 0.635412,
+   "event_ignored": "not_at_branch"
+  },
+  {
+   "step": 60,
+   "project": "image",
+   "loss": 0.028372,
+   "event_ignored": "revealed"
+  },
+  {
+   "step": 61,
+   "project": "music",
+   "loss": 0.025474,
+   "event_ignored": "beat_on"
+  },
+  {
+   "step": 62,
+   "project": "math",
+   "loss": 0.701693,
+   "event_ignored": "carry_on"
+  },
+  {
+   "step": 63,
+   "project": "language",
+   "loss": 0.947402,
+   "event_ignored": "char_deleted"
+  },
+  {
+   "step": 64,
+   "project": "video",
+   "loss": 0.02993,
+   "event_ignored": "resumed"
+  },
+  {
+   "step": 65,
+   "project": "programming",
+   "loss": 0.591785,
+   "event_ignored": "assigned:c=100"
+  },
+  {
+   "step": 66,
+   "project": "image",
+   "loss": 0.027471,
+   "event_ignored": "occluded"
+  },
+  {
+   "step": 67,
+   "project": "music",
+   "loss": 0.027862,
+   "event_ignored": "beat_off"
+  },
+  {
+   "step": 68,
+   "project": "math",
+   "loss": 0.908023,
+   "event_ignored": "assoc_left"
+  },
+  {
+   "step": 69,
+   "project": "language",
+   "loss": 0.86986,
+   "event_ignored": "chars_swapped"
+  },
+  {
+   "step": 70,
+   "project": "video",
+   "loss": 0.030694,
+   "event_ignored": "revealed"
+  },
+  {
+   "step": 71,
+   "project": "programming",
+   "loss": 0.547662,
+   "event_ignored": "reset"
+  },
+  {
+   "step": 72,
+   "project": "image",
+   "loss": 0.026787,
+   "event_ignored": "edge_blocked"
+  },
+  {
+   "step": 73,
+   "project": "music",
+   "loss": 0.028247,
+   "event_ignored": "octave_up"
+  },
+  {
+   "step": 74,
+   "project": "math",
+   "loss": 0.649343,
+   "event_ignored": "no_change"
+  },
+  {
+   "step": 75,
+   "project": "language",
+   "loss": 0.799143,
+   "event_ignored": "stroke_present"
+  },
+  {
+   "step": 76,
+   "project": "video",
+   "loss": 0.029928,
+   "event_ignored": "continuity"
+  },
+  {
+   "step": 77,
+   "project": "programming",
+   "loss": 0.501509,
+   "event_ignored": "assigned:a=5"
+  },
+  {
+   "step": 78,
+   "project": "image",
+   "loss": 0.025618,
+   "event_ignored": "edge_blocked"
+  },
+  {
+   "step": 79,
+   "project": "music",
+   "loss": 0.025191,
+   "event_ignored": "octave_down"
+  },
+  {
+   "step": 80,
+   "project": "math",
+   "loss": 0.618173,
+   "event_ignored": "no_change"
+  },
+  {
+   "step": 81,
+   "project": "language",
+   "loss": 0.763022,
+   "event_ignored": "char_appended"
+  },
+  {
+   "step": 82,
+   "project": "video",
+   "loss": 0.027365,
+   "event_ignored": "cut"
+  },
+  {
+   "step": 83,
+   "project": "programming",
+   "loss": 0.456608,
+   "event_ignored": "unchanged"
+  },
+  {
+   "step": 84,
+   "project": "image",
+   "loss": 0.022871,
+   "event_ignored": "recolored"
+  },
+  {
+   "step": 85,
+   "project": "music",
+   "loss": 0.022827,
+   "event_ignored": "detuned"
+  },
+  {
+   "step": 86,
+   "project": "math",
+   "loss": 0.584541,
+   "event_ignored": "applied"
+  },
+  {
+   "step": 87,
+   "project": "language",
+   "loss": 0.720564,
+   "event_ignored": "char_appended"
+  },
+  {
+   "step": 88,
+   "project": "video",
+   "loss": 0.02506,
+   "event_ignored": "splice"
+  },
+  {
+   "step": 89,
+   "project": "programming",
+   "loss": 0.415153,
+   "event_ignored": "unchanged"
+  },
+  {
+   "step": 90,
+   "project": "image",
+   "loss": 0.02234,
+   "event_ignored": "revealed"
+  },
+  {
+   "step": 91,
+   "project": "music",
+   "loss": 0.021038,
+   "event_ignored": "transposed"
+  },
+  {
+   "step": 92,
+   "project": "math",
+   "loss": 0.545856,
+   "event_ignored": "undone"
+  },
+  {
+   "step": 93,
+   "project": "language",
+   "loss": 0.673755,
+   "event_ignored": "char_appended"
+  },
+  {
+   "step": 94,
+   "project": "video",
+   "loss": 0.022972,
+   "event_ignored": "object_moved"
+  },
+  {
+   "step": 95,
+   "project": "programming",
+   "loss": 0.374264,
+   "event_ignored": "not_at_branch"
+  },
+  {
+   "step": 96,
+   "project": "image",
+   "loss": 0.019272,
+   "event_ignored": "occluded"
+  },
+  {
+   "step": 97,
+   "project": "music",
+   "loss": 0.017907,
+   "event_ignored": "beat_on"
+  },
+  {
+   "step": 98,
+   "project": "math",
+   "loss": 0.50682,
+   "event_ignored": "carry_off"
+  },
+  {
+   "step": 99,
+   "project": "language",
+   "loss": 0.861677,
+   "event_ignored": "char_deleted"
+  },
+  {
+   "step": 100,
+   "project": "video",
+   "loss": 0.020623,
+   "event_ignored": "frozen"
+  },
+  {
+   "step": 101,
+   "project": "programming",
+   "loss": 0.336027,
+   "event_ignored": "assigned:c=100"
+  },
+  {
+   "step": 102,
+   "project": "image",
+   "loss": 0.017934,
+   "event_ignored": "edge_blocked"
+  },
+  {
+   "step": 103,
+   "project": "music",
+   "loss": 0.018596,
+   "event_ignored": "beat_off"
+  },
+  {
+   "step": 104,
+   "project": "math",
+   "loss": 0.86545,
+   "event_ignored": "assoc_right"
+  },
+  {
+   "step": 105,
+   "project": "language",
+   "loss": 0.622586,
+   "event_ignored": "chars_swapped"
+  },
+  {
+   "step": 106,
+   "project": "video",
+   "loss": 0.020099,
+   "event_ignored": "occluded"
+  },
+  {
+   "step": 107,
+   "project": "programming",
+   "loss": 0.301264,
+   "event_ignored": "reset"
+  },
+  {
+   "step": 108,
+   "project": "image",
+   "loss": 0.01678,
+   "event_ignored": "edge_blocked"
+  },
+  {
+   "step": 109,
+   "project": "music",
+   "loss": 0.017078,
+   "event_ignored": "octave_up"
+  },
+  {
+   "step": 110,
+   "project": "math",
+   "loss": 0.473367,
+   "event_ignored": "no_change"
+  },
+  {
+   "step": 111,
+   "project": "language",
+   "loss": 0.583079,
+   "event_ignored": "stroke_present"
+  },
+  {
+   "step": 112,
+   "project": "video",
+   "loss": 0.018269,
+   "event_ignored": "still_frozen"
+  },
+  {
+   "step": 113,
+   "project": "programming",
+   "loss": 0.268973,
+   "event_ignored": "assigned:a=5"
+  },
+  {
+   "step": 114,
+   "project": "image",
+   "loss": 0.014235,
+   "event_ignored": "recolored"
+  },
+  {
+   "step": 115,
+   "project": "music",
+   "loss": 0.014726,
+   "event_ignored": "octave_down"
+  },
+  {
+   "step": 116,
+   "project": "math",
+   "loss": 0.444332,
+   "event_ignored": "no_change"
+  },
+  {
+   "step": 117,
+   "project": "language",
+   "loss": 0.53325,
+   "event_ignored": "char_appended"
+  },
+  {
+   "step": 118,
+   "project": "video",
+   "loss": 0.01681,
+   "event_ignored": "cut"
+  },
+  {
+   "step": 119,
+   "project": "programming",
+   "loss": 0.239457,
+   "event_ignored": "unchanged"
+  },
+  {
+   "step": 120,
+   "project": "image",
+   "loss": 0.014054,
+   "event_ignored": "revealed"
+  },
+  {
+   "step": 121,
+   "project": "music",
+   "loss": 0.01368,
+   "event_ignored": "detuned"
+  },
+  {
+   "step": 122,
+   "project": "math",
+   "loss": 0.411481,
+   "event_ignored": "applied"
+  },
+  {
+   "step": 123,
+   "project": "language",
+   "loss": 0.481708,
+   "event_ignored": "char_appended"
+  },
+  {
+   "step": 124,
+   "project": "video",
+   "loss": 0.015365,
+   "event_ignored": "splice"
+  },
+  {
+   "step": 125,
+   "project": "programming",
+   "loss": 0.213405,
+   "event_ignored": "unchanged"
+  },
+  {
+   "step": 126,
+   "project": "image",
+   "loss": 0.012552,
+   "event_ignored": "occluded"
+  },
+  {
+   "step": 127,
+   "project": "music",
+   "loss": 0.01278,
+   "event_ignored": "transposed"
+  },
+  {
+   "step": 128,
+   "project": "math",
+   "loss": 0.375564,
+   "event_ignored": "undone"
+  },
+  {
+   "step": 129,
+   "project": "language",
+   "loss": 0.431922,
+   "event_ignored": "char_appended"
+  },
+  {
+   "step": 130,
+   "project": "video",
+   "loss": 0.014344,
+   "event_ignored": "object_moved"
+  },
+  {
+   "step": 131,
+   "project": "programming",
+   "loss": 0.188856,
+   "event_ignored": "not_at_branch"
+  },
+  {
+   "step": 132,
+   "project": "image",
+   "loss": 0.01095,
+   "event_ignored": "edge_blocked"
+  },
+  {
+   "step": 133,
+   "project": "music",
+   "loss": 0.010539,
+   "event_ignored": "beat_on"
+  },
+  {
+   "step": 134,
+   "project": "math",
+   "loss": 0.341707,
+   "event_ignored": "carry_on"
+  },
+  {
+   "step": 135,
+   "project": "language",
+   "loss": 0.850157,
+   "event_ignored": "char_deleted"
+  },
+  {
+   "step": 136,
+   "project": "video",
+   "loss": 0.01268,
+   "event_ignored": "resumed"
+  },
+  {
+   "step": 137,
+   "project": "programming",
+   "loss": 0.1662,
+   "event_ignored": "assigned:c=100"
+  },
+  {
+   "step": 138,
+   "project": "image",
+   "loss": 0.011731,
+   "event_ignored": "edge_blocked"
+  },
+  {
+   "step": 139,
+   "project": "music",
+   "loss": 0.012561,
+   "event_ignored": "beat_off"
+  },
+  {
+   "step": 140,
+   "project": "math",
+   "loss": 0.871089,
+   "event_ignored": "assoc_left"
+  },
+  {
+   "step": 141,
+   "project": "language",
+   "loss": 0.741686,
+   "event_ignored": "chars_swapped"
+  },
+  {
+   "step": 142,
+   "project": "video",
+   "loss": 0.013158,
+   "event_ignored": "revealed"
+  },
+  {
+   "step": 143,
+   "project": "programming",
+   "loss": 0.146102,
+   "event_ignored": "reset"
+  },
+  {
+   "step": 144,
+   "project": "image",
+   "loss": 0.010339,
+   "event_ignored": "recolored"
+  },
+  {
+   "step": 145,
+   "project": "music",
+   "loss": 0.011543,
+   "event_ignored": "octave_up"
+  },
+  {
+   "step": 146,
+   "project": "math",
+   "loss": 0.315079,
+   "event_ignored": "no_change"
+  },
+  {
+   "step": 147,
+   "project": "language",
+   "loss": 0.409105,
+   "event_ignored": "stroke_present"
+  },
+  {
+   "step": 148,
+   "project": "video",
+   "loss": 0.011443,
+   "event_ignored": "continuity"
+  },
+  {
+   "step": 149,
+   "project": "programming",
+   "loss": 0.128157,
+   "event_ignored": "assigned:a=5"
+  },
+  {
+   "step": 150,
+   "project": "image",
+   "loss": 0.009401,
+   "event_ignored": "revealed"
+  },
+  {
+   "step": 151,
+   "project": "music",
+   "loss": 0.009685,
+   "event_ignored": "octave_down"
+  },
+  {
+   "step": 152,
+   "project": "math",
+   "loss": 0.29363,
+   "event_ignored": "no_change"
+  },
+  {
+   "step": 153,
+   "project": "language",
+   "loss": 0.378591,
+   "event_ignored": "char_appended"
+  },
+  {
+   "step": 154,
+   "project": "video",
+   "loss": 0.010721,
+   "event_ignored": "cut"
+  },
+  {
+   "step": 155,
+   "project": "programming",
+   "loss": 0.111606,
+   "event_ignored": "unchanged"
+  },
+  {
+   "step": 156,
+   "project": "image",
+   "loss": 0.008718,
+   "event_ignored": "occluded"
+  },
+  {
+   "step": 157,
+   "project": "music",
+   "loss": 0.009176,
+   "event_ignored": "detuned"
+  },
+  {
+   "step": 158,
+   "project": "math",
+   "loss": 0.268219,
+   "event_ignored": "applied"
+  },
+  {
+   "step": 159,
+   "project": "language",
+   "loss": 0.341213,
+   "event_ignored": "char_appended"
+  },
+  {
+   "step": 160,
+   "project": "video",
+   "loss": 0.010328,
+   "event_ignored": "splice"
+  },
+  {
+   "step": 161,
+   "project": "programming",
+   "loss": 0.096965,
+   "event_ignored": "unchanged"
+  },
+  {
+   "step": 162,
+   "project": "image",
+   "loss": 0.007955,
+   "event_ignored": "edge_blocked"
+  },
+  {
+   "step": 163,
+   "project": "music",
+   "loss": 0.009743,
+   "event_ignored": "transposed"
+  },
+  {
+   "step": 164,
+   "project": "math",
+   "loss": 0.241781,
+   "event_ignored": "undone"
+  },
+  {
+   "step": 165,
+   "project": "language",
+   "loss": 0.302695,
+   "event_ignored": "char_appended"
+  },
+  {
+   "step": 166,
+   "project": "video",
+   "loss": 0.00982,
+   "event_ignored": "object_moved"
+  },
+  {
+   "step": 167,
+   "project": "programming",
+   "loss": 0.083491,
+   "event_ignored": "not_at_branch"
+  },
+  {
+   "step": 168,
+   "project": "image",
+   "loss": 0.007629,
+   "event_ignored": "edge_blocked"
+  },
+  {
+   "step": 169,
+   "project": "music",
+   "loss": 0.007829,
+   "event_ignored": "beat_on"
+  },
+  {
+   "step": 170,
+   "project": "math",
+   "loss": 0.215712,
+   "event_ignored": "carry_off"
+  },
+  {
+   "step": 171,
+   "project": "language",
+   "loss": 1.186161,
+   "event_ignored": "char_deleted"
+  },
+  {
+   "step": 172,
+   "project": "video",
+   "loss": 0.009043,
+   "event_ignored": "frozen"
+  },
+  {
+   "step": 173,
+   "project": "programming",
+   "loss": 0.072103,
+   "event_ignored": "assigned:c=100"
+  },
+  {
+   "step": 174,
+   "project": "image",
+   "loss": 0.008925,
+   "event_ignored": "recolored"
+  },
+  {
+   "step": 175,
+   "project": "music",
+   "loss": 0.011067,
+   "event_ignored": "beat_off"
+  },
+  {
+   "step": 176,
+   "project": "math",
+   "loss": 0.912177,
+   "event_ignored": "assoc_right"
+  },
+  {
+   "step": 177,
+   "project": "language",
+   "loss": 0.713299,
+   "event_ignored": "chars_swapped"
+  },
+  {
+   "step": 178,
+   "project": "video",
+   "loss": 0.010383,
+   "event_ignored": "occluded"
+  },
+  {
+   "step": 179,
+   "project": "programming",
+   "loss": 0.0626,
+   "event_ignored": "reset"
+  },
+  {
+   "step": 180,
+   "project": "image",
+   "loss": 0.009211,
+   "event_ignored": "revealed"
+  },
+  {
+   "step": 181,
+   "project": "music",
+   "loss": 0.010059,
+   "event_ignored": "octave_up"
+  },
+  {
+   "step": 182,
+   "project": "math",
+   "loss": 0.209626,
+   "event_ignored": "no_change"
+  },
+  {
+   "step": 183,
+   "project": "language",
+   "loss": 0.317727,
+   "event_ignored": "stroke_present"
+  },
+  {
+   "step": 184,
+   "project": "video",
+   "loss": 0.009055,
+   "event_ignored": "still_frozen"
+  },
+  {
+   "step": 185,
+   "project": "programming",
+   "loss": 0.054148,
+   "event_ignored": "assigned:a=5"
+  },
+  {
+   "step": 186,
+   "project": "image",
+   "loss": 0.007503,
+   "event_ignored": "occluded"
+  },
+  {
+   "step": 187,
+   "project": "music",
+   "loss": 0.008864,
+   "event_ignored": "octave_down"
+  },
+  {
+   "step": 188,
+   "project": "math",
+   "loss": 0.196277,
+   "event_ignored": "no_change"
+  },
+  {
+   "step": 189,
+   "project": "language",
+   "loss": 0.297346,
+   "event_ignored": "char_appended"
+  },
+  {
+   "step": 190,
+   "project": "video",
+   "loss": 0.008945,
+   "event_ignored": "cut"
+  },
+  {
+   "step": 191,
+   "project": "programming",
+   "loss": 0.04632,
+   "event_ignored": "unchanged"
+  },
+  {
+   "step": 192,
+   "project": "image",
+   "loss": 0.007407,
+   "event_ignored": "edge_blocked"
+  },
+  {
+   "step": 193,
+   "project": "music",
+   "loss": 0.008562,
+   "event_ignored": "detune_blocked"
+  },
+  {
+   "step": 194,
+   "project": "math",
+   "loss": 0.178535,
+   "event_ignored": "applied"
+  },
+  {
+   "step": 195,
+   "project": "language",
+   "loss": 0.2705,
+   "event_ignored": "char_appended"
+  },
+  {
+   "step": 196,
+   "project": "video",
+   "loss": 0.008661,
+   "event_ignored": "splice"
+  },
+  {
+   "step": 197,
+   "project": "programming",
+   "loss": 0.03956,
+   "event_ignored": "unchanged"
+  },
+  {
+   "step": 198,
+   "project": "image",
+   "loss": 0.007088,
+   "event_ignored": "edge_blocked"
+  },
+  {
+   "step": 199,
+   "project": "music",
+   "loss": 0.007227,
+   "event_ignored": "transposed"
+  },
+  {
+   "step": 200,
+   "project": "math",
+   "loss": 0.158936,
+   "event_ignored": "undone"
+  },
+  {
+   "step": 201,
+   "project": "language",
+   "loss": 0.240663,
+   "event_ignored": "char_appended"
+  },
+  {
+   "step": 202,
+   "project": "video",
+   "loss": 0.008293,
+   "event_ignored": "object_moved"
+  },
+  {
+   "step": 203,
+   "project": "programming",
+   "loss": 0.033614,
+   "event_ignored": "not_at_branch"
+  },
+  {
+   "step": 204,
+   "project": "image",
+   "loss": 0.006453,
+   "event_ignored": "recolored"
+  },
+  {
+   "step": 205,
+   "project": "music",
+   "loss": 0.006241,
+   "event_ignored": "beat_on"
+  },
+  {
+   "step": 206,
+   "project": "math",
+   "loss": 0.140309,
+   "event_ignored": "carry_on"
+  },
+  {
+   "step": 207,
+   "project": "language",
+   "loss": 0.904522,
+   "event_ignored": "char_deleted"
+  },
+  {
+   "step": 208,
+   "project": "video",
+   "loss": 0.007913,
+   "event_ignored": "resumed"
+  },
+  {
+   "step": 209,
+   "project": "programming",
+   "loss": 0.028598,
+   "event_ignored": "assigned:c=100"
+  },
+  {
+   "step": 210,
+   "project": "image",
+   "loss": 0.007789,
+   "event_ignored": "revealed"
+  },
+  {
+   "step": 211,
+   "project": "music",
+   "loss": 0.008076,
+   "event_ignored": "beat_off"
+  },
+  {
+   "step": 212,
+   "project": "math",
+   "loss": 0.97036,
+   "event_ignored": "assoc_left"
+  },
+  {
+   "step": 213,
+   "project": "language",
+   "loss": 0.22137,
+   "event_ignored": "chars_swapped"
+  },
+  {
+   "step": 214,
+   "project": "video",
+   "loss": 0.008992,
+   "event_ignored": "revealed"
+  },
+  {
+   "step": 215,
+   "project": "programming",
+   "loss": 0.024697,
+   "event_ignored": "reset"
+  },
+  {
+   "step": 216,
+   "project": "image",
+   "loss": 0.007281,
+   "event_ignored": "occluded"
+  },
+  {
+   "step": 217,
+   "project": "music",
+   "loss": 0.007956,
+   "event_ignored": "octave_up"
+  },
+  {
+   "step": 218,
+   "project": "math",
+   "loss": 0.144074,
+   "event_ignored": "no_change"
+  },
+  {
+   "step": 219,
+   "project": "language",
+   "loss": 0.203192,
+   "event_ignored": "stroke_present"
+  },
+  {
+   "step": 220,
+   "project": "video",
+   "loss": 0.008139,
+   "event_ignored": "continuity"
+  },
+  {
+   "step": 221,
+   "project": "programming",
+   "loss": 0.02113,
+   "event_ignored": "assigned:a=5"
+  },
+  {
+   "step": 222,
+   "project": "image",
+   "loss": 0.006687,
+   "event_ignored": "edge_blocked"
+  },
+  {
+   "step": 223,
+   "project": "music",
+   "loss": 0.006908,
+   "event_ignored": "octave_down"
+  },
+  {
+   "step": 224,
+   "project": "math",
+   "loss": 0.136229,
+   "event_ignored": "no_change"
+  },
+  {
+   "step": 225,
+   "project": "language",
+   "loss": 0.179694,
+   "event_ignored": "char_appended"
+  },
+  {
+   "step": 226,
+   "project": "video",
+   "loss": 0.00796,
+   "event_ignored": "cut"
+  },
+  {
+   "step": 227,
+   "project": "programming",
+   "loss": 0.017939,
+   "event_ignored": "unchanged"
+  },
+  {
+   "step": 228,
+   "project": "image",
+   "loss": 0.006585,
+   "event_ignored": "edge_blocked"
+  },
+  {
+   "step": 229,
+   "project": "music",
+   "loss": 0.006525,
+   "event_ignored": "detune_blocked"
+  },
+  {
+   "step": 230,
+   "project": "math",
+   "loss": 0.124028,
+   "event_ignored": "applied"
+  },
+  {
+   "step": 231,
+   "project": "language",
+   "loss": 0.155292,
+   "event_ignored": "char_appended"
+  },
+  {
+   "step": 232,
+   "project": "video",
+   "loss": 0.007726,
+   "event_ignored": "splice"
+  },
+  {
+   "step": 233,
+   "project": "programming",
+   "loss": 0.015075,
+   "event_ignored": "unchanged"
+  },
+  {
+   "step": 234,
+   "project": "image",
+   "loss": 0.006388,
+   "event_ignored": "recolored"
+  },
+  {
+   "step": 235,
+   "project": "music",
+   "loss": 0.006404,
+   "event_ignored": "transposed"
+  },
+  {
+   "step": 236,
+   "project": "math",
+   "loss": 0.110249,
+   "event_ignored": "undone"
+  },
+  {
+   "step": 237,
+   "project": "language",
+   "loss": 0.131931,
+   "event_ignored": "char_appended"
+  },
+  {
+   "step": 238,
+   "project": "video",
+   "loss": 0.007672,
+   "event_ignored": "object_moved"
+  },
+  {
+   "step": 239,
+   "project": "programming",
+   "loss": 0.012638,
+   "event_ignored": "not_at_branch"
+  },
+  {
+   "step": 240,
+   "project": "image",
+   "loss": 0.006357,
+   "event_ignored": "revealed"
+  },
+  {
+   "step": 241,
+   "project": "music",
+   "loss": 0.005791,
+   "event_ignored": "beat_on"
+  },
+  {
+   "step": 242,
+   "project": "math",
+   "loss": 0.096679,
+   "event_ignored": "carry_off"
+  },
+  {
+   "step": 243,
+   "project": "language",
+   "loss": 1.013725,
+   "event_ignored": "char_deleted"
+  },
+  {
+   "step": 244,
+   "project": "video",
+   "loss": 0.007568,
+   "event_ignored": "frozen"
+  },
+  {
+   "step": 245,
+   "project": "programming",
+   "loss": 0.010747,
+   "event_ignored": "assigned:c=100"
+  },
+  {
+   "step": 246,
+   "project": "image",
+   "loss": 0.00633,
+   "event_ignored": "occluded"
+  },
+  {
+   "step": 247,
+   "project": "music",
+   "loss": 0.007072,
+   "event_ignored": "beat_off"
+  },
+  {
+   "step": 248,
+   "project": "math",
+   "loss": 1.027442,
+   "event_ignored": "assoc_right"
+  },
+  {
+   "step": 249,
+   "project": "language",
+   "loss": 0.80576,
+   "event_ignored": "chars_swapped"
+  },
+  {
+   "step": 250,
+   "project": "video",
+   "loss": 0.008126,
+   "event_ignored": "occluded"
+  },
+  {
+   "step": 251,
+   "project": "programming",
+   "loss": 0.009463,
+   "event_ignored": "reset"
+  },
+  {
+   "step": 252,
+   "project": "image",
+   "loss": 0.006941,
+   "event_ignored": "edge_blocked"
+  },
+  {
+   "step": 253,
+   "project": "music",
+   "loss": 0.008091,
+   "event_ignored": "octave_up"
+  },
+  {
+   "step": 254,
+   "project": "math",
+   "loss": 0.102168,
+   "event_ignored": "no_change"
+  },
+  {
+   "step": 255,
+   "project": "language",
+   "loss": 0.173507,
+   "event_ignored": "stroke_present"
+  },
+  {
+   "step": 256,
+   "project": "video",
+   "loss": 0.007695,
+   "event_ignored": "still_frozen"
+  },
+  {
+   "step": 257,
+   "project": "programming",
+   "loss": 0.00801,
+   "event_ignored": "assigned:a=5"
+  },
+  {
+   "step": 258,
+   "project": "image",
+   "loss": 0.006166,
+   "event_ignored": "edge_blocked"
+  },
+  {
+   "step": 259,
+   "project": "music",
+   "loss": 0.006618,
+   "event_ignored": "octave_down"
+  },
+  {
+   "step": 260,
+   "project": "math",
+   "loss": 0.097853,
+   "event_ignored": "no_change"
+  },
+  {
+   "step": 261,
+   "project": "language",
+   "loss": 0.164871,
+   "event_ignored": "char_appended"
+  },
+  {
+   "step": 262,
+   "project": "video",
+   "loss": 0.007554,
+   "event_ignored": "cut"
+  },
+  {
+   "step": 263,
+   "project": "programming",
+   "loss": 0.006919,
+   "event_ignored": "unchanged"
+  },
+  {
+   "step": 264,
+   "project": "image",
+   "loss": 0.006331,
+   "event_ignored": "recolored"
+  },
+  {
+   "step": 265,
+   "project": "music",
+   "loss": 0.006439,
+   "event_ignored": "detune_blocked"
+  },
+  {
+   "step": 266,
+   "project": "math",
+   "loss": 0.089387,
+   "event_ignored": "applied"
+  },
+  {
+   "step": 267,
+   "project": "language",
+   "loss": 0.148172,
+   "event_ignored": "char_appended"
+  },
+  {
+   "step": 268,
+   "project": "video",
+   "loss": 0.007556,
+   "event_ignored": "splice"
+  },
+  {
+   "step": 269,
+   "project": "programming",
+   "loss": 0.005894,
+   "event_ignored": "unchanged"
+  },
+  {
+   "step": 270,
+   "project": "image",
+   "loss": 0.006924,
+   "event_ignored": "revealed"
+  },
+  {
+   "step": 271,
+   "project": "music",
+   "loss": 0.006709,
+   "event_ignored": "transposed"
+  },
+  {
+   "step": 272,
+   "project": "math",
+   "loss": 0.078664,
+   "event_ignored": "undone"
+  },
+  {
+   "step": 273,
+   "project": "language",
+   "loss": 0.129272,
+   "event_ignored": "char_appended"
+  },
+  {
+   "step": 274,
+   "project": "video",
+   "loss": 0.007341,
+   "event_ignored": "object_moved"
+  },
+  {
+   "step": 275,
+   "project": "programming",
+   "loss": 0.004935,
+   "event_ignored": "not_at_branch"
+  },
+  {
+   "step": 276,
+   "project": "image",
+   "loss": 0.005866,
+   "event_ignored": "occluded"
+  },
+  {
+   "step": 277,
+   "project": "music",
+   "loss": 0.005871,
+   "event_ignored": "beat_on"
+  },
+  {
+   "step": 278,
+   "project": "math",
+   "loss": 0.068549,
+   "event_ignored": "carry_on"
+  },
+  {
+   "step": 279,
+   "project": "language",
+   "loss": 1.420251,
+   "event_ignored": "char_deleted"
+  },
+  {
+   "step": 280,
+   "project": "video",
+   "loss": 0.007122,
+   "event_ignored": "resumed"
+  },
+  {
+   "step": 281,
+   "project": "programming",
+   "loss": 0.00428,
+   "event_ignored": "assigned:c=100"
+  },
+  {
+   "step": 282,
+   "project": "image",
+   "loss": 0.006365,
+   "event_ignored": "edge_blocked"
+  },
+  {
+   "step": 283,
+   "project": "music",
+   "loss": 0.00861,
+   "event_ignored": "beat_off"
+  },
+  {
+   "step": 284,
+   "project": "math",
+   "loss": 1.069618,
+   "event_ignored": "assoc_left"
+  },
+  {
+   "step": 285,
+   "project": "language",
+   "loss": 0.745124,
+   "event_ignored": "chars_swapped"
+  },
+  {
+   "step": 286,
+   "project": "video",
+   "loss": 0.008429,
+   "event_ignored": "revealed"
+  },
+  {
+   "step": 287,
+   "project": "programming",
+   "loss": 0.004176,
+   "event_ignored": "reset"
+  },
+  {
+   "step": 288,
+   "project": "image",
+   "loss": 0.006988,
+   "event_ignored": "edge_blocked"
+  },
+  {
+   "step": 289,
+   "project": "music",
+   "loss": 0.008076,
+   "event_ignored": "octave_up"
+  },
+  {
+   "step": 290,
+   "project": "math",
+   "loss": 0.080747,
+   "event_ignored": "no_change"
+  },
+  {
+   "step": 291,
+   "project": "language",
+   "loss": 0.155597,
+   "event_ignored": "stroke_present"
+  },
+  {
+   "step": 292,
+   "project": "video",
+   "loss": 0.007915,
+   "event_ignored": "continuity"
+  },
+  {
+   "step": 293,
+   "project": "programming",
+   "loss": 0.003643,
+   "event_ignored": "assigned:a=5"
+  },
+  {
+   "step": 294,
+   "project": "image",
+   "loss": 0.006435,
+   "event_ignored": "recolored"
+  },
+  {
+   "step": 295,
+   "project": "music",
+   "loss": 0.00715,
+   "event_ignored": "octave_down"
+  },
+  {
+   "step": 296,
+   "project": "math",
+   "loss": 0.077988,
+   "event_ignored": "no_change"
+  },
+  {
+   "step": 297,
+   "project": "language",
+   "loss": 0.150733,
+   "event_ignored": "char_appended"
+  },
+  {
+   "step": 298,
+   "project": "video",
+   "loss": 0.007596,
+   "event_ignored": "cut"
+  },
+  {
+   "step": 299,
+   "project": "programming",
+   "loss": 0.003253,
+   "event_ignored": "unchanged"
+  }
+ ]
+}

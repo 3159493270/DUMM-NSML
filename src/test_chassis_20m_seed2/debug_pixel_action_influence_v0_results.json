@@ -1,0 +1,11 @@
+{
+ "note": "diagnostic only: action influence in raw-pixel v0",
+ "action_vs_0_mse": {
+  "1": 7e-05,
+  "2": 6e-05,
+  "3": 8e-05,
+  "4": 7e-05
+ },
+ "baseline_frame_mse": 0.03182,
+ "action_embedding_norm": 35.6979
+}

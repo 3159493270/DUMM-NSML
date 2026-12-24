@@ -1,0 +1,376 @@
+{
+ "digit": {
+  "0": {
+   "id": "math.symbol.0",
+   "index": 0,
+   "field_token": 1536
+  },
+  "1": {
+   "id": "math.symbol.1",
+   "index": 1,
+   "field_token": 1537
+  },
+  "2": {
+   "id": "math.symbol.2",
+   "index": 2,
+   "field_token": 1538
+  },
+  "3": {
+   "id": "math.symbol.3",
+   "index": 3,
+   "field_token": 1539
+  },
+  "4": {
+   "id": "math.symbol.4",
+   "index": 4,
+   "field_token": 1540
+  },
+  "5": {
+   "id": "math.symbol.5",
+   "index": 5,
+   "field_token": 1541
+  },
+  "6": {
+   "id": "math.symbol.6",
+   "index": 6,
+   "field_token": 1542
+  },
+  "7": {
+   "id": "math.symbol.7",
+   "index": 7,
+   "field_token": 1543
+  },
+  "8": {
+   "id": "math.symbol.8",
+   "index": 8,
+   "field_token": 1544
+  },
+  "9": {
+   "id": "math.symbol.9",
+   "index": 9,
+   "field_token": 1545
+  }
+ },
+ "operator": {
+  "+": {
+   "id": "math.operator.00",
+   "index": 10,
+   "field_token": 1546
+  },
+  "-": {
+   "id": "math.operator.01",
+   "index": 11,
+   "field_token": 1547
+  },
+  "*": {
+   "id": "math.operator.02",
+   "index": 12,
+   "field_token": 1548
+  },
+  "/": {
+   "id": "math.operator.03",
+   "index": 13,
+   "field_token": 1549
+  },
+  "=": {
+   "id": "math.operator.04",
+   "index": 14,
+   "field_token": 1550
+  }
+ },
+ "grapheme": {
+  "的": {
+   "id": "lang.grapheme.7684",
+   "index": 119,
+   "field_token": 1655
+  },
+  "了": {
+   "id": "lang.grapheme.4e86",
+   "index": 120,
+   "field_token": 1656
+  },
+  "你": {
+   "id": "lang.grapheme.4f60",
+   "index": 121,
+   "field_token": 1657
+  },
+  "我": {
+   "id": "lang.grapheme.6211",
+   "index": 122,
+   "field_token": 1658
+  },
+  "在": {
+   "id": "lang.grapheme.5728",
+   "index": 123,
+   "field_token": 1659
+  },
+  "是": {
+   "id": "lang.grapheme.662f",
+   "index": 124,
+   "field_token": 1660
+  },
+  "不": {
+   "id": "lang.grapheme.4e0d",
+   "index": 125,
+   "field_token": 1661
+  },
+  "人": {
+   "id": "lang.grapheme.4eba",
+   "index": 126,
+   "field_token": 1662
+  },
+  "天": {
+   "id": "lang.grapheme.5929",
+   "index": 127,
+   "field_token": 1663
+  },
+  "地": {
+   "id": "lang.grapheme.5730",
+   "index": 128,
+   "field_token": 1664
+  },
+  "日": {
+   "id": "lang.grapheme.65e5",
+   "index": 129,
+   "field_token": 1665
+  },
+  "月": {
+   "id": "lang.grapheme.6708",
+   "index": 130,
+   "field_token": 1666
+  },
+  "山": {
+   "id": "lang.grapheme.5c71",
+   "index": 131,
+   "field_token": 1667
+  },
+  "水": {
+   "id": "lang.grapheme.6c34",
+   "index": 132,
+   "field_token": 1668
+  },
+  "风": {
+   "id": "lang.grapheme.98ce",
+   "index": 133,
+   "field_token": 1669
+  },
+  "花": {
+   "id": "lang.grapheme.82b1",
+   "index": 134,
+   "field_token": 1670
+  },
+  "雪": {
+   "id": "lang.grapheme.96ea",
+   "index": 135,
+   "field_token": 1671
+  },
+  "诗": {
+   "id": "lang.grapheme.8bd7",
+   "index": 136,
+   "field_token": 1672
+  },
+  "词": {
+   "id": "lang.grapheme.8bcd",
+   "index": 137,
+   "field_token": 1673
+  },
+  "文": {
+   "id": "lang.grapheme.6587",
+   "index": 138,
+   "field_token": 1674
+  }
+ },
+ "initial": {
+  "b": {
+   "id": "lang.phoneme.initial.b",
+   "index": 176,
+   "field_token": 1712
+  },
+  "c": {
+   "id": "lang.phoneme.initial.c",
+   "index": 191,
+   "field_token": 1727
+  },
+  "d": {
+   "id": "lang.phoneme.initial.d",
+   "index": 174,
+   "field_token": 1710
+  },
+  "f": {
+   "id": "lang.phoneme.initial.f",
+   "index": 184,
+   "field_token": 1720
+  },
+  "h": {
+   "id": "lang.phoneme.initial.h",
+   "index": 177,
+   "field_token": 1713
+  },
+  "l": {
+   "id": "lang.phoneme.initial.l",
+   "index": 173,
+   "field_token": 1709
+  },
+  "n": {
+   "id": "lang.phoneme.initial.n",
+   "index": 190,
+   "field_token": 1726
+  },
+  "r": {
+   "id": "lang.phoneme.initial.r",
+   "index": 188,
+   "field_token": 1724
+  },
+  "sh": {
+   "id": "lang.phoneme.initial.sh",
+   "index": 171,
+   "field_token": 1707
+  },
+  "t": {
+   "id": "lang.phoneme.initial.t",
+   "index": 179,
+   "field_token": 1715
+  },
+  "w": {
+   "id": "lang.phoneme.initial.w",
+   "index": 183,
+   "field_token": 1719
+  },
+  "x": {
+   "id": "lang.phoneme.initial.x",
+   "index": 172,
+   "field_token": 1708
+  },
+  "y": {
+   "id": "lang.phoneme.initial.y",
+   "index": 169,
+   "field_token": 1705
+  },
+  "z": {
+   "id": "lang.phoneme.initial.z",
+   "index": 185,
+   "field_token": 1721
+  }
+ },
+ "final": {
+  "ai": {
+   "id": "lang.phoneme.final.ai",
+   "index": 203,
+   "field_token": 1739
+  },
+  "an": {
+   "id": "lang.phoneme.final.an",
+   "index": 194,
+   "field_token": 1730
+  },
+  "e": {
+   "id": "lang.phoneme.final.e",
+   "index": 198,
+   "field_token": 1734
+  },
+  "en": {
+   "id": "lang.phoneme.final.en",
+   "index": 206,
+   "field_token": 1742
+  },
+  "eng": {
+   "id": "lang.phoneme.final.eng",
+   "index": 205,
+   "field_token": 1741
+  },
+  "i": {
+   "id": "lang.phoneme.final.i",
+   "index": 192,
+   "field_token": 1728
+  },
+  "ian": {
+   "id": "lang.phoneme.final.ian",
+   "index": 196,
+   "field_token": 1732
+  },
+  "o": {
+   "id": "lang.phoneme.final.o",
+   "index": 216,
+   "field_token": 1752
+  },
+  "u": {
+   "id": "lang.phoneme.final.u",
+   "index": 193,
+   "field_token": 1729
+  },
+  "ua": {
+   "id": "lang.phoneme.final.ua",
+   "index": 220,
+   "field_token": 1756
+  },
+  "ue": {
+   "id": "lang.phoneme.final.ue",
+   "index": 218,
+   "field_token": 1754
+  },
+  "ui": {
+   "id": "lang.phoneme.final.ui",
+   "index": 211,
+   "field_token": 1747
+  }
+ },
+ "tone": {
+  "1": {
+   "id": "lang.phoneme.tone.1",
+   "index": 231,
+   "field_token": 1767
+  },
+  "2": {
+   "id": "lang.phoneme.tone.2",
+   "index": 232,
+   "field_token": 1768
+  },
+  "3": {
+   "id": "lang.phoneme.tone.3",
+   "index": 233,
+   "field_token": 1769
+  },
+  "4": {
+   "id": "lang.phoneme.tone.4",
+   "index": 230,
+   "field_token": 1766
+  },
+  "5": {
+   "id": "lang.phoneme.tone.5",
+   "index": 234,
+   "field_token": 1770
+  }
+ },
+ "graphic": {
+  "point": {
+   "id": "graphic.primitive.point",
+   "index": 154,
+   "field_token": 1690
+  },
+  "line": {
+   "id": "graphic.primitive.line",
+   "index": 155,
+   "field_token": 1691
+  },
+  "curve": {
+   "id": "graphic.primitive.curve",
+   "index": 156,
+   "field_token": 1692
+  },
+  "fill": {
+   "id": "graphic.primitive.fill",
+   "index": 157,
+   "field_token": 1693
+  },
+  "layer": {
+   "id": "graphic.primitive.layer",
+   "index": 158,
+   "field_token": 1694
+  },
+  "transform": {
+   "id": "graphic.primitive.transform",
+   "index": 159,
+   "field_token": 1695
+  }
+ }
+}

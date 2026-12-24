@@ -10,8 +10,8 @@
     },
     {
       "path": "paper/DUMM-preprint-v1-20261224.md",
-      "bytes": 224533,
-      "sha256": "15ed8a4409617cc0f358677bdecf5aeef3412a92d9135c34c1f1d8ee128fc119"
+      "bytes": 222595,
+      "sha256": "40f49435a04961e767702d90f3559603e28030cb031685d7c040e75c8bd12bf8"
     },
     {
       "path": "src/unified_token_field/field.py",
@@ -60,8 +60,8 @@
     },
     {
       "path": "src/atoms/language_feed_v0/language_phonology_atoms.jsonl",
-      "bytes": 22236,
-      "sha256": "c7a8db519f6005655b1045df6f0b3b50d0073c85bc42ba4b3255a340d2833ac1"
+      "bytes": 22170,
+      "sha256": "76dfeae9294432919bcf96c87f89f270dd23000ccc947f013e74b0bb70d9d33d"
     }
   ]
 }
